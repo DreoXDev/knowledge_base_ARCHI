@@ -20,7 +20,7 @@ Eccezione:
 - overflow;
 - istruzione non valida;
 - errore accesso memoria;
-- pagina non presente.
+- page fault.
 
 Interruzione:
 
@@ -32,4 +32,3 @@ Interruzione:
 ## Risposta breve da esame
 
 Una eccezione e' un evento sincrono interno, generato dall'esecuzione di una istruzione. Una interruzione e' un evento asincrono esterno, tipicamente generato da un dispositivo di I/O.
-

@@ -1,0 +1,4029 @@
+id	deck	type	provenance	category	front	back	refs
+FC-0001	official_closed	chiusa	ufficiale_kb	alu	"La ALU e':
+
+- la parte del processore che svolge operazioni aritmetico-logiche
+- la memoria principale
+- il registro del program counter
+- il circuito che genera il clock"	Risposta: la parte del processore che svolge operazioni aritmetico-logiche	06_exam_training/closed_questions/alu_filtri.md
+FC-0002	official_closed	chiusa	ufficiale_kb	alu	"La ALU e' composta principalmente da:
+
+- circuiti combinatori
+- soli circuiti sequenziali
+- memoria RAM
+- istruzioni assembly"	Risposta: circuiti combinatori	06_exam_training/closed_questions/alu_filtri.md
+FC-0003	official_closed	chiusa	ufficiale_kb	alu	"Un full-adder a 1 bit ha in ingresso:
+
+- solo `a` e `b`
+- `a`, `b`, `CarryIn`
+- solo `CarryOut`
+- solo `Operation`"	Risposta: `a`, `b`, `CarryIn`	06_exam_training/closed_questions/alu_filtri.md
+FC-0004	official_closed	chiusa	ufficiale_kb	alu	"Il `CarryOut` di un full-adder vale 1 quando:
+
+- esattamente un ingresso vale 1
+- almeno due tra `a`, `b`, `CarryIn` valgono 1
+- tutti gli ingressi valgono 0
+- il selettore vale 0"	Risposta: almeno due tra `a`, `b`, `CarryIn` valgono 1	06_exam_training/closed_questions/alu_filtri.md
+FC-0005	official_closed	chiusa	ufficiale_kb	alu	"La formula semplificata del `CarryOut` e':
+
+- `a*b + a*CarryIn + b*CarryIn`
+- `a + b + CarryIn`
+- `a XOR b`
+- `NOT(a+b)`"	Risposta: `a*b + a*CarryIn + b*CarryIn`	06_exam_training/closed_questions/alu_filtri.md
+FC-0006	official_closed	chiusa	ufficiale_kb	alu	"In complemento a 2, `a - b` puo' essere calcolato come:
+
+- `a + (b' + 1)`
+- `a + b`
+- `a OR b`
+- `a AND b`"	Risposta: `a + (b' + 1)`	06_exam_training/closed_questions/alu_filtri.md
+FC-0007	official_closed	chiusa	ufficiale_kb	alu	"Per eseguire una sottrazione nella ALU bisogna tipicamente:
+
+- invertire `b` e porre `CarryIn = 1`
+- invertire `a` e porre `CarryIn = 0`
+- usare solo AND
+- azzerare il CarryOut"	Risposta: invertire `b` e porre `CarryIn = 1`	06_exam_training/closed_questions/alu_filtri.md
+FC-0008	official_closed	chiusa	ufficiale_kb	alu	"In una ALU a 32 bit ripple carry:
+
+- il CarryOut di un bit diventa il CarryIn del bit successivo
+- tutti i carry sono ignorati
+- ogni bit usa una memoria separata
+- il carry viene generato solo dal bit 31"	Risposta: il CarryOut di un bit diventa il CarryIn del bit successivo	06_exam_training/closed_questions/alu_filtri.md
+FC-0009	official_closed	chiusa	ufficiale_kb	alu	"Per De Morgan, `NOT(a OR b)` e' equivalente a:
+
+- `NOT a AND NOT b`
+- `NOT a OR NOT b`
+- `a AND b`
+- `a XOR b`"	Risposta: `NOT a AND NOT b`	06_exam_training/closed_questions/alu_filtri.md
+FC-0010	official_closed	chiusa	ufficiale_kb	alu	"L'istruzione `slt rd, rs, rt` pone `rd = 1` se:
+
+- `rs < rt`
+- `rs = rt`
+- `rs > rt`
+- `rs OR rt = 1`"	Risposta: `rs < rt`	06_exam_training/closed_questions/alu_filtri.md
+FC-0011	official_closed	chiusa	ufficiale_kb	alu	"Per implementare `slt`, la ALU puo' calcolare:
+
+- `a - b`
+- `a + b`
+- `a AND b`
+- `a XOR b`"	Risposta: `a - b`	06_exam_training/closed_questions/alu_filtri.md
+FC-0012	official_closed	chiusa	ufficiale_kb	alu	"Per implementare `beq`, la ALU controlla se:
+
+- il risultato di una sottrazione e' zero
+- il risultato di una somma e' sempre positivo
+- il CarryOut e' sempre 1
+- il bit 0 e' uguale a 1"	Risposta: il risultato di una sottrazione e' zero	06_exam_training/closed_questions/alu_filtri.md
+FC-0013	official_closed	chiusa	ufficiale_kb	alu	"Il segnale `Zero` della ALU vale 1 quando:
+
+- tutti i bit del risultato sono 0
+- almeno un bit del risultato e' 1
+- il risultato e' negativo
+- il CarryIn e' 1"	Risposta: tutti i bit del risultato sono 0	06_exam_training/closed_questions/alu_filtri.md
+FC-0014	official_closed	chiusa	ufficiale_kb	asm	"Quale numero di registro corrisponde a `$t0`?
+
+- 0
+- 4
+- 8
+- 16"	Risposta: 8	06_exam_training/closed_questions/asm_filtri.md
+FC-0015	official_closed	chiusa	ufficiale_kb	asm	"I registri `$t` in MIPS sono:
+
+- temporanei non salvati dalla procedura chiamata
+- salvati sempre dalla procedura chiamata
+- usati solo per return address
+- riservati al kernel"	Risposta: temporanei non salvati dalla procedura chiamata	06_exam_training/closed_questions/asm_filtri.md
+FC-0016	official_closed	chiusa	ufficiale_kb	asm	"Se il chiamante vuole conservare il valore di un registro `$t` dopo una chiamata a procedura, chi deve salvarlo?
+
+- il chiamante
+- la procedura chiamata sempre
+- il linker
+- il loader"	Risposta: il chiamante	06_exam_training/closed_questions/asm_filtri.md
+FC-0017	official_closed	chiusa	ufficiale_kb	asm	"I registri `$s` sono:
+
+- temporanei non salvati
+- saved temporaries che la procedura chiamata deve preservare se li usa
+- registri argomento
+- registri syscall"	Risposta: saved temporaries che la procedura chiamata deve preservare se li usa	06_exam_training/closed_questions/asm_filtri.md
+FC-0018	official_closed	chiusa	ufficiale_kb	asm	"Una procedura foglia e' una procedura che:
+
+- non ritorna mai
+- non chiama altre procedure
+- non usa registri
+- usa sempre lo stack"	Risposta: non chiama altre procedure	06_exam_training/closed_questions/asm_filtri.md
+FC-0019	official_closed	chiusa	ufficiale_kb	asm	"Una procedura non foglia deve salvare `$ra` perche':
+
+- `$ra` contiene sempre zero
+- una nuova `jal` sovrascrive `$ra`
+- `jr $ra` cancella `$ra`
+- `$ra` e' un registro `$t`"	Risposta: una nuova `jal` sovrascrive `$ra`	06_exam_training/closed_questions/asm_filtri.md
+FC-0020	official_closed	chiusa	ufficiale_kb	asm	"Lo stack MIPS cresce verso:
+
+- indirizzi piu' alti
+- indirizzi piu' bassi
+- il text segment
+- il registro `$zero`"	Risposta: indirizzi piu' bassi	06_exam_training/closed_questions/asm_filtri.md
+FC-0021	official_closed	chiusa	ufficiale_kb	asm	"Per allocare 24 byte sullo stack si usa:
+
+- `addi $sp, $sp, -24`
+- `addi $sp, $sp, 24`
+- `sw $sp, 24($sp)`
+- `jr $sp`"	Risposta: `addi $sp, $sp, -24`	06_exam_training/closed_questions/asm_filtri.md
+FC-0022	official_closed	chiusa	ufficiale_kb	asm	"Per liberare 24 byte dallo stack si usa:
+
+- `addi $sp, $sp, -24`
+- `addi $sp, $sp, 24`
+- `lw $sp, 24($sp)`
+- `jal $sp`"	Risposta: `addi $sp, $sp, 24`	06_exam_training/closed_questions/asm_filtri.md
+FC-0023	official_closed	chiusa	ufficiale_kb	asm	"Nel frame di stack mostrato a lezione, `$sp` punta:
+
+- alla prima parola del frame
+- all'ultima parola del frame
+- sempre a `$ra`
+- sempre al text segment"	Risposta: alla prima parola del frame	06_exam_training/closed_questions/asm_filtri.md
+FC-0024	official_closed	chiusa	ufficiale_kb	asm	"Nel frame di stack mostrato a lezione, `$fp` punta:
+
+- alla prima parola del frame
+- all'ultima parola del frame
+- al registro `$zero`
+- alla syscall corrente"	Risposta: all'ultima parola del frame	06_exam_training/closed_questions/asm_filtri.md
+FC-0025	official_closed	chiusa	ufficiale_kb	asm	"Nell'esercizio finale, `min_array` e' una procedura non foglia perche':
+
+- usa `$v0`
+- stampa su schermo
+- chiama `min2numeri`
+- non usa stack"	Risposta: chiama `min2numeri`	06_exam_training/closed_questions/asm_filtri.md
+FC-0026	official_closed	chiusa	ufficiale_kb	asm	"Nell'esercizio finale, `min2numeri` riceve i due interi in:
+
+- `$a0` e `$a1`
+- `$v0` e `$v1`
+- `$sp` e `$fp`
+- `$ra` e `$zero`"	Risposta: `$a0` e `$a1`	06_exam_training/closed_questions/asm_filtri.md
+FC-0027	official_closed	chiusa	ufficiale_kb	asm	"Cosa fa l'istruzione `jal nome_procedura`?
+
+- Salta alla procedura senza modificare registri
+- Salta alla procedura e salva in `$ra` l'indirizzo di ritorno
+- Ritorna dalla procedura
+- Salva `$sp` in memoria"	Risposta: Salta alla procedura e salva in `$ra` l'indirizzo di ritorno	06_exam_training/closed_questions/asm_filtri.md
+FC-0028	official_closed	chiusa	ufficiale_kb	asm	"Quale indirizzo viene salvato in `$ra` da `jal`?
+
+- L'indirizzo della procedura chiamata
+- L'indirizzo dell'istruzione successiva alla `jal`
+- Sempre 0
+- Il contenuto di `$sp`"	Risposta: L'indirizzo dell'istruzione successiva alla `jal`	06_exam_training/closed_questions/asm_filtri.md
+FC-0029	official_closed	chiusa	ufficiale_kb	asm	"Quale istruzione si usa tipicamente per tornare da una procedura?
+
+- `jal main`
+- `j $ra`
+- `jr $ra`
+- `syscall`"	Risposta: `jr $ra`	06_exam_training/closed_questions/asm_filtri.md
+FC-0030	official_closed	chiusa	ufficiale_kb	asm	"Quali registri si usano convenzionalmente per passare i parametri a una procedura?
+
+- `$v0-$v1`
+- `$a0-$a3`
+- `$ra-$sp`
+- `$zero-$at`"	Risposta: `$a0-$a3`	06_exam_training/closed_questions/asm_filtri.md
+FC-0031	official_closed	chiusa	ufficiale_kb	asm	"Quali registri si usano convenzionalmente per restituire risultati?
+
+- `$v0-$v1`
+- `$a0-$a3`
+- `$s0-$s7`
+- `$k0-$k1`"	Risposta: `$v0-$v1`	06_exam_training/closed_questions/asm_filtri.md
+FC-0032	official_closed	chiusa	ufficiale_kb	asm	"Per eseguire una syscall MIPS bisogna mettere il codice della chiamata in:
+
+- `$a0`
+- `$v0`
+- `$ra`
+- `$sp`"	Risposta: `$v0`	06_exam_training/closed_questions/asm_filtri.md
+FC-0033	official_closed	chiusa	ufficiale_kb	asm	"Qual e' il codice della syscall `print_int`?
+
+- 1
+- 4
+- 5
+- 10"	Risposta: 1	06_exam_training/closed_questions/asm_filtri.md
+FC-0034	official_closed	chiusa	ufficiale_kb	asm	"Qual e' il codice della syscall `print_string`?
+
+- 1
+- 4
+- 8
+- 17"	Risposta: 4	06_exam_training/closed_questions/asm_filtri.md
+FC-0035	official_closed	chiusa	ufficiale_kb	asm	"Per `print_string`, il parametro in `$a0` e':
+
+- il valore numerico da stampare
+- l'indirizzo della stringa
+- il return address
+- il codice della syscall"	Risposta: l'indirizzo della stringa	06_exam_training/closed_questions/asm_filtri.md
+FC-0036	official_closed	chiusa	ufficiale_kb	asm	"Per `print_int`, il parametro in `$a0` e':
+
+- il valore intero da stampare
+- l'indirizzo della stringa
+- il codice ASCII del terminatore
+- il contenuto di `$ra`"	Risposta: il valore intero da stampare	06_exam_training/closed_questions/asm_filtri.md
+FC-0037	official_closed	chiusa	ufficiale_kb	asm	"Una stringa dichiarata con `.asciiz` termina con:
+
+- `\n`
+- `\0`
+- `EOF`
+- `0xFFFFFFFF`"	Risposta: `\0`	06_exam_training/closed_questions/asm_filtri.md
+FC-0038	official_closed	chiusa	ufficiale_kb	asm	"Per scorrere una stringa carattere per carattere si incrementa il puntatore di:
+
+- 1 byte
+- 2 byte
+- 4 byte
+- 8 byte"	Risposta: 1 byte	06_exam_training/closed_questions/asm_filtri.md
+FC-0039	official_closed	chiusa	ufficiale_kb	asm	"Quale istruzione e' adatta a leggere un singolo carattere/byte da una stringa?
+
+- `lw`
+- `lb`
+- `sw`
+- `jal`"	Risposta: `lb`	06_exam_training/closed_questions/asm_filtri.md
+FC-0040	official_closed	chiusa	ufficiale_kb	asm	"Quale linguaggio e' direttamente comprensibile dal calcolatore?
+
+- Linguaggio C
+- Linguaggio Assembly
+- Linguaggio macchina
+- Linguaggio Java"	Risposta: Linguaggio macchina	06_exam_training/closed_questions/asm_filtri.md
+FC-0041	official_closed	chiusa	ufficiale_kb	asm	"Cosa fa l'assembler?
+
+- Traduce linguaggio macchina in C
+- Traduce assembly in linguaggio macchina / file oggetto
+- Carica il programma in memoria
+- Esegue il programma"	Risposta: Traduce assembly in linguaggio macchina / file oggetto	06_exam_training/closed_questions/asm_filtri.md
+FC-0042	official_closed	chiusa	ufficiale_kb	asm	"Cosa fa il linker?
+
+- Traduce mnemonici in binario
+- Combina file oggetto e librerie risolvendo riferimenti
+- Inizializza il Program Counter a ogni istruzione
+- Esegue una syscall"	Risposta: Combina file oggetto e librerie risolvendo riferimenti	06_exam_training/closed_questions/asm_filtri.md
+FC-0043	official_closed	chiusa	ufficiale_kb	asm	"Cosa fa il loader?
+
+- Scrive il codice sorgente
+- Crea la tabella dei simboli
+- Carica l'eseguibile in memoria e prepara l'esecuzione
+- Traduce `li` in `lui` e `ori`"	Risposta: Carica l'eseguibile in memoria e prepara l'esecuzione	06_exam_training/closed_questions/asm_filtri.md
+FC-0044	official_closed	chiusa	ufficiale_kb	asm	"Perche' l'assembler e' detto traduttore a due passi?
+
+- perche' ogni istruzione dura due cicli
+- perche' traduce prima in C e poi in binario
+- perche' deve gestire riferimenti in avanti e costruire la tabella dei simboli
+- perche' usa due processori"	Risposta: perche' deve gestire riferimenti in avanti e costruire la tabella dei simboli	06_exam_training/closed_questions/asm_filtri.md
+FC-0045	official_closed	chiusa	ufficiale_kb	asm	"Una pseudoistruzione e':
+
+- una istruzione macchina eseguita direttamente dal processore
+- una istruzione assembly senza corrispondente macchina diretta, tradotta dall'assembler
+- una direttiva di memoria
+- un registro speciale"	Risposta: una istruzione assembly senza corrispondente macchina diretta, tradotta dall'assembler	06_exam_training/closed_questions/asm_filtri.md
+FC-0046	official_closed	chiusa	ufficiale_kb	asm	"Quale registro MIPS contiene sempre la costante 0?
+
+- `$zero`
+- `$at`
+- `$gp`
+- `$ra`"	Risposta: `$zero`	06_exam_training/closed_questions/asm_filtri.md
+FC-0047	official_closed	chiusa	ufficiale_kb	asm	"Quale registro e' lo stack pointer?
+
+- `$gp`
+- `$sp`
+- `$fp`
+- `$ra`"	Risposta: `$sp`	06_exam_training/closed_questions/asm_filtri.md
+FC-0048	official_closed	chiusa	ufficiale_kb	asm	"Quale registro contiene il return address?
+
+- `$sp`
+- `$fp`
+- `$gp`
+- `$ra`"	Risposta: `$ra`	06_exam_training/closed_questions/asm_filtri.md
+FC-0049	official_closed	chiusa	ufficiale_kb	asm	"Le direttive dell'assemblatore:
+
+- corrispondono sempre a istruzioni macchina
+- non corrispondono a istruzioni macchina
+- vengono eseguite dalla ALU
+- sono sempre jump"	Risposta: non corrispondono a istruzioni macchina	06_exam_training/closed_questions/asm_filtri.md
+FC-0050	official_closed	chiusa	ufficiale_kb	asm	"Quale direttiva indica il segmento dati?
+
+- `.data`
+- `.text`
+- `.globl`
+- `.word`"	Risposta: `.data`	06_exam_training/closed_questions/asm_filtri.md
+FC-0051	official_closed	chiusa	ufficiale_kb	asm	"Quale direttiva inizializza valori in word successive?
+
+- `.data`
+- `.byte`
+- `.word`
+- `.text`"	Risposta: `.word`	06_exam_training/closed_questions/asm_filtri.md
+FC-0052	official_closed	chiusa	ufficiale_kb	asm	"Quale istruzione carica un immediato nei 16 bit alti di un registro?
+
+- `ori`
+- `addi`
+- `lui`
+- `move`"	Risposta: `lui`	06_exam_training/closed_questions/asm_filtri.md
+FC-0053	official_closed	chiusa	ufficiale_kb	asm	"La pseudoistruzione `li $s0, 4000000` puo' essere tradotta usando:
+
+- solo `add`
+- solo `sub`
+- `lui` e `ori`
+- `j` e `jr`"	Risposta: `lui` e `ori`	06_exam_training/closed_questions/asm_filtri.md
+FC-0054	official_closed	chiusa	ufficiale_kb	asm	"La pseudoistruzione `move $t0, $t1` puo' essere tradotta in:
+
+- `j $t1`
+- `add $t0, $zero, $t1`
+- `lw $t0, 0($t1)`
+- `lui $t0, $t1`"	Risposta: `add $t0, $zero, $t1`	06_exam_training/closed_questions/asm_filtri.md
+FC-0055	official_closed	chiusa	ufficiale_kb	asm	"Quale numero di registro corrisponde a `$s0`?
+
+- 8
+- 10
+- 16
+- 31"	Risposta: 16	06_exam_training/closed_questions/asm_filtri.md
+FC-0056	official_closed	chiusa	ufficiale_kb	asm	"Cosa fa `la $t1, numeri`?
+
+- carica in `$t1` il primo valore dell'array
+- carica in `$t1` l'indirizzo della label `numeri`
+- salva `$t1` in memoria
+- azzera `$t1`"	Risposta: carica in `$t1` l'indirizzo della label `numeri`	06_exam_training/closed_questions/asm_filtri.md
+FC-0057	official_closed	chiusa	ufficiale_kb	asm	"Cosa fa `lw $t0, numeri`?
+
+- carica in `$t0` la word all'indirizzo associato alla label `numeri`
+- carica in `$t0` l'indirizzo della label `numeri`
+- salva `$t0` nella label `numeri`
+- salta alla label `numeri`"	Risposta: carica in `$t0` la word all'indirizzo associato alla label `numeri`	06_exam_training/closed_questions/asm_filtri.md
+FC-0058	official_closed	chiusa	ufficiale_kb	asm	"Per passare alla word successiva in memoria bisogna incrementare il puntatore di:
+
+- 1 byte
+- 2 byte
+- 4 byte
+- 8 byte"	Risposta: 4 byte	06_exam_training/closed_questions/asm_filtri.md
+FC-0059	official_closed	chiusa	ufficiale_kb	asm	"Nel ciclo che deve scrivere i valori `8,7,6,5,4,3,2,1,0`, quale condizione permette di uscire solo dopo aver scritto anche 0?
+
+- uscire quando il contatore e' maggiore di 0
+- uscire quando il contatore e' uguale a 0
+- uscire quando il contatore e' minore di 0
+- uscire sempre"	Risposta: uscire quando il contatore e' minore di 0	06_exam_training/closed_questions/asm_filtri.md
+FC-0060	official_closed	chiusa	ufficiale_kb	asm	"Cosa fa `jal procedura`?
+
+- salta alla procedura senza modificare registri
+- salta alla procedura e salva in `$ra` l'indirizzo di ritorno
+- ritorna al chiamante
+- salva `$sp` nello stack"	Risposta: salta alla procedura e salva in `$ra` l'indirizzo di ritorno	06_exam_training/closed_questions/asm_filtri.md
+FC-0061	official_closed	chiusa	ufficiale_kb	asm	"Cosa fa `jr $ra`?
+
+- chiama una procedura
+- salta all'indirizzo contenuto in `$ra`
+- salva `$ra` nello stack
+- carica un valore immediato"	Risposta: salta all'indirizzo contenuto in `$ra`	06_exam_training/closed_questions/asm_filtri.md
+FC-0062	official_closed	chiusa	ufficiale_kb	asm	"Perche' una procedura non foglia deve salvare `$ra` nello stack?
+
+- perche' `$ra` contiene sempre 0
+- perche' `$ra` non puo' essere letto
+- perche' una nuova `jal` sovrascrive `$ra`
+- perche' `jr $ra` modifica `$sp`"	Risposta: perche' una nuova `jal` sovrascrive `$ra`	06_exam_training/closed_questions/asm_filtri.md
+FC-0063	official_closed	chiusa	ufficiale_kb	cache	"In una cache direct-mapped con blocchi da 1 word e indirizzi alla word, l'indice si calcola come:
+
+- `indirizzo % numero_blocchi_cache`
+- `indirizzo / numero_blocchi_cache` senza resto
+- `tag + offset`
+- sempre 0"	Risposta: `indirizzo % numero_blocchi_cache`	06_exam_training/closed_questions/cache_filtri.md
+FC-0064	official_closed	chiusa	ufficiale_kb	cache	"In una cache direct-mapped con 32 blocchi da 1 word, quanti bit servono per l'indice?
+
+- 3
+- 4
+- 5
+- 32"	Risposta: 5	06_exam_training/closed_questions/cache_filtri.md
+FC-0065	official_closed	chiusa	ufficiale_kb	cache	"In una cache direct-mapped da 32 blocchi, gli indirizzi mappati nel blocco 13 soddisfano:
+
+- `indirizzo % 32 = 13`
+- `indirizzo % 13 = 32`
+- `indirizzo / 32 = 13`
+- `tag = 32`"	Risposta: `indirizzo % 32 = 13`	06_exam_training/closed_questions/cache_filtri.md
+FC-0066	official_closed	chiusa	ufficiale_kb	cache	"L'indirizzo 301 e' mappato nel blocco 13 di una cache direct-mapped da 32 blocchi?
+
+- si', perche' `301 % 32 = 13`
+- no, perche' `301 % 32 = 45`
+- si', perche' `301 % 64 = 13`
+- no, perche' non e' binario"	Risposta: si', perche' `301 % 32 = 13`	06_exam_training/closed_questions/cache_filtri.md
+FC-0067	official_closed	chiusa	ufficiale_kb	cache	"L'indirizzo 301 e' mappato nel blocco 13 di una cache direct-mapped da 64 blocchi?
+
+- si'
+- no, perche' `301 % 64 = 45`
+- si', perche' `301 % 32 = 13`
+- sempre si'"	Risposta: no, perche' `301 % 64 = 45`	06_exam_training/closed_questions/cache_filtri.md
+FC-0068	official_closed	chiusa	ufficiale_kb	cache	"In un indirizzo cache, il TAG e':
+
+- la parte alta non usata per indice e offset
+- sempre l'ultimo bit
+- il bit di validita
+- il contenuto del dato"	Risposta: la parte alta non usata per indice e offset	06_exam_training/closed_questions/cache_filtri.md
+FC-0069	official_closed	chiusa	ufficiale_kb	cache	"Con blocchi da 4 word e indirizzi al byte, quanti bit di offset servono?
+
+- 2
+- 3
+- 4
+- 8"	Risposta: 4	06_exam_training/closed_questions/cache_filtri.md
+FC-0070	official_closed	chiusa	ufficiale_kb	cache	"Con blocchi da 4 word e indirizzi alla word, quanti bit servono per selezionare la parola nel blocco?
+
+- 1
+- 2
+- 4
+- 8"	Risposta: 2	06_exam_training/closed_questions/cache_filtri.md
+FC-0071	official_closed	chiusa	ufficiale_kb	cache	"Cache direct-mapped da 16 blocchi, blocchi da 2 word, indirizzo alla word `301 = 100101101`: il TAG e':
+
+- `1001`
+- `0110`
+- `1`
+- `301`"	Risposta: `1001`	06_exam_training/closed_questions/cache_filtri.md
+FC-0072	official_closed	chiusa	ufficiale_kb	cache	"Cache direct-mapped, 32 word totali, blocchi da 4 word, indirizzi da 16 bit: i bit del TAG sono:
+
+- 3
+- 8
+- 11
+- 16"	Risposta: 11	06_exam_training/closed_questions/cache_filtri.md
+FC-0073	official_closed	chiusa	ufficiale_kb	cache	"Nell'esercizio con cache da 8 blocchi e sequenza `22,26,22,26,16,3,16,18,16`, la sequenza hit/miss e':
+
+- `M, M, H, H, M, M, H, M, H`
+- `M, H, M, H, M, H, M, H, M`
+- sempre miss
+- sempre hit"	Risposta: `M, M, H, H, M, M, H, M, H`	06_exam_training/closed_questions/cache_filtri.md
+FC-0074	official_closed	chiusa	ufficiale_kb	cache	"Nell'esercizio con blocchi da 4 word e sequenza `1,4,8,5,33,66,32,56,9,11,4,43,88,6,32`, il risultato e':
+
+- `9 miss` e `6 hit`
+- `6 miss` e `9 hit`
+- solo hit
+- solo miss"	Risposta: `9 miss` e `6 hit`	06_exam_training/closed_questions/cache_filtri.md
+FC-0075	official_closed	chiusa	ufficiale_kb	cache	"Nell'esercizio con ciclo ripetuto 10 volte sugli indirizzi `0,1,2,3,4`, con cache direct-mapped da 4 blocchi di 2 word, i miss totali sono:
+
+- 1
+- 2
+- 3
+- 10"	Risposta: 3	06_exam_training/closed_questions/cache_filtri.md
+FC-0076	official_closed	chiusa	ufficiale_kb	cache	"In MIPS, una cache direct-mapped da 64 KiB con blocchi da 4 word ha quanti bit di TAG?
+
+- 12
+- 16
+- 18
+- 32"	Risposta: 16	06_exam_training/closed_questions/cache_filtri.md
+FC-0077	official_closed	chiusa	ufficiale_kb	cache	"In MIPS, una cache direct-mapped da 16 KiB di dati con blocchi da 4 word ha quanti bit di TAG?
+
+- 10
+- 16
+- 18
+- 32"	Risposta: 18	06_exam_training/closed_questions/cache_filtri.md
+FC-0078	official_closed	chiusa	ufficiale_kb	cache	"Per calcolare la dimensione totale della cache bisogna includere:
+
+- dati, tag e valid bit
+- solo i dati
+- solo il tag
+- solo l'indice"	Risposta: dati, tag e valid bit	06_exam_training/closed_questions/cache_filtri.md
+FC-0079	official_closed	chiusa	ufficiale_kb	cache	"Nell'esercizio 9, la dimensione totale della cache e':
+
+- 16 KiB esatti
+- 147 Kibit circa 18 KiByte
+- 64 KiB
+- 32 bit"	Risposta: 147 Kibit circa 18 KiByte	06_exam_training/closed_questions/cache_filtri.md
+FC-0080	official_closed	chiusa	ufficiale_kb	cache	"In una cache fully-associative un blocco puo' essere caricato:
+
+- in qualunque riga della cache
+- solo nella riga con stesso indice
+- solo nella riga zero
+- solo se il tag e' nullo"	Risposta: in qualunque riga della cache	06_exam_training/closed_questions/cache_filtri.md
+FC-0081	official_closed	chiusa	ufficiale_kb	cache	"LRU significa:
+
+- Least Recently Used
+- Last Register Used
+- Load Recently Updated
+- Least Random Unit"	Risposta: Least Recently Used	06_exam_training/closed_questions/cache_filtri.md
+FC-0082	official_closed	chiusa	ufficiale_kb	cache	"Nell'esercizio 12, la cache direct-mapped C1 produce:
+
+- 9 miss e 0 hit
+- 6 miss e 3 hit
+- 3 miss e 6 hit
+- solo hit"	Risposta: 9 miss e 0 hit	06_exam_training/closed_questions/cache_filtri.md
+FC-0083	official_closed	chiusa	ufficiale_kb	cache	"Nell'esercizio 12, la cache fully-associative con LRU produce:
+
+- 9 miss e 0 hit
+- 6 miss e 3 hit
+- 3 miss e 6 hit
+- solo miss"	Risposta: 6 miss e 3 hit	06_exam_training/closed_questions/cache_filtri.md
+FC-0084	official_closed	chiusa	ufficiale_kb	cache	"Se `P(hit)=0,75`, allora `P(miss)` e':
+
+- 0,75
+- 0,25
+- 1,75
+- 15"	Risposta: 0,25	06_exam_training/closed_questions/cache_filtri.md
+FC-0085	official_closed	chiusa	ufficiale_kb	cache	"Nell'esercizio 10, il numero medio di cicli per accesso alla memoria e':
+
+- 5
+- 7,5
+- 15
+- 20"	Risposta: 7,5	06_exam_training/closed_questions/cache_filtri.md
+FC-0086	official_closed	chiusa	ufficiale_kb	cache	"Nell'esercizio 11, la velocita media e':
+
+- 100 milioni istr/sec
+- 200 milioni istr/sec
+- 600 milioni istr/sec
+- 3 istr/sec"	Risposta: 200 milioni istr/sec	06_exam_training/closed_questions/cache_filtri.md
+FC-0087	official_closed	chiusa	ufficiale_kb	cache	"Una gerarchia di memoria serve per:
+
+- combinare livelli con velocita, dimensione e costo diversi
+- eliminare completamente la memoria centrale
+- sostituire i registri con il disco
+- rendere tutte le memorie identiche"	Risposta: combinare livelli con velocita, dimensione e costo diversi	06_exam_training/closed_questions/cache_filtri.md
+FC-0088	official_closed	chiusa	ufficiale_kb	cache	"Avvicinandosi alla CPU, in una gerarchia di memoria:
+
+- aumenta la velocita e diminuisce la capacita
+- diminuisce la velocita e aumenta la capacita
+- aumenta sempre la capacita
+- il costo per bit diventa nullo"	Risposta: aumenta la velocita e diminuisce la capacita	06_exam_training/closed_questions/cache_filtri.md
+FC-0089	official_closed	chiusa	ufficiale_kb	cache	"La localita temporale indica che:
+
+- un elemento usato ora tende a essere riusato dopo poco
+- si accedono solo indirizzi lontani
+- la cache non serve
+- ogni accesso e' casuale"	Risposta: un elemento usato ora tende a essere riusato dopo poco	06_exam_training/closed_questions/cache_filtri.md
+FC-0090	official_closed	chiusa	ufficiale_kb	cache	"La localita spaziale indica che:
+
+- dopo un accesso si tende ad accedere a indirizzi vicini
+- lo stesso dato non viene mai riusato
+- i dati sono sempre sul disco
+- il tag viene ignorato"	Risposta: dopo un accesso si tende ad accedere a indirizzi vicini	06_exam_training/closed_questions/cache_filtri.md
+FC-0091	official_closed	chiusa	ufficiale_kb	cache	"Il miss rate e':
+
+- `1 - hit rate`
+- sempre uguale a hit rate
+- sempre 0
+- il numero di bit del tag"	Risposta: `1 - hit rate`	06_exam_training/closed_questions/cache_filtri.md
+FC-0092	official_closed	chiusa	ufficiale_kb	cache	"In una cache direct mapped:
+
+- ogni blocco di memoria corrisponde a una specifica locazione in cache
+- ogni blocco puo' stare ovunque
+- non esiste index
+- non si usa il tag"	Risposta: ogni blocco di memoria corrisponde a una specifica locazione in cache	06_exam_training/closed_questions/cache_filtri.md
+FC-0093	official_closed	chiusa	ufficiale_kb	cache	"In una cache fully associative:
+
+- ogni blocco puo' essere collocato in qualsiasi locazione della cache
+- ogni blocco ha una sola locazione obbligata
+- non serve cercare il blocco
+- si usa sempre solo un comparatore"	Risposta: ogni blocco puo' essere collocato in qualsiasi locazione della cache	06_exam_training/closed_questions/cache_filtri.md
+FC-0094	official_closed	chiusa	ufficiale_kb	cache	"In una cache set associative:
+
+- ogni blocco ha un numero fisso di possibili locazioni in un set
+- ogni blocco puo' stare solo in una linea
+- non esistono set
+- non si usa mai LRU"	Risposta: ogni blocco ha un numero fisso di possibili locazioni in un set	06_exam_training/closed_questions/cache_filtri.md
+FC-0095	official_closed	chiusa	ufficiale_kb	cache	"Il tag serve a:
+
+- verificare se il blocco in cache corrisponde al blocco richiesto
+- selezionare il byte nella word
+- indicare solo il valid bit
+- contare i miss"	Risposta: verificare se il blocco in cache corrisponde al blocco richiesto	06_exam_training/closed_questions/cache_filtri.md
+FC-0096	official_closed	chiusa	ufficiale_kb	cache	"L'index serve a:
+
+- selezionare il blocco o la linea della cache
+- selezionare il byte nella word
+- indicare se il dato e' dirty
+- calcolare il CPI"	Risposta: selezionare il blocco o la linea della cache	06_exam_training/closed_questions/cache_filtri.md
+FC-0097	official_closed	chiusa	ufficiale_kb	cache	"L'offset serve a:
+
+- selezionare byte o word specifica nel blocco
+- scegliere la politica di sostituzione
+- indicare il miss rate
+- sostituire il tag"	Risposta: selezionare byte o word specifica nel blocco	06_exam_training/closed_questions/cache_filtri.md
+FC-0098	official_closed	chiusa	ufficiale_kb	cache	"In direct mapped, se c'e' un conflict miss:
+
+- si rimpiazza la linea corrispondente
+- si sceglie tra tutte le linee
+- si applica sempre LFU globale
+- non si puo' caricare il blocco"	Risposta: si rimpiazza la linea corrispondente	06_exam_training/closed_questions/cache_filtri.md
+FC-0099	official_closed	chiusa	ufficiale_kb	cache	"LRU sostituisce:
+
+- il blocco usato meno recentemente
+- il blocco piu' recentemente usato
+- un blocco casuale
+- il blocco piu' frequentemente usato"	Risposta: il blocco usato meno recentemente	06_exam_training/closed_questions/cache_filtri.md
+FC-0100	official_closed	chiusa	ufficiale_kb	cache	"FIFO sostituisce:
+
+- il blocco piu' vecchio, caricato per primo
+- il blocco meno frequentemente usato
+- il blocco piu' recente
+- sempre il blocco con tag piu' alto"	Risposta: il blocco piu' vecchio, caricato per primo	06_exam_training/closed_questions/cache_filtri.md
+FC-0101	official_closed	chiusa	ufficiale_kb	cache	"LFU sostituisce:
+
+- il blocco meno frequentemente usato
+- il blocco piu' recente
+- il blocco caricato per primo
+- un blocco casuale"	Risposta: il blocco meno frequentemente usato	06_exam_training/closed_questions/cache_filtri.md
+FC-0102	official_closed	chiusa	ufficiale_kb	cache	"MRU sostituisce:
+
+- il blocco piu' recentemente usato
+- il blocco meno recentemente usato
+- il blocco meno frequente
+- il blocco con valid bit a 1"	Risposta: il blocco piu' recentemente usato	06_exam_training/closed_questions/cache_filtri.md
+FC-0103	official_closed	chiusa	ufficiale_kb	cache	"Write-through significa che:
+
+- si scrive sia in cache sia nel livello inferiore
+- si scrive solo in cache
+- non si scrive mai
+- si elimina il tag"	Risposta: si scrive sia in cache sia nel livello inferiore	06_exam_training/closed_questions/cache_filtri.md
+FC-0104	official_closed	chiusa	ufficiale_kb	cache	"Write-back richiede tipicamente:
+
+- un dirty bit
+- solo il Program Counter
+- nessun bit aggiuntivo
+- il registro Cause"	Risposta: un dirty bit	06_exam_training/closed_questions/cache_filtri.md
+FC-0105	official_closed	chiusa	ufficiale_kb	cache	"Write allocate significa che in caso di write miss:
+
+- il blocco viene caricato in cache e poi scritto
+- si scrive solo in memoria inferiore senza caricare in cache
+- si ignora la scrittura
+- si usa sempre MRU"	Risposta: il blocco viene caricato in cache e poi scritto	06_exam_training/closed_questions/cache_filtri.md
+FC-0106	official_closed	chiusa	ufficiale_kb	cache	"No-write allocate significa che in caso di write miss:
+
+- si scrive direttamente nel livello inferiore senza trasferire il blocco in cache
+- si carica sempre il blocco in cache
+- si applica sempre LRU
+- si aggiorna solo il valid bit"	Risposta: si scrive direttamente nel livello inferiore senza trasferire il blocco in cache	06_exam_training/closed_questions/cache_filtri.md
+FC-0107	official_closed	chiusa	ufficiale_kb	circuiti	"Una rete combinatoria e' una rete in cui le uscite dipendono:
+
+- solo dagli ingressi attuali
+- dagli ingressi attuali e dallo stato precedente
+- solo dalla memoria
+- dal clock"	Risposta: solo dagli ingressi attuali	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0108	official_closed	chiusa	ufficiale_kb	circuiti	"Una rete sequenziale dipende anche da:
+
+- solo ingressi attuali
+- valori pregressi memorizzati
+- solo porte AND
+- solo segnali alti"	Risposta: valori pregressi memorizzati	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0109	official_closed	chiusa	ufficiale_kb	circuiti	"Quali sono le porte fondamentali?
+
+- AND, OR, NOT
+- NAND, NOR, XOR
+- Decoder, mux, PLA
+- ALU, registri, memoria"	Risposta: AND, OR, NOT	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0110	official_closed	chiusa	ufficiale_kb	circuiti	"La porta XOR produce 1 quando:
+
+- gli ingressi sono uguali
+- gli ingressi sono diversi
+- entrambi sono 0
+- entrambi sono 1"	Risposta: gli ingressi sono diversi	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0111	official_closed	chiusa	ufficiale_kb	circuiti	"Le porte universali indicate nella lezione sono:
+
+- AND e OR
+- NAND e NOR
+- XOR e NOT
+- decoder e mux"	Risposta: NAND e NOR	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0112	official_closed	chiusa	ufficiale_kb	circuiti	"Un decoder con `n` ingressi ha:
+
+- `n` uscite
+- `2^n` uscite
+- `log2(n)` uscite
+- 1 uscita"	Risposta: `2^n` uscite	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0113	official_closed	chiusa	ufficiale_kb	circuiti	"Un decoder 3-to-8 con input `101` attiva:
+
+- Out_1
+- Out_3
+- Out_5
+- Out_7"	Risposta: Out_5	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0114	official_closed	chiusa	ufficiale_kb	circuiti	"Un multiplexer con `2^n` ingressi principali ha:
+
+- `n` selettori
+- `2^n` selettori
+- nessun selettore
+- una uscita per ingresso"	Risposta: `n` selettori	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0115	official_closed	chiusa	ufficiale_kb	circuiti	"Un multiplexer e' anche detto:
+
+- decoder
+- selettore
+- registro
+- inverter"	Risposta: selettore	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0116	official_closed	chiusa	ufficiale_kb	circuiti	"In un mux 2-to-1 con `C = A*S' + B*S`, se `S=0` allora:
+
+- C = A
+- C = B
+- C = 0
+- C = 1"	Risposta: C = A	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0117	official_closed	chiusa	ufficiale_kb	circuiti	"Una somma di prodotti e':
+
+- OR di termini AND
+- AND di termini OR
+- XOR di decoder
+- NOT di un mux"	Risposta: OR di termini AND	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0118	official_closed	chiusa	ufficiale_kb	circuiti	"Nella somma di prodotti, quali righe della tabella di verita si considerano?
+
+- righe con uscita 0
+- righe con uscita 1
+- solo la prima riga
+- solo le righe con tutti gli input a 1"	Risposta: righe con uscita 1	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0119	official_closed	chiusa	ufficiale_kb	circuiti	"Un register file che legge due valori e ne scrive uno ha quante uscite dati?
+
+- 1
+- 2
+- 3
+- 5"	Risposta: 2	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0120	official_closed	chiusa	ufficiale_kb	circuiti	"Nel register file dell'esercitazione, se `Write = 0`:
+
+- non viene scritto alcun registro
+- viene sempre scritto `$0`
+- viene scritto il registro indicato da `Write Register`
+- vengono cancellati i registri letti"	Risposta: non viene scritto alcun registro	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0121	official_closed	chiusa	ufficiale_kb	circuiti	"Nel register file, il segnale `Write` serve a:
+
+- abilitare/disabilitare la scrittura
+- scegliere l'ALU operation
+- indicare il registro da leggere 1
+- indicare la frequenza del clock"	Risposta: abilitare/disabilitare la scrittura	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0122	official_closed	chiusa	ufficiale_kb	circuiti	"Un segnale di clock e':
+
+- onda sinusoidale con periodo costante
+- onda quadra con periodo non costante
+- onda sinusoidale con periodo non costante
+- onda quadra con periodo predeterminato e costante"	Risposta: onda quadra con periodo predeterminato e costante	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0123	official_closed	chiusa	ufficiale_kb	circuiti	"Cosa viene misurato in Hertz?
+
+- periodo del clock
+- tempo tra due picchi
+- valore massimo del segnale
+- frequenza del clock"	Risposta: frequenza del clock	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0124	official_closed	chiusa	ufficiale_kb	circuiti	"Un clock con periodo `0,02 microsecondi` ha frequenza:
+
+- 5 MHz
+- 50 MHz
+- 100 MHz
+- 500 MHz"	Risposta: 50 MHz	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0125	official_closed	chiusa	ufficiale_kb	circuiti	"Un clock con periodo `10 ns` ha frequenza:
+
+- 10 MHz
+- 50 MHz
+- 100 MHz
+- 1000 MHz"	Risposta: 100 MHz	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0126	official_closed	chiusa	ufficiale_kb	circuiti	"Nel coin locker, se lo stato e' `Locked` e l'input e' `Coin`, lo stato successivo e':
+
+- Locked
+- Unlocked
+- Reset
+- Coin"	Risposta: Unlocked	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0127	official_closed	chiusa	ufficiale_kb	circuiti	"Nel coin locker, se lo stato e' `Unlocked` e l'input e' `Push`, lo stato successivo e':
+
+- Locked
+- Unlocked
+- Push
+- Coin"	Risposta: Locked	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0128	official_closed	chiusa	ufficiale_kb	circuiti	"Nel controllo motore dell'esercizio 14, se `A=1` e `S=1`:
+
+- prevale A e il motore si accende
+- prevale S e il motore si spegne/resta spento
+- lo stato e' indefinito
+- il clock si ferma"	Risposta: prevale S e il motore si spegne/resta spento	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0129	official_closed	chiusa	ufficiale_kb	circuiti	"Nella cassaforte dell'esercizio 15, la combinazione corretta e':
+
+- `2 -> 5 -> 6`
+- `2 -> 6 -> 5`
+- `6 -> 2 -> 5`
+- `5 -> 6 -> 2`"	Risposta: `2 -> 6 -> 5`	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0130	official_closed	chiusa	ufficiale_kb	circuiti	"In un minterm, se una variabile vale 0 nella tabella, nella funzione si scrive:
+
+- negata
+- diretta
+- sempre esclusa
+- sempre uguale a 1"	Risposta: negata	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0131	official_closed	chiusa	ufficiale_kb	circuiti	"La porta NOT puo' essere realizzata con sole NAND come:
+
+- `NAND(x,x)`
+- `NAND(x,0)`
+- `NAND(0,0)`
+- `NAND(x,y)`"	Risposta: `NAND(x,x)`	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0132	official_closed	chiusa	ufficiale_kb	circuiti	"La porta AND puo' essere realizzata con sole NAND come:
+
+- `NAND(NAND(x,y), NAND(x,y))`
+- `NAND(x,x)`
+- `NAND(NAND(x,x), NAND(y,y))`
+- `NAND(x,0)`"	Risposta: `NAND(NAND(x,y), NAND(x,y))`	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0133	official_closed	chiusa	ufficiale_kb	circuiti	"La porta OR puo' essere realizzata con sole NAND come:
+
+- `NAND(NAND(x,x), NAND(y,y))`
+- `NAND(x,y)`
+- `NAND(NAND(x,y), NAND(x,y))`
+- `NAND(0,0)`"	Risposta: `NAND(NAND(x,x), NAND(y,y))`	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0134	official_closed	chiusa	ufficiale_kb	circuiti	"Nell'esercizio del display a 7 segmenti, se `input = 0` si accendono:
+
+- i segmenti orizzontali
+- i segmenti verticali
+- tutti i segmenti
+- solo il punto `h`"	Risposta: i segmenti orizzontali	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0135	official_closed	chiusa	ufficiale_kb	circuiti	"Nell'esercizio del display a 7 segmenti, il punto `h` e':
+
+- sempre spento
+- sempre acceso
+- uguale a input
+- uguale a not(input)"	Risposta: sempre spento	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0136	official_closed	chiusa	ufficiale_kb	circuiti	"La sequenza di uscita dell'esercizio 3 e':
+
+- `[0,0,0,1]`
+- `[0,1,1,1]`
+- `[1,0,0,0]`
+- `[1,1,1,0]`"	Risposta: `[0,1,1,1]`	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0137	official_closed	chiusa	ufficiale_kb	circuiti	"La sequenza di uscita dell'esercizio 4 e':
+
+- `[0,0,0,1,0,1,1,1]`
+- `[0,1,1,1,0,0,0,1]`
+- `[1,0,0,0,1,0,0,0]`
+- `[0,0,1,0,1,0,1,0]`"	Risposta: `[0,0,0,1,0,1,1,1]`	06_exam_training/closed_questions/circuiti_filtri.md
+FC-0138	official_closed	chiusa	ufficiale_kb	datapath	"Il Program Counter contiene:
+
+- l'indirizzo dell'istruzione corrente
+- il risultato della ALU
+- il dato letto dalla memoria
+- il codice operativo dell'istruzione"	Risposta: l'indirizzo dell'istruzione corrente	06_exam_training/closed_questions/datapath_filtri.md
+FC-0139	official_closed	chiusa	ufficiale_kb	datapath	"Nel datapath multi-ciclo, rispetto al single-cycle, il ciclo di clock e':
+
+- sempre piu' lungo
+- piu' corto
+- assente
+- uguale al tempo dell'istruzione piu' lunga"	Risposta: piu' corto	06_exam_training/closed_questions/datapath_filtri.md
+FC-0140	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, istruzioni diverse possono richiedere:
+
+- sempre 1 ciclo
+- numeri diversi di cicli
+- solo 2 cicli
+- nessun ciclo di clock"	Risposta: numeri diversi di cicli	06_exam_training/closed_questions/datapath_filtri.md
+FC-0141	official_closed	chiusa	ufficiale_kb	datapath	"Nel datapath multi-ciclo, i registri aggiuntivi servono a:
+
+- memorizzare risultati intermedi tra cicli
+- sostituire completamente il register file
+- eliminare il PC
+- evitare il clock"	Risposta: memorizzare risultati intermedi tra cicli	06_exam_training/closed_questions/datapath_filtri.md
+FC-0142	official_closed	chiusa	ufficiale_kb	datapath	"`IR` significa:
+
+- Instruction Register
+- Immediate Register
+- Internal Result
+- Instruction Reset"	Risposta: Instruction Register	06_exam_training/closed_questions/datapath_filtri.md
+FC-0143	official_closed	chiusa	ufficiale_kb	datapath	"`MDR` significa:
+
+- Main Datapath Register
+- Memory Data Register
+- MIPS Decode Register
+- Memory Destination Register"	Risposta: Memory Data Register	06_exam_training/closed_questions/datapath_filtri.md
+FC-0144	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, il registro `ALUOut` contiene:
+
+- sempre l'istruzione corrente
+- l'output della ALU
+- sempre il dato letto dalla memoria
+- solo il valore del funct code"	Risposta: l'output della ALU	06_exam_training/closed_questions/datapath_filtri.md
+FC-0145	official_closed	chiusa	ufficiale_kb	datapath	"Nel passo di fetch multi-ciclo si eseguono:
+
+- `IR <- M[PC]` e `PC <- PC + 4`
+- `Reg[rd] <- ALUOut`
+- `M[ALUOut] <- B`
+- `PC <- IR[15:0]`"	Risposta: `IR <- M[PC]` e `PC <- PC + 4`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0146	official_closed	chiusa	ufficiale_kb	datapath	"Nel passo di decode/register fetch si esegue anche:
+
+- scrittura in memoria
+- calcolo anticipato del branch target in `ALUOut`
+- scrittura del risultato R-Type
+- completamento del load"	Risposta: calcolo anticipato del branch target in `ALUOut`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0147	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, una istruzione `lw` richiede:
+
+- 3 passi
+- 4 passi
+- 5 passi
+- 1 passo"	Risposta: 5 passi	06_exam_training/closed_questions/datapath_filtri.md
+FC-0148	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, una istruzione R-Type richiede:
+
+- 3 passi
+- 4 passi
+- 5 passi
+- 1 passo"	Risposta: 4 passi	06_exam_training/closed_questions/datapath_filtri.md
+FC-0149	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, `beq` completa l'esecuzione in:
+
+- 3 passi
+- 4 passi
+- 5 passi
+- 6 passi"	Risposta: 3 passi	06_exam_training/closed_questions/datapath_filtri.md
+FC-0150	official_closed	chiusa	ufficiale_kb	datapath	"Nel passo 3 di una R-Type si esegue:
+
+- `ALUOut <- A op B`
+- `MDR <- M[ALUOut]`
+- `PC <- jump target`
+- `IR <- M[PC]`"	Risposta: `ALUOut <- A op B`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0151	official_closed	chiusa	ufficiale_kb	datapath	"Nel passo 4 di una R-Type si esegue:
+
+- `IR <- M[PC]`
+- `Reg[IR[15:11]] <- ALUOut`
+- `M[ALUOut] <- B`
+- `PC <- ALUOut` sempre"	Risposta: `Reg[IR[15:11]] <- ALUOut`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0152	official_closed	chiusa	ufficiale_kb	datapath	"Nel passo 5 di `lw` si esegue:
+
+- `M[ALUOut] <- B`
+- `Reg[IR[20:16]] <- MDR`
+- `ALUOut <- A op B`
+- `IR <- M[PC]`"	Risposta: `Reg[IR[20:16]] <- MDR`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0153	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, `IorD=0` significa:
+
+- la memoria usa il PC come indirizzo
+- la memoria usa ALUOut come indirizzo
+- il PC viene scritto condizionatamente
+- si scrive il register file"	Risposta: la memoria usa il PC come indirizzo	06_exam_training/closed_questions/datapath_filtri.md
+FC-0154	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, `IorD=1` significa:
+
+- la memoria usa il PC come indirizzo
+- la memoria usa ALUOut come indirizzo
+- l'ALU usa il registro B
+- il register file scrive in rd"	Risposta: la memoria usa ALUOut come indirizzo	06_exam_training/closed_questions/datapath_filtri.md
+FC-0155	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, `ALUSrcA=0` seleziona come primo operando ALU:
+
+- PC
+- A
+- B
+- MDR"	Risposta: PC	06_exam_training/closed_questions/datapath_filtri.md
+FC-0156	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, `ALUSrcA=1` seleziona come primo operando ALU:
+
+- PC
+- A
+- costante 4
+- ALUOut"	Risposta: A	06_exam_training/closed_questions/datapath_filtri.md
+FC-0157	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, `ALUSrcB=01` seleziona:
+
+- B
+- costante 4
+- immediato esteso
+- immediato esteso shiftato"	Risposta: costante 4	06_exam_training/closed_questions/datapath_filtri.md
+FC-0158	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, `PCSource=10` seleziona:
+
+- ALU output
+- ALUOut branch target
+- jump target
+- MDR"	Risposta: jump target	06_exam_training/closed_questions/datapath_filtri.md
+FC-0159	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, `PCWriteCond` scrive il PC:
+
+- sempre
+- solo se anche `Zero` e' attivo
+- solo per `lw`
+- solo se `RegWrite=1`"	Risposta: solo se anche `Zero` e' attivo	06_exam_training/closed_questions/datapath_filtri.md
+FC-0160	official_closed	chiusa	ufficiale_kb	datapath	"La control unit multi-ciclo puo' essere rappresentata come:
+
+- un circuito puramente combinatorio senza stato
+- una FSM
+- una ALU
+- una data memory"	Risposta: una FSM	06_exam_training/closed_questions/datapath_filtri.md
+FC-0161	official_closed	chiusa	ufficiale_kb	datapath	"Nel circuito sequenziale per il controllo, lo state register memorizza:
+
+- lo stato corrente
+- il dato letto dalla memoria
+- il campo immediate
+- il risultato della ALU"	Risposta: lo stato corrente	06_exam_training/closed_questions/datapath_filtri.md
+FC-0162	official_closed	chiusa	ufficiale_kb	datapath	"Quale tra queste istruzioni e' aritmetico-logica nel subset considerato?
+
+- `add`
+- `lw`
+- `sw`
+- `beq`"	Risposta: `add`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0163	official_closed	chiusa	ufficiale_kb	datapath	"Quale tra queste istruzioni e' memory-reference?
+
+- `add`
+- `lw`
+- `beq`
+- `j`"	Risposta: `lw`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0164	official_closed	chiusa	ufficiale_kb	datapath	"Quale tra queste istruzioni e' control-flow?
+
+- `sub`
+- `or`
+- `lw`
+- `beq`"	Risposta: `beq`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0165	official_closed	chiusa	ufficiale_kb	datapath	"Per realizzare un datapath, il primo passo e':
+
+- stabilire il set di istruzioni da implementare
+- scegliere casualmente i mux
+- scrivere direttamente il codice assembly
+- eliminare la control unit"	Risposta: stabilire il set di istruzioni da implementare	06_exam_training/closed_questions/datapath_filtri.md
+FC-0166	official_closed	chiusa	ufficiale_kb	datapath	"Durante il fetch, l'indirizzo dell'istruzione da leggere si trova in:
+
+- PC
+- ALUOut
+- MDR
+- RegWrite"	Risposta: PC	06_exam_training/closed_questions/datapath_filtri.md
+FC-0167	official_closed	chiusa	ufficiale_kb	datapath	"Durante il fetch, dopo la lettura dell'istruzione, il PC viene:
+
+- decrementato di 4
+- incrementato di 4
+- azzerato
+- copiato nel register file"	Risposta: incrementato di 4	06_exam_training/closed_questions/datapath_filtri.md
+FC-0168	official_closed	chiusa	ufficiale_kb	datapath	"Nel decode, il processore identifica il tipo di istruzione usando:
+
+- opcode
+- solo il PC
+- solo MemWrite
+- solo il dato letto dalla memoria"	Risposta: opcode	06_exam_training/closed_questions/datapath_filtri.md
+FC-0169	official_closed	chiusa	ufficiale_kb	datapath	"Se necessario, per identificare l'operazione specifica il processore usa anche:
+
+- `PCSrc`
+- funct code
+- `MemtoReg`
+- `Write data`"	Risposta: funct code	06_exam_training/closed_questions/datapath_filtri.md
+FC-0170	official_closed	chiusa	ufficiale_kb	datapath	"Per implementare il fetch servono:
+
+- instruction memory, PC e adder
+- solo data memory
+- solo register file
+- solo multiplexer"	Risposta: instruction memory, PC e adder	06_exam_training/closed_questions/datapath_filtri.md
+FC-0171	official_closed	chiusa	ufficiale_kb	datapath	"Per `lw` e `sw`, oltre a register file e ALU servono:
+
+- solo il PC
+- data memory e sign-extension unit
+- solo shift left 2
+- solo jump address"	Risposta: data memory e sign-extension unit	06_exam_training/closed_questions/datapath_filtri.md
+FC-0172	official_closed	chiusa	ufficiale_kb	datapath	"Per `beq`, il datapath usa la ALU per:
+
+- scrivere sempre in memoria
+- valutare la condizione del branch
+- incrementare sempre il registro destinazione
+- scegliere il campo funct"	Risposta: valutare la condizione del branch	06_exam_training/closed_questions/datapath_filtri.md
+FC-0173	official_closed	chiusa	ufficiale_kb	datapath	"Nel single-cycle, ogni istruzione viene eseguita:
+
+- in un ciclo di clock
+- in un numero variabile di cicli
+- sempre in due cicli
+- senza clock"	Risposta: in un ciclo di clock	06_exam_training/closed_questions/datapath_filtri.md
+FC-0174	official_closed	chiusa	ufficiale_kb	datapath	"Lo svantaggio principale del single-cycle indicato nella lezione e':
+
+- impossibilita di eseguire `lw`
+- spreco di tempo
+- assenza di ALU
+- impossibilita di usare il PC"	Risposta: spreco di tempo	06_exam_training/closed_questions/datapath_filtri.md
+FC-0175	official_closed	chiusa	ufficiale_kb	datapath	"Nel multi-ciclo, istruzioni di tipo diverso:
+
+- devono durare sempre un ciclo
+- possono essere eseguite in un numero diverso di cicli
+- non usano il clock
+- non usano il datapath"	Risposta: possono essere eseguite in un numero diverso di cicli	06_exam_training/closed_questions/datapath_filtri.md
+FC-0176	official_closed	chiusa	ufficiale_kb	datapath	"In MIPS, l'indirizzo sequenziale dell'istruzione successiva e':
+
+- `PC + 1`
+- `PC + 2`
+- `PC + 4`
+- `PC << 2`"	Risposta: `PC + 4`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0177	official_closed	chiusa	ufficiale_kb	datapath	"Il register file MIPS ha numeri di registro larghi:
+
+- 4 bit
+- 5 bit
+- 16 bit
+- 32 bit"	Risposta: 5 bit	06_exam_training/closed_questions/datapath_filtri.md
+FC-0178	official_closed	chiusa	ufficiale_kb	datapath	"Perche' i numeri di registro sono larghi 5 bit?
+
+- perche' le istruzioni sono lunghe 5 byte
+- perche' ci sono 32 registri, cioe' `2^5`
+- perche' il PC e' di 5 bit
+- perche' ogni registro contiene 5 parole"	Risposta: perche' ci sono 32 registri, cioe' `2^5`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0179	official_closed	chiusa	ufficiale_kb	datapath	"Nel datapath single-cycle, una istruzione viene eseguita:
+
+- in un solo ciclo di clock
+- sempre in cinque cicli
+- solo in mezzo ciclo
+- con una FSM di piu' stati"	Risposta: in un solo ciclo di clock	06_exam_training/closed_questions/datapath_filtri.md
+FC-0180	official_closed	chiusa	ufficiale_kb	datapath	"Perche' il datapath single-cycle usa instruction memory e data memory separate?
+
+- perche' istruzioni e dati hanno sempre formato diverso
+- perche' e' sempre meno costoso
+- perche' in un ciclo puo' servire accedere sia all'istruzione sia ai dati
+- perche' il register file non puo' essere letto"	Risposta: perche' in un ciclo puo' servire accedere sia all'istruzione sia ai dati	06_exam_training/closed_questions/datapath_filtri.md
+FC-0181	official_closed	chiusa	ufficiale_kb	datapath	"Per una istruzione R-format, `RegDst` vale:
+
+- 0
+- 1
+- X sempre
+- uguale a `Zero`"	Risposta: 1	06_exam_training/closed_questions/datapath_filtri.md
+FC-0182	official_closed	chiusa	ufficiale_kb	datapath	"Per una `lw`, `MemtoReg` deve selezionare:
+
+- ALU result
+- dato letto da data memory
+- branch target
+- PC+4"	Risposta: dato letto da data memory	06_exam_training/closed_questions/datapath_filtri.md
+FC-0183	official_closed	chiusa	ufficiale_kb	datapath	"Per una `sw`, `RegWrite` vale:
+
+- 0
+- 1
+- X
+- uguale a `MemRead`"	Risposta: 0	06_exam_training/closed_questions/datapath_filtri.md
+FC-0184	official_closed	chiusa	ufficiale_kb	datapath	"Per una `beq`, il segnale `Branch` vale:
+
+- 0
+- 1
+- X
+- sempre uguale a `RegWrite`"	Risposta: 1	06_exam_training/closed_questions/datapath_filtri.md
+FC-0185	official_closed	chiusa	ufficiale_kb	datapath	"Il segnale `PCSrc` per `beq` viene ottenuto da:
+
+- `RegWrite AND MemRead`
+- `Branch AND Zero`
+- `ALUSrc OR MemtoReg`
+- solo dal campo `funct`"	Risposta: `Branch AND Zero`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0186	official_closed	chiusa	ufficiale_kb	datapath	"Il branch target address in MIPS si calcola come:
+
+- `PC + offset`
+- `PC + 4 + offset`
+- `PC + 4 + (sign_extend(offset) << 2)`
+- `PC << 2`"	Risposta: `PC + 4 + (sign_extend(offset) << 2)`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0187	official_closed	chiusa	ufficiale_kb	datapath	"Per confrontare i registri in `beq`, la ALU esegue tipicamente:
+
+- addizione
+- sottrazione
+- OR
+- shift left 2"	Risposta: sottrazione	06_exam_training/closed_questions/datapath_filtri.md
+FC-0188	official_closed	chiusa	ufficiale_kb	datapath	"Il segnale `Zero` della ALU e' usato in `beq` per capire se:
+
+- i due registri sono uguali
+- il PC e' nullo
+- la memoria e' vuota
+- il registro destinazione e' `rd`"	Risposta: i due registri sono uguali	06_exam_training/closed_questions/datapath_filtri.md
+FC-0189	official_closed	chiusa	ufficiale_kb	datapath	"Nel datapath multicycle, `IR` indica:
+
+- Instruction Register
+- Immediate Register
+- Internal RAM
+- Instruction Reset"	Risposta: Instruction Register	06_exam_training/closed_questions/datapath_filtri.md
+FC-0190	official_closed	chiusa	ufficiale_kb	datapath	"Nel datapath multicycle, `MDR` conserva:
+
+- il valore del PC
+- il dato letto dalla memoria
+- il codice ALUOp
+- il branch target sempre"	Risposta: il dato letto dalla memoria	06_exam_training/closed_questions/datapath_filtri.md
+FC-0191	official_closed	chiusa	ufficiale_kb	datapath	"Nel multicycle, la control unit e' spesso rappresentata come:
+
+- una sola porta AND
+- una FSM
+- una memoria dati
+- un registro MIPS"	Risposta: una FSM	06_exam_training/closed_questions/datapath_filtri.md
+FC-0192	official_closed	chiusa	ufficiale_kb	datapath	"Una eccezione e':
+
+- un evento sincrono generato all'interno del processore
+- un evento asincrono generato sempre da I/O
+- una normale istruzione di salto
+- un registro del coprocessore 0"	Risposta: un evento sincrono generato all'interno del processore	06_exam_training/closed_questions/datapath_filtri.md
+FC-0193	official_closed	chiusa	ufficiale_kb	datapath	"Una interruzione e':
+
+- un evento sempre causato da overflow
+- un evento asincrono esterno al processore
+- una istruzione non valida
+- il contenuto del registro `EPC`"	Risposta: un evento asincrono esterno al processore	06_exam_training/closed_questions/datapath_filtri.md
+FC-0194	official_closed	chiusa	ufficiale_kb	datapath	"Nel modello MIPS della lezione, la causa dell'eccezione viene salvata in:
+
+- `EPC`
+- `Cause`
+- `MDR`
+- `ALUOut`"	Risposta: `Cause`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0195	official_closed	chiusa	ufficiale_kb	datapath	"Nel modello multi-ciclo della lezione, quando avviene una eccezione si salva:
+
+- `EPC <- PC + 4`
+- `EPC <- PC - 4`
+- `EPC <- MDR`
+- `EPC <- ALUOut + 4`"	Risposta: `EPC <- PC - 4`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0196	official_closed	chiusa	ufficiale_kb	datapath	"L'indirizzo fisso dell'handler MIPS mostrato nella lezione e':
+
+- `0x00400000`
+- `0x10010000`
+- `0x80000180`
+- `0x00000030`"	Risposta: `0x80000180`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0197	official_closed	chiusa	ufficiale_kb	datapath	"Nel datapath con eccezioni, `PCSource=11` seleziona:
+
+- il branch target in `ALUOut`
+- il jump target
+- l'output diretto della ALU
+- l'indirizzo fisso dell'handler"	Risposta: l'indirizzo fisso dell'handler	06_exam_training/closed_questions/datapath_filtri.md
+FC-0198	official_closed	chiusa	ufficiale_kb	datapath	"Il registro CP0 numero 14 e':
+
+- `Cause`
+- `Status`
+- `EPC`
+- `BadVAddr`"	Risposta: `EPC`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0199	official_closed	chiusa	ufficiale_kb	datapath	"Il registro CP0 numero 13 e':
+
+- `EPC`
+- `BadVAddr`
+- `Cause`
+- `MDR`"	Risposta: `Cause`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0200	official_closed	chiusa	ufficiale_kb	datapath	"Il codice `AdEL` indica:
+
+- address error in load o instruction fetch
+- arithmetic overflow
+- syscall
+- breakpoint"	Risposta: address error in load o instruction fetch	06_exam_training/closed_questions/datapath_filtri.md
+FC-0201	official_closed	chiusa	ufficiale_kb	datapath	"Il codice `Ov` indica:
+
+- address error in store
+- arithmetic overflow
+- reserved instruction
+- hardware interrupt"	Risposta: arithmetic overflow	06_exam_training/closed_questions/datapath_filtri.md
+FC-0202	official_closed	chiusa	ufficiale_kb	datapath	"Nell'esempio di overflow della lezione, dopo l'eccezione il `PC` vale:
+
+- `0x00400030`
+- `0x80000180`
+- `0x10010003`
+- `0x00000000`"	Risposta: `0x80000180`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0203	official_closed	chiusa	ufficiale_kb	datapath	"Nell'esercizio con `lw $t2, 3($t0)` e `$t0 = 0x10010000`, `BadVAddr` vale:
+
+- `0x10010000`
+- `0x10010004`
+- `0x10010003`
+- `0x0040002c`"	Risposta: `0x10010003`	06_exam_training/closed_questions/datapath_filtri.md
+FC-0204	official_closed	chiusa	ufficiale_kb	io	"Nel contesto dei sistemi informatici, l'Input/Output riguarda:
+
+- l'interazione tra CPU e periferiche esterne
+- solo la comunicazione tra registri
+- solo l'esecuzione di istruzioni aritmetiche
+- solo la cache"	Risposta: l'interazione tra CPU e periferiche esterne	06_exam_training/closed_questions/io_filtri.md
+FC-0205	official_closed	chiusa	ufficiale_kb	io	"Il common bus collega:
+
+- processore, memoria e periferiche
+- solo ALU e registri
+- solo CPU e clock
+- solo memoria e cache"	Risposta: processore, memoria e periferiche	06_exam_training/closed_questions/io_filtri.md
+FC-0206	official_closed	chiusa	ufficiale_kb	io	"Quale bus trasporta gli indirizzi?
+
+- Data Bus
+- Address Bus
+- Control Bus
+- Status Bus"	Risposta: Address Bus	06_exam_training/closed_questions/io_filtri.md
+FC-0207	official_closed	chiusa	ufficiale_kb	io	"Quale bus trasporta segnali di controllo e sincronizzazione?
+
+- Data Bus
+- Address Bus
+- Control Bus
+- Register Bus"	Risposta: Control Bus	06_exam_training/closed_questions/io_filtri.md
+FC-0208	official_closed	chiusa	ufficiale_kb	io	"Il principale svantaggio del common bus e' che:
+
+- e' condiviso e puo' diventare collo di bottiglia
+- non permette periferiche diverse
+- non trasporta dati
+- non richiede protocolli"	Risposta: e' condiviso e puo' diventare collo di bottiglia	06_exam_training/closed_questions/io_filtri.md
+FC-0209	official_closed	chiusa	ufficiale_kb	io	"Nel Memory Mapped I/O alcuni indirizzi rappresentano:
+
+- registri di periferiche
+- sempre celle RAM
+- solo istruzioni
+- solo immediati"	Risposta: registri di periferiche	06_exam_training/closed_questions/io_filtri.md
+FC-0210	official_closed	chiusa	ufficiale_kb	io	"Nel Memory Mapped I/O la CPU puo' usare:
+
+- istruzioni load/store
+- solo jump
+- solo add/sub
+- nessuna istruzione"	Risposta: istruzioni load/store	06_exam_training/closed_questions/io_filtri.md
+FC-0211	official_closed	chiusa	ufficiale_kb	io	"Il registro di stato indica tipicamente:
+
+- busy/ready della periferica
+- il Program Counter
+- la frequenza del clock
+- il risultato della ALU"	Risposta: busy/ready della periferica	06_exam_training/closed_questions/io_filtri.md
+FC-0212	official_closed	chiusa	ufficiale_kb	io	"In QTSPIM, la separazione tra indirizzi accessibili solo al sistema operativo e programmi utente:
+
+- e' implementata completamente
+- non e' implementata
+- vale solo per la ALU
+- riguarda solo il registro `$zero`"	Risposta: non e' implementata	06_exam_training/closed_questions/io_filtri.md
+FC-0213	official_closed	chiusa	ufficiale_kb	io	"Nel Programmed I/O, chi controlla il trasferimento?
+
+- la CPU
+- la periferica autonomamente
+- il DMA
+- il linker"	Risposta: la CPU	06_exam_training/closed_questions/io_filtri.md
+FC-0214	official_closed	chiusa	ufficiale_kb	io	"Il polling e':
+
+- interrogazione ripetuta del registro di stato
+- salvataggio del contesto
+- trasferimento diretto memoria-periferica
+- una tecnica di cache"	Risposta: interrogazione ripetuta del registro di stato	06_exam_training/closed_questions/io_filtri.md
+FC-0215	official_closed	chiusa	ufficiale_kb	io	"Il principale svantaggio del busy waiting e':
+
+- la CPU resta occupata e non puo' fare altro
+- la periferica comunica troppo velocemente
+- richiede DMA
+- impedisce l'uso del bus"	Risposta: la CPU resta occupata e non puo' fare altro	06_exam_training/closed_questions/io_filtri.md
+FC-0216	official_closed	chiusa	ufficiale_kb	io	"Un interrupt e':
+
+- un evento asincrono che interrompe il normale flusso della CPU
+- una istruzione aritmetica
+- un registro dati
+- un tipo di bus"	Risposta: un evento asincrono che interrompe il normale flusso della CPU	06_exam_training/closed_questions/io_filtri.md
+FC-0217	official_closed	chiusa	ufficiale_kb	io	"Nell'I/O ad interrupt, la periferica:
+
+- invia un interrupt alla CPU
+- aspetta polling continuo
+- scrive sempre direttamente in RAM
+- modifica il clock"	Risposta: invia un interrupt alla CPU	06_exam_training/closed_questions/io_filtri.md
+FC-0218	official_closed	chiusa	ufficiale_kb	io	"Prima di gestire un interrupt, il sistema deve:
+
+- salvare il contesto del programma corrente
+- cancellare tutti i registri
+- spegnere la periferica
+- azzerare il bus dati"	Risposta: salvare il contesto del programma corrente	06_exam_training/closed_questions/io_filtri.md
+FC-0219	official_closed	chiusa	ufficiale_kb	io	"Secondo la dispensa, rispetto al Programmed I/O la risposta a interrupt puo' avere:
+
+- latenza sempre nulla
+- latenza maggiore perche' la gestione e' piu' complessa
+- nessun overhead
+- assenza di handler"	Risposta: latenza maggiore perche' la gestione e' piu' complessa	06_exam_training/closed_questions/io_filtri.md
+FC-0220	official_closed	chiusa	ufficiale_kb	io	"DMA significa:
+
+- Direct Memory Access
+- Direct MIPS Addressing
+- Data Memory Arithmetic
+- Device Manual Access"	Risposta: Direct Memory Access	06_exam_training/closed_questions/io_filtri.md
+FC-0221	official_closed	chiusa	ufficiale_kb	io	"Con DMA il trasferimento effettivo e' gestito:
+
+- dalla periferica/controller DMA
+- sempre dalla CPU istruzione per istruzione
+- dal compilatore
+- dal Program Counter"	Risposta: dalla periferica/controller DMA	06_exam_training/closed_questions/io_filtri.md
+FC-0222	official_closed	chiusa	ufficiale_kb	io	"Alla fine di un trasferimento DMA, la periferica segnala il completamento tramite:
+
+- interrupt
+- polling
+- istruzione add
+- reset obbligatorio"	Risposta: interrupt	06_exam_training/closed_questions/io_filtri.md
+FC-0223	official_closed	chiusa	ufficiale_kb	io	"QTSPIM supporta DMA?
+
+- si'
+- no, perche' non simula l'hardware necessario
+- solo per tastiera
+- solo per cache"	Risposta: no, perche' non simula l'hardware necessario	06_exam_training/closed_questions/io_filtri.md
+FC-0224	official_closed	chiusa	ufficiale_kb	io	"La banda passante misura:
+
+- dati trasferiti per unita di tempo
+- tempo tra periferica pronta e trasferimento
+- numero di registri
+- durata del clock"	Risposta: dati trasferiti per unita di tempo	06_exam_training/closed_questions/io_filtri.md
+FC-0225	official_closed	chiusa	ufficiale_kb	io	"La latenza misura:
+
+- dati per unita di tempo
+- tempo tra periferica pronta e trasferimento
+- numero di bit del bus
+- dimensione registro dati"	Risposta: tempo tra periferica pronta e trasferimento	06_exam_training/closed_questions/io_filtri.md
+FC-0226	official_closed	chiusa	ufficiale_kb	io	"Secondo la dispensa, quale tecnica ha latenza minima ma spreca CPU?
+
+- Programmed I/O
+- Interrupt I/O
+- DMA
+- Cache I/O"	Risposta: Programmed I/O	06_exam_training/closed_questions/io_filtri.md
+FC-0227	official_closed	chiusa	ufficiale_kb	io	"Secondo la dispensa, quale tecnica ha banda passante massima?
+
+- Programmed I/O
+- Interrupt I/O
+- DMA
+- Polling"	Risposta: DMA	06_exam_training/closed_questions/io_filtri.md
+FC-0228	official_closed	chiusa	ufficiale_kb	io	"Quali tecniche di gestione I/O sono realizzabili in SPIM secondo l'esercitazione?
+
+- Busy wait e interrupt
+- Busy wait, interrupt e DMA
+- Solo DMA
+- Solo interrupt"	Risposta: Busy wait e interrupt	06_exam_training/closed_questions/io_filtri.md
+FC-0229	official_closed	chiusa	ufficiale_kb	io	"Per usare il terminal device SPIM bisogna abilitare:
+
+- Enable Mapped I/O
+- Bare Machine
+- Delayed Branches
+- Floating Point Mode"	Risposta: Enable Mapped I/O	06_exam_training/closed_questions/io_filtri.md
+FC-0230	official_closed	chiusa	ufficiale_kb	io	"Il Receiver del terminal device SPIM:
+
+- legge caratteri ASCII dalla tastiera
+- stampa caratteri sulla console
+- esegue DMA
+- gestisce la ALU"	Risposta: legge caratteri ASCII dalla tastiera	06_exam_training/closed_questions/io_filtri.md
+FC-0231	official_closed	chiusa	ufficiale_kb	io	"Il Transmitter del terminal device SPIM:
+
+- legge caratteri dalla tastiera
+- visualizza caratteri ASCII sulla console
+- calcola indirizzi
+- abilita il clock"	Risposta: visualizza caratteri ASCII sulla console	06_exam_training/closed_questions/io_filtri.md
+FC-0232	official_closed	chiusa	ufficiale_kb	io	"Qual e' l'indirizzo del Receiver Control register?
+
+- `0xffff0000`
+- `0xffff0004`
+- `0xffff0008`
+- `0xffff000c`"	Risposta: `0xffff0000`	06_exam_training/closed_questions/io_filtri.md
+FC-0233	official_closed	chiusa	ufficiale_kb	io	"Qual e' l'indirizzo del Receiver Data register?
+
+- `0xffff0000`
+- `0xffff0004`
+- `0xffff0008`
+- `0xffff000c`"	Risposta: `0xffff0004`	06_exam_training/closed_questions/io_filtri.md
+FC-0234	official_closed	chiusa	ufficiale_kb	io	"Qual e' l'indirizzo del Transmitter Control register?
+
+- `0xffff0000`
+- `0xffff0004`
+- `0xffff0008`
+- `0xffff000c`"	Risposta: `0xffff0008`	06_exam_training/closed_questions/io_filtri.md
+FC-0235	official_closed	chiusa	ufficiale_kb	io	"Qual e' l'indirizzo del Transmitter Data register?
+
+- `0xffff0000`
+- `0xffff0004`
+- `0xffff0008`
+- `0xffff000c`"	Risposta: `0xffff000c`	06_exam_training/closed_questions/io_filtri.md
+FC-0236	official_closed	chiusa	ufficiale_kb	io	"Nel Receiver Control, il bit 0 indica:
+
+- keyboard ready bit
+- interrupt enable bit
+- codice ASCII
+- exception level"	Risposta: keyboard ready bit	06_exam_training/closed_questions/io_filtri.md
+FC-0237	official_closed	chiusa	ufficiale_kb	io	"Nel Receiver Control, il bit 1 indica:
+
+- ready bit
+- keyboard interrupt enable bit
+- byte ricevuto
+- Program Counter"	Risposta: keyboard interrupt enable bit	06_exam_training/closed_questions/io_filtri.md
+FC-0238	official_closed	chiusa	ufficiale_kb	io	"La lettura del Receiver Data register:
+
+- riporta a 0 il ready bit del Receiver Control
+- abilita automaticamente DMA
+- scrive sulla console
+- imposta il ready bit del Transmitter a 0"	Risposta: riporta a 0 il ready bit del Receiver Control	06_exam_training/closed_questions/io_filtri.md
+FC-0239	official_closed	chiusa	ufficiale_kb	io	"Se il ready bit del Transmitter Control e' 0 e si scrive nel Transmitter Data:
+
+- i dati scritti vengono ignorati
+- il carattere viene comunque stampato
+- viene generato DMA
+- viene azzerato il Cause register"	Risposta: i dati scritti vengono ignorati	06_exam_training/closed_questions/io_filtri.md
+FC-0240	official_closed	chiusa	ufficiale_kb	io	"Quale registro del Coprocessore 0 contiene interrupt mask e interrupt enable?
+
+- Status
+- Cause
+- EPC
+- Config"	Risposta: Status	06_exam_training/closed_questions/io_filtri.md
+FC-0241	official_closed	chiusa	ufficiale_kb	io	"Quale registro del Coprocessore 0 contiene exception type e pending interrupt bits?
+
+- Status
+- Cause
+- EPC
+- Count"	Risposta: Cause	06_exam_training/closed_questions/io_filtri.md
+FC-0242	official_closed	chiusa	ufficiale_kb	io	"Nel Status register, il bit 0 indica:
+
+- interrupt enable globale
+- receiver ready
+- codice ASCII
+- indirizzo Transmitter Data"	Risposta: interrupt enable globale	06_exam_training/closed_questions/io_filtri.md
+FC-0243	official_closed	chiusa	ufficiale_kb	io	"Nel caso di interrupt, i bit dell'exception code nel Cause register sono impostati a:
+
+- 0
+- 1
+- 8
+- `0xffff0000`"	Risposta: 0	06_exam_training/closed_questions/io_filtri.md
+FC-0244	official_closed	chiusa	ufficiale_kb	io	"DMA significa:
+
+- Direct Memory Access
+- Direct MIPS Access
+- Data Memory Allocation
+- Device Mapped Addressing"	Risposta: Direct Memory Access	06_exam_training/closed_questions/io_filtri.md
+FC-0245	official_closed	chiusa	ufficiale_kb	io	"Il DMA permette principalmente di:
+
+- rendere la periferica autonoma nell'accesso alla memoria
+- eliminare completamente la memoria
+- eseguire solo busy wait
+- sostituire il clock della CPU"	Risposta: rendere la periferica autonoma nell'accesso alla memoria	06_exam_training/closed_questions/io_filtri.md
+FC-0246	official_closed	chiusa	ufficiale_kb	io	"Il DMA e' particolarmente utile quando bisogna:
+
+- trasferire velocemente grosse quantita di dati
+- trasferire un solo bit ogni tanto
+- evitare qualunque accesso alla memoria
+- eseguire istruzioni aritmetiche"	Risposta: trasferire velocemente grosse quantita di dati	06_exam_training/closed_questions/io_filtri.md
+FC-0247	official_closed	chiusa	ufficiale_kb	io	"Per usare DMA, oltre ai registri stato e dati, servono registri per:
+
+- indirizzo di memoria e quantita dati
+- opcode e funct
+- PC e IR
+- solo ready e interrupt enable"	Risposta: indirizzo di memoria e quantita dati	06_exam_training/closed_questions/io_filtri.md
+FC-0248	official_closed	chiusa	ufficiale_kb	io	"Nel passo di predisposizione DMA, la CPU imposta:
+
+- luogo in memoria e quantita di dati
+- solo il registro ALU
+- solo il Program Counter
+- solo il ready bit del clock"	Risposta: luogo in memoria e quantita di dati	06_exam_training/closed_questions/io_filtri.md
+FC-0249	official_closed	chiusa	ufficiale_kb	io	"Nel passo di attivazione DMA, la CPU:
+
+- fa partire il trasferimento con un bit nel registro di stato/controllo
+- trasferisce tutti i dati manualmente
+- resta obbligatoriamente in busy wait
+- cancella il registro dati"	Risposta: fa partire il trasferimento con un bit nel registro di stato/controllo	06_exam_training/closed_questions/io_filtri.md
+FC-0250	official_closed	chiusa	ufficiale_kb	io	"Durante un trasferimento elementare DMA, la periferica:
+
+- accede alla memoria e aggiorna puntatore/contatore
+- chiede alla CPU di eseguire ogni istruzione
+- ignora il contatore
+- usa solo il registro PC"	Risposta: accede alla memoria e aggiorna puntatore/contatore	06_exam_training/closed_questions/io_filtri.md
+FC-0251	official_closed	chiusa	ufficiale_kb	io	"Nel DMA, quando `Cont = 0`:
+
+- il trasferimento e' finito
+- parte sempre un nuovo trasferimento elementare
+- la CPU entra in busy wait
+- il registro dati viene ignorato"	Risposta: il trasferimento e' finito	06_exam_training/closed_questions/io_filtri.md
+FC-0252	official_closed	chiusa	ufficiale_kb	io	"Il modo piu' efficace per notificare alla CPU la fine di un trasferimento DMA e':
+
+- generare un interrupt finale
+- busy wait continuo
+- cancellare la memoria
+- disabilitare il bus dati"	Risposta: generare un interrupt finale	06_exam_training/closed_questions/io_filtri.md
+FC-0253	official_closed	chiusa	ufficiale_kb	io	"Con DMA, secondo il materiale, la banda passante e':
+
+- massima
+- minima
+- nulla
+- indipendente dal bus"	Risposta: massima	06_exam_training/closed_questions/io_filtri.md
+FC-0254	official_closed	chiusa	ufficiale_kb	io	"Con DMA, la latenza residua e' dovuta principalmente:
+
+- al tempo per ottenere accesso al bus
+- all'esecuzione di una istruzione CPU per ogni dato
+- al busy wait
+- alla mancanza del registro dati"	Risposta: al tempo per ottenere accesso al bus	06_exam_training/closed_questions/io_filtri.md
+FC-0255	official_closed	chiusa	ufficiale_kb	io	"Nel corso vengono trattati nel dettaglio i meccanismi di arbitraggio bus del DMA?
+
+- si', completamente
+- no, viene solo indicato che richiedono controllo e complessita aggiuntiva
+- si', ma solo in MIPS assembly
+- no, perche' non servono mai"	Risposta: no, viene solo indicato che richiedono controllo e complessita aggiuntiva	06_exam_training/closed_questions/io_filtri.md
+FC-0256	official_closed	chiusa	ufficiale_kb	io	"Gli interrupt servono principalmente a:
+
+- liberare la CPU dal busy wait
+- obbligare la CPU a interrogare sempre la periferica
+- eliminare il bus
+- sostituire la memoria"	Risposta: liberare la CPU dal busy wait	06_exam_training/closed_questions/io_filtri.md
+FC-0257	official_closed	chiusa	ufficiale_kb	io	"La linea di richiesta interrupt serve a:
+
+- trasmettere alla CPU l'informazione di pronto/richiesta della periferica
+- trasferire direttamente istruzioni MIPS
+- contenere il dato ASCII
+- sostituire il registro dati"	Risposta: trasmettere alla CPU l'informazione di pronto/richiesta della periferica	06_exam_training/closed_questions/io_filtri.md
+FC-0258	official_closed	chiusa	ufficiale_kb	io	"Quando una periferica genera interrupt, la CPU esegue una routine situata:
+
+- in una locazione nota nello spazio riservato al kernel
+- in un registro ALU
+- sempre nello stack utente
+- nel registro dati della periferica"	Risposta: in una locazione nota nello spazio riservato al kernel	06_exam_training/closed_questions/io_filtri.md
+FC-0259	official_closed	chiusa	ufficiale_kb	io	"Quale operazione avviene all'inizio della gestione interrupt?
+
+- salvataggio dello stato della computazione
+- cancellazione della memoria
+- reset obbligatorio della CPU
+- esecuzione di una somma"	Risposta: salvataggio dello stato della computazione	06_exam_training/closed_questions/io_filtri.md
+FC-0260	official_closed	chiusa	ufficiale_kb	io	"Dopo la gestione dell'interrupt, il programma riprende:
+
+- dall'istruzione immediatamente successiva all'ultima eseguita prima dell'interrupt
+- sempre dall'inizio del programma
+- da un indirizzo casuale
+- dal registro dati della periferica"	Risposta: dall'istruzione immediatamente successiva all'ultima eseguita prima dell'interrupt	06_exam_training/closed_questions/io_filtri.md
+FC-0261	official_closed	chiusa	ufficiale_kb	io	"In un sistema con una sola linea di interrupt, il primo problema e':
+
+- identificare quale periferica ha generato l'interrupt
+- calcolare la somma dei registri
+- modificare il clock
+- disabilitare la memoria"	Risposta: identificare quale periferica ha generato l'interrupt	06_exam_training/closed_questions/io_filtri.md
+FC-0262	official_closed	chiusa	ufficiale_kb	io	"Con una sola linea di interrupt condivisa, per identificare la periferica la CPU deve:
+
+- controllare i bit di stato nei registri di stato delle periferiche
+- usare sempre DMA
+- leggere il Program Counter
+- ignorare tutte le periferiche"	Risposta: controllare i bit di stato nei registri di stato delle periferiche	06_exam_training/closed_questions/io_filtri.md
+FC-0263	official_closed	chiusa	ufficiale_kb	io	"La vettorizzazione serve a:
+
+- accelerare l'identificazione della periferica che ha generato l'interrupt
+- rallentare la gestione interrupt
+- eliminare il Cause register
+- impedire l'uso del kernel"	Risposta: accelerare l'identificazione della periferica che ha generato l'interrupt	06_exam_training/closed_questions/io_filtri.md
+FC-0264	official_closed	chiusa	ufficiale_kb	io	"Nel meccanismo vettorizzato, la periferica invia:
+
+- un codice identificativo
+- il Program Counter
+- sempre il dato 0
+- il clock della CPU"	Risposta: un codice identificativo	06_exam_training/closed_questions/io_filtri.md
+FC-0265	official_closed	chiusa	ufficiale_kb	io	"Il vettore delle interruzioni contiene:
+
+- gli indirizzi di inizio dei diversi gestori
+- solo dati utente
+- le istruzioni aritmetiche della ALU
+- il registro dati della periferica"	Risposta: gli indirizzi di inizio dei diversi gestori	06_exam_training/closed_questions/io_filtri.md
+FC-0266	official_closed	chiusa	ufficiale_kb	io	"Secondo le slide, MIPS32 ha:
+
+- un unico gestore e usa i bit del Cause register
+- un gestore separato per ogni periferica tramite vettore
+- nessun Cause register
+- solo interrupt non mascherabili"	Risposta: un unico gestore e usa i bit del Cause register	06_exam_training/closed_questions/io_filtri.md
+FC-0267	official_closed	chiusa	ufficiale_kb	io	"Il mascheramento permette di:
+
+- disabilitare temporaneamente gli interrupt
+- generare sempre interrupt
+- eliminare il Cause register
+- aumentare il clock"	Risposta: disabilitare temporaneamente gli interrupt	06_exam_training/closed_questions/io_filtri.md
+FC-0268	official_closed	chiusa	ufficiale_kb	io	"Senza mascheramento, i bit del Cause register vengono:
+
+- messi in OR
+- sempre ignorati
+- messi in XOR con il PC
+- cancellati"	Risposta: messi in OR	06_exam_training/closed_questions/io_filtri.md
+FC-0269	official_closed	chiusa	ufficiale_kb	io	"Nel mascheramento globale, se il bit globale vale 0:
+
+- l'interrupt non viene generato
+- l'interrupt viene sempre generato
+- il Cause register viene cancellato
+- il bus viene disabilitato"	Risposta: l'interrupt non viene generato	06_exam_training/closed_questions/io_filtri.md
+FC-0270	official_closed	chiusa	ufficiale_kb	io	"Nel MIPS, secondo le slide, per il mascheramento vengono usati:
+
+- i bit dall'8 al 15 dello Status register
+- il registro ALU
+- il registro dati della periferica
+- il Program Counter"	Risposta: i bit dall'8 al 15 dello Status register	06_exam_training/closed_questions/io_filtri.md
+FC-0271	official_closed	chiusa	ufficiale_kb	io	"Le interruzioni non mascherabili servono per:
+
+- situazioni di emergenza
+- trasferimenti aritmetici
+- evitare sempre il kernel
+- sostituire il bus dati"	Risposta: situazioni di emergenza	06_exam_training/closed_questions/io_filtri.md
+FC-0272	official_closed	chiusa	ufficiale_kb	io	"Rispetto al controllo di programma, la gestione ad interrupt ha generalmente:
+
+- minore banda passante e maggiore latenza
+- maggiore banda passante e minore latenza
+- banda infinita
+- latenza nulla"	Risposta: minore banda passante e maggiore latenza	06_exam_training/closed_questions/io_filtri.md
+FC-0273	official_closed	chiusa	ufficiale_kb	io	"Nel modello didattico del corso, il bus unico viene usato per:
+
+- memoria e periferiche
+- solo ALU
+- solo clock
+- solo registri floating point"	Risposta: memoria e periferiche	06_exam_training/closed_questions/io_filtri.md
+FC-0274	official_closed	chiusa	ufficiale_kb	io	"L'I/O e' definito come:
+
+- insieme di architetture e dispositivi per il trasferimento di informazioni da e verso l'elaboratore
+- solo trasferimento tra ALU e registri
+- solo accesso alla cache
+- solo gestione del clock"	Risposta: insieme di architetture e dispositivi per il trasferimento di informazioni da e verso l'elaboratore	06_exam_training/closed_questions/io_filtri.md
+FC-0275	official_closed	chiusa	ufficiale_kb	io	"I dispositivi di I/O sono eterogenei per:
+
+- velocita, latenze, sincronizzazione e modalita di interazione
+- solo opcode
+- solo numero di registri CPU
+- solo dimensione della ALU"	Risposta: velocita, latenze, sincronizzazione e modalita di interazione	06_exam_training/closed_questions/io_filtri.md
+FC-0276	official_closed	chiusa	ufficiale_kb	io	"Nel corso si considera un bus comune che collega:
+
+- CPU, memoria e periferiche
+- solo ALU e register file
+- solo cache e ALU
+- solo PC e IR"	Risposta: CPU, memoria e periferiche	06_exam_training/closed_questions/io_filtri.md
+FC-0277	official_closed	chiusa	ufficiale_kb	io	"Il bus dati serve a trasferire:
+
+- dati e istruzioni da e verso dispositivi
+- solo segnali di controllo
+- solo indirizzi
+- solo clock"	Risposta: dati e istruzioni da e verso dispositivi	06_exam_training/closed_questions/io_filtri.md
+FC-0278	official_closed	chiusa	ufficiale_kb	io	"Il bus di controllo trasporta:
+
+- informazioni sulle operazioni e sincronizzazione tra dispositivi
+- solo dati
+- solo indirizzi
+- solo codice ASCII"	Risposta: informazioni sulle operazioni e sincronizzazione tra dispositivi	06_exam_training/closed_questions/io_filtri.md
+FC-0279	official_closed	chiusa	ufficiale_kb	io	"Il bus degli indirizzi trasporta:
+
+- indirizzi di memoria o di periferica
+- solo dati
+- solo segnali ready
+- solo interrupt acknowledge"	Risposta: indirizzi di memoria o di periferica	06_exam_training/closed_questions/io_filtri.md
+FC-0280	official_closed	chiusa	ufficiale_kb	io	"Un vantaggio del bus di sistema comune e':
+
+- elevata flessibilita
+- gestione sempre banale del canale condiviso
+- assenza di periferiche
+- eliminazione della memoria"	Risposta: elevata flessibilita	06_exam_training/closed_questions/io_filtri.md
+FC-0281	official_closed	chiusa	ufficiale_kb	io	"Uno svantaggio del bus comune e':
+
+- gestione complessa del canale condiviso
+- impossibilita di trasferire dati
+- assenza del bus indirizzi
+- assenza di bus controllo"	Risposta: gestione complessa del canale condiviso	06_exam_training/closed_questions/io_filtri.md
+FC-0282	official_closed	chiusa	ufficiale_kb	io	"Le interfacce delle periferiche hanno:
+
+- componente hardware e componente software
+- solo ALU
+- solo Program Counter
+- solo clock"	Risposta: componente hardware e componente software	06_exam_training/closed_questions/io_filtri.md
+FC-0283	official_closed	chiusa	ufficiale_kb	io	"Una interfaccia di periferica contiene:
+
+- registri dati/buffer e registri di stato
+- solo registri floating point
+- solo istruzioni jump
+- solo cache lines"	Risposta: registri dati/buffer e registri di stato	06_exam_training/closed_questions/io_filtri.md
+FC-0284	official_closed	chiusa	ufficiale_kb	io	"Nel memory-mapped I/O, i registri della periferica:
+
+- sono mappati in memoria
+- sono sempre dentro la ALU
+- non hanno indirizzo
+- sono accessibili solo con istruzioni branch"	Risposta: sono mappati in memoria	06_exam_training/closed_questions/io_filtri.md
+FC-0285	official_closed	chiusa	ufficiale_kb	io	"I registri memory-mapped delle periferiche sono accessibili direttamente da un programma utente?
+
+- si', sempre
+- no, il programma utente deve passare dal sistema operativo
+- solo se usa add
+- solo se usa sub"	Risposta: no, il programma utente deve passare dal sistema operativo	06_exam_training/closed_questions/io_filtri.md
+FC-0286	official_closed	chiusa	ufficiale_kb	io	"Dal punto di vista della CPU, l'accesso a una periferica memory-mapped e' simile a:
+
+- accesso alla memoria, per esempio con lw/sw
+- esecuzione di una somma
+- fetch del clock
+- incremento automatico del PC"	Risposta: accesso alla memoria, per esempio con lw/sw	06_exam_training/closed_questions/io_filtri.md
+FC-0287	official_closed	chiusa	ufficiale_kb	io	"Nel Programmed I/O la periferica ha ruolo:
+
+- passivo
+- autonomo come nel DMA
+- identico alla CPU
+- di interrupt controller"	Risposta: passivo	06_exam_training/closed_questions/io_filtri.md
+FC-0288	official_closed	chiusa	ufficiale_kb	io	"Nel Programmed I/O la CPU:
+
+- si occupa sia del controllo sia del trasferimento dati
+- non interviene mai
+- usa sempre DMA
+- non legge mai il registro stato"	Risposta: si occupa sia del controllo sia del trasferimento dati	06_exam_training/closed_questions/io_filtri.md
+FC-0289	official_closed	chiusa	ufficiale_kb	io	"Lo svantaggio principale del Programmed I/O e':
+
+- CPU bloccata in busy waiting
+- impossibilita di trasferire dati
+- assenza di ready bit
+- assenza di bus dati"	Risposta: CPU bloccata in busy waiting	06_exam_training/closed_questions/io_filtri.md
+FC-0290	official_closed	chiusa	ufficiale_kb	io	"Un interrupt e':
+
+- evento asincrono che interrompe il normale funzionamento del processore
+- istruzione aritmetica
+- registro dati
+- bus indirizzi"	Risposta: evento asincrono che interrompe il normale funzionamento del processore	06_exam_training/closed_questions/io_filtri.md
+FC-0291	official_closed	chiusa	ufficiale_kb	io	"La periferica avvisa la CPU attivando:
+
+- interrupt request
+- Program Counter
+- ALUOp
+- Data segment"	Risposta: interrupt request	06_exam_training/closed_questions/io_filtri.md
+FC-0292	official_closed	chiusa	ufficiale_kb	io	"La CPU informa la periferica di aver rilevato l'interrupt tramite:
+
+- interrupt acknowledge
+- opcode
+- funct
+- Stack Pointer"	Risposta: interrupt acknowledge	06_exam_training/closed_questions/io_filtri.md
+FC-0293	official_closed	chiusa	ufficiale_kb	io	"Un vantaggio dell'I/O ad interrupt rispetto al Programmed I/O e':
+
+- la CPU non fa piu' busy waiting
+- la CPU non gestisce mai il trasferimento
+- non serve contesto
+- non serve periferica"	Risposta: la CPU non fa piu' busy waiting	06_exam_training/closed_questions/io_filtri.md
+FC-0294	official_closed	chiusa	ufficiale_kb	io	"Il DMA e' usato soprattutto quando:
+
+- si trasferiscono velocemente grandi quantita di dati
+- si trasferisce un solo bit raramente
+- si vuole eliminare la memoria
+- si vuole bloccare la CPU in busy wait"	Risposta: si trasferiscono velocemente grandi quantita di dati	06_exam_training/closed_questions/io_filtri.md
+FC-0295	official_closed	chiusa	ufficiale_kb	io	"Con DMA la periferica:
+
+- diventa autonoma nell'accesso alla memoria
+- resta completamente passiva
+- non puo' accedere alla memoria
+- sostituisce il clock"	Risposta: diventa autonoma nell'accesso alla memoria	06_exam_training/closed_questions/io_filtri.md
+FC-0296	official_closed	chiusa	ufficiale_kb	io	"Per DMA servono due registri aggiuntivi per:
+
+- indirizzo di memoria e quantita di dati
+- opcode e funct
+- PC e IR
+- solo ready e busy"	Risposta: indirizzo di memoria e quantita di dati	06_exam_training/closed_questions/io_filtri.md
+FC-0297	official_closed	chiusa	ufficiale_kb	io	"Alla fine del trasferimento DMA, la periferica:
+
+- invia un interrupt alla CPU
+- entra in busy waiting
+- cancella il bus
+- aggiorna il Program Counter utente"	Risposta: invia un interrupt alla CPU	06_exam_training/closed_questions/io_filtri.md
+FC-0298	official_closed	chiusa	ufficiale_kb	io	"La banda passante misura:
+
+- quantita di dati trasferiti per unita di tempo
+- tempo tra periferica pronta e trasferimento
+- numero di registri
+- durata del clock"	Risposta: quantita di dati trasferiti per unita di tempo	06_exam_training/closed_questions/io_filtri.md
+FC-0299	official_closed	chiusa	ufficiale_kb	io	"La latenza misura:
+
+- tempo tra periferica pronta e dato trasferito
+- quantita di dati per unita di tempo
+- dimensione della ALU
+- numero di istruzioni ISA"	Risposta: tempo tra periferica pronta e dato trasferito	06_exam_training/closed_questions/io_filtri.md
+FC-0300	official_closed	chiusa	ufficiale_kb	io	"Secondo la lezione, Programmed I/O ha:
+
+- banda alta e latenza minima
+- banda minima e latenza massima
+- banda nulla
+- latenza infinita"	Risposta: banda alta e latenza minima	06_exam_training/closed_questions/io_filtri.md
+FC-0301	official_closed	chiusa	ufficiale_kb	io	"Secondo la lezione, Interrupt I/O ha rispetto al Programmed I/O:
+
+- minor banda passante e maggior latenza
+- maggior banda e minor latenza
+- nessuna operazione aggiuntiva
+- latenza sempre nulla"	Risposta: minor banda passante e maggior latenza	06_exam_training/closed_questions/io_filtri.md
+FC-0302	official_closed	chiusa	ufficiale_kb	io	"Secondo la lezione, DMA ha:
+
+- banda massima e latenza minima
+- banda minima e latenza massima
+- busy waiting obbligatorio
+- nessun accesso alla memoria"	Risposta: banda massima e latenza minima	06_exam_training/closed_questions/io_filtri.md
+FC-0303	official_closed	chiusa	ufficiale_kb	io	"Il bus di sistema e' composto da:
+
+- bus dati, bus controllo, bus indirizzi
+- solo Program Counter e ALU
+- solo cache e clock
+- solo registro dati e registro istruzioni"	Risposta: bus dati, bus controllo, bus indirizzi	06_exam_training/closed_questions/io_filtri.md
+FC-0304	official_closed	chiusa	ufficiale_kb	io	"Nel modello del corso, la memoria utente arriva fino a:
+
+- `0x7FFFFFFC`
+- `0xFFFF0000`
+- `0x00000000`
+- `0x80000180`"	Risposta: `0x7FFFFFFC`	06_exam_training/closed_questions/io_filtri.md
+FC-0305	official_closed	chiusa	ufficiale_kb	io	"Memory Mapped I/O significa che:
+
+- i registri della periferica appaiono in memoria
+- la memoria viene eliminata
+- la CPU non usa indirizzi
+- tutte le periferiche usano DMA"	Risposta: i registri della periferica appaiono in memoria	06_exam_training/closed_questions/io_filtri.md
+FC-0306	official_closed	chiusa	ufficiale_kb	io	"La selezione della periferica si attiva quando:
+
+- sul bus indirizzi compare la combinazione corrispondente al suo indirizzo
+- il bus dati vale sempre zero
+- il clock e' spento
+- la CPU esegue sempre una syscall"	Risposta: sul bus indirizzi compare la combinazione corrispondente al suo indirizzo	06_exam_training/closed_questions/io_filtri.md
+FC-0307	official_closed	chiusa	ufficiale_kb	io	"I due registri principali di interfaccia di una periferica sono:
+
+- registro di stato e registro dati
+- PC e IR
+- ALU e control unit
+- registro opcode e funct"	Risposta: registro di stato e registro dati	06_exam_training/closed_questions/io_filtri.md
+FC-0308	official_closed	chiusa	ufficiale_kb	io	"Il registro di stato:
+
+- rappresenta lo stato della periferica ed e' letto dalla CPU
+- contiene sempre il codice macchina
+- e' il Program Counter
+- contiene solo indirizzi di salto"	Risposta: rappresenta lo stato della periferica ed e' letto dalla CPU	06_exam_training/closed_questions/io_filtri.md
+FC-0309	official_closed	chiusa	ufficiale_kb	io	"PCSPIM simula:
+
+- console alfanumerica e tastiera utente
+- hard disk e scheda video reale
+- stampante fisica e scanner
+- solo DMA"	Risposta: console alfanumerica e tastiera utente	06_exam_training/closed_questions/io_filtri.md
+FC-0310	official_closed	chiusa	ufficiale_kb	io	"In PCSPIM Receiver e Transmitter sono:
+
+- indipendenti
+- lo stesso dispositivo
+- sempre sincronizzati automaticamente
+- usati solo per DMA"	Risposta: indipendenti	06_exam_training/closed_questions/io_filtri.md
+FC-0311	official_closed	chiusa	ufficiale_kb	io	"Un tasto premuto sulla tastiera in PCSPIM:
+
+- non viene automaticamente mostrato sulla console
+- viene sempre stampato automaticamente
+- cancella il Transmitter
+- genera sempre DMA"	Risposta: non viene automaticamente mostrato sulla console	06_exam_training/closed_questions/io_filtri.md
+FC-0312	official_closed	chiusa	ufficiale_kb	io	"L'indirizzo del Receiver Control e':
+
+- `0xFFFF0000`
+- `0xFFFF0004`
+- `0xFFFF0008`
+- `0xFFFF000C`"	Risposta: `0xFFFF0000`	06_exam_training/closed_questions/io_filtri.md
+FC-0313	official_closed	chiusa	ufficiale_kb	io	"L'indirizzo del Receiver Data e':
+
+- `0xFFFF0000`
+- `0xFFFF0004`
+- `0xFFFF0008`
+- `0xFFFF000C`"	Risposta: `0xFFFF0004`	06_exam_training/closed_questions/io_filtri.md
+FC-0314	official_closed	chiusa	ufficiale_kb	io	"L'indirizzo del Transmitter Control e':
+
+- `0xFFFF0000`
+- `0xFFFF0004`
+- `0xFFFF0008`
+- `0xFFFF000C`"	Risposta: `0xFFFF0008`	06_exam_training/closed_questions/io_filtri.md
+FC-0315	official_closed	chiusa	ufficiale_kb	io	"L'indirizzo del Transmitter Data e':
+
+- `0xFFFF0000`
+- `0xFFFF0004`
+- `0xFFFF0008`
+- `0xFFFF000C`"	Risposta: `0xFFFF000C`	06_exam_training/closed_questions/io_filtri.md
+FC-0316	official_closed	chiusa	ufficiale_kb	io	"Nel Receiver Control, il bit 0 indica:
+
+- Ready
+- Interrupt Enable
+- Data
+- Opcode"	Risposta: Ready	06_exam_training/closed_questions/io_filtri.md
+FC-0317	official_closed	chiusa	ufficiale_kb	io	"Nel Receiver Control, il bit 1 indica:
+
+- Ready
+- Interrupt Enable
+- Data
+- PC"	Risposta: Interrupt Enable	06_exam_training/closed_questions/io_filtri.md
+FC-0318	official_closed	chiusa	ufficiale_kb	io	"Il Receiver Data usa:
+
+- i primi 8 bit per il codice ASCII del tasto premuto
+- tutti i 32 bit per il Program Counter
+- solo il bit 31
+- nessun bit"	Risposta: i primi 8 bit per il codice ASCII del tasto premuto	06_exam_training/closed_questions/io_filtri.md
+FC-0319	official_closed	chiusa	ufficiale_kb	io	"Il codice in Receiver Data e' valido solo se:
+
+- Ready = 1
+- Ready = 0
+- Interrupt Enable = 0 sempre
+- il bus dati e' scollegato"	Risposta: Ready = 1	06_exam_training/closed_questions/io_filtri.md
+FC-0320	official_closed	chiusa	ufficiale_kb	io	"Nel Transmitter Control, Ready = 0 significa:
+
+- Transmitter occupato a scrivere il carattere precedente
+- Transmitter pronto a scrivere
+- Receiver ha ricevuto un carattere
+- interrupt sempre abilitati"	Risposta: Transmitter occupato a scrivere il carattere precedente	06_exam_training/closed_questions/io_filtri.md
+FC-0321	official_closed	chiusa	ufficiale_kb	io	"Se si scrive in Transmitter Data quando Ready = 0:
+
+- il carattere non viene visualizzato e va perso
+- viene sempre stampato
+- viene salvato automaticamente in coda infinita
+- viene generato DMA"	Risposta: il carattere non viene visualizzato e va perso	06_exam_training/closed_questions/io_filtri.md
+FC-0322	official_closed	chiusa	ufficiale_kb	io	"Nel controllo di programma, se la periferica non e' pronta, la CPU:
+
+- continua a controllare lo stato della periferica
+- esegue DMA
+- ignora sempre la periferica
+- passa automaticamente a interrupt vettorizzato"	Risposta: continua a controllare lo stato della periferica	06_exam_training/closed_questions/io_filtri.md
+FC-0323	official_closed	chiusa	ufficiale_kb	io	"Il ciclo in cui la CPU attende controllando continuamente lo stato della periferica e' detto:
+
+- busy wait
+- DMA
+- vettorizzazione
+- cache miss"	Risposta: busy wait	06_exam_training/closed_questions/io_filtri.md
+FC-0324	official_closed	chiusa	ufficiale_kb	io	"Nel controllo di programma, la latenza e' minima perche':
+
+- la CPU controlla continuamente se la periferica e' pronta
+- la CPU non controlla mai la periferica
+- si usa sempre DMA
+- si usa un interrupt non mascherabile"	Risposta: la CPU controlla continuamente se la periferica e' pronta	06_exam_training/closed_questions/io_filtri.md
+FC-0325	official_closed	chiusa	ufficiale_kb	io	"Nei trasferimenti multipli con controllo di programma servono:
+
+- un ciclo interno di busy wait e un ciclo esterno sui dati
+- solo un registro PC
+- solo DMA
+- nessun controllo di stato"	Risposta: un ciclo interno di busy wait e un ciclo esterno sui dati	06_exam_training/closed_questions/io_filtri.md
+FC-0326	official_closed	chiusa	ufficiale_kb	isa	"In MIPS, quanti bit sono riservati all'immediato in una istruzione I-type?
+
+- 5
+- 6
+- 16
+- 32"	Risposta: 16	06_exam_training/closed_questions/isa_filtri.md
+FC-0327	official_closed	chiusa	ufficiale_kb	isa	"Qual e' il range rappresentabile da un immediato signed su 16 bit in complemento a 2?
+
+- 0 ... 65535
+- -32768 ... 32767
+- -32767 ... 32768
+- -65536 ... 65535"	Risposta: -32768 ... 32767	06_exam_training/closed_questions/isa_filtri.md
+FC-0328	official_closed	chiusa	ufficiale_kb	isa	"In `lw $10, 4($8)`, quale registro contiene l'indirizzo base?
+
+- `$10`
+- `$8`
+- `$4`
+- `$0`"	Risposta: `$8`	06_exam_training/closed_questions/isa_filtri.md
+FC-0329	official_closed	chiusa	ufficiale_kb	isa	"In `sw $10, 4($8)`, quale registro contiene il dato da scrivere in memoria?
+
+- `$10`
+- `$8`
+- `$4`
+- `$0`"	Risposta: `$10`	06_exam_training/closed_questions/isa_filtri.md
+FC-0330	official_closed	chiusa	ufficiale_kb	isa	"Gli offset delle istruzioni `lw`/`sw` sono espressi in:
+
+- byte
+- word
+- bit
+- registri"	Risposta: byte	06_exam_training/closed_questions/isa_filtri.md
+FC-0331	official_closed	chiusa	ufficiale_kb	isa	"Quale campo non e' presente nel formato I-type?
+
+- opcode
+- rs
+- rt
+- funct"	Risposta: funct	06_exam_training/closed_questions/isa_filtri.md
+FC-0332	official_closed	chiusa	ufficiale_kb	isa	"Quale istruzione trasferisce una word dalla memoria a un registro?
+
+- `lw`
+- `sw`
+- `add`
+- `slt`"	Risposta: `lw`	06_exam_training/closed_questions/isa_filtri.md
+FC-0333	official_closed	chiusa	ufficiale_kb	isa	"Quale istruzione trasferisce una word da un registro alla memoria?
+
+- `lw`
+- `sw`
+- `addi`
+- `sub`"	Risposta: `sw`	06_exam_training/closed_questions/isa_filtri.md
+FC-0334	official_closed	chiusa	ufficiale_kb	isa	"Se una variabile word e' a offset 56, tre word piu avanti corrisponde a quale offset?
+
+- 59
+- 60
+- 68
+- 72"	Risposta: 68	06_exam_training/closed_questions/isa_filtri.md
+FC-0335	official_closed	chiusa	ufficiale_kb	isa	"Quanti bit ha il campo address nel formato J-type MIPS?
+
+- 16
+- 21
+- 26
+- 32"	Risposta: 26	06_exam_training/closed_questions/isa_filtri.md
+FC-0336	official_closed	chiusa	ufficiale_kb	isa	"Qual e' l'opcode dell'istruzione `j`?
+
+- `000000`
+- `000001`
+- `000010`
+- `000101`"	Risposta: `000010`	06_exam_training/closed_questions/isa_filtri.md
+FC-0337	official_closed	chiusa	ufficiale_kb	isa	"Perche nel formato J-type si aggiungono due zeri a destra all'indirizzo?
+
+- perche gli indirizzi sono sempre pari
+- perche le istruzioni sono allineate a word, quindi gli ultimi 2 bit sono `00`
+- perche il formato J-type ha solo 24 bit
+- perche il PC e' sempre zero"	Risposta: perche le istruzioni sono allineate a word, quindi gli ultimi 2 bit sono `00`	06_exam_training/closed_questions/isa_filtri.md
+FC-0338	official_closed	chiusa	ufficiale_kb	isa	"Quale formula descrive il target di un branch MIPS?
+
+- `target = CA + offset`
+- `target = CA + offset * 4`
+- `target = CA + 4 + offset * 4`
+- `target = PC * 4 + offset`"	Risposta: `target = CA + 4 + offset * 4`	06_exam_training/closed_questions/isa_filtri.md
+FC-0339	official_closed	chiusa	ufficiale_kb	isa	"In `bne $s0, $s1, Exit`, cosa rappresenta `Exit`?
+
+- un registro
+- un opcode
+- una etichetta tradotta dall'assembler in uno spiazzamento
+- un valore immediato sempre positivo"	Risposta: una etichetta tradotta dall'assembler in uno spiazzamento	06_exam_training/closed_questions/isa_filtri.md
+FC-0340	official_closed	chiusa	ufficiale_kb	isa	"Quale modalita di indirizzamento usa tipicamente un branch condizionato MIPS?
+
+- Register addressing
+- Base addressing
+- PC-relative addressing
+- Immediate addressing puro"	Risposta: PC-relative addressing	06_exam_training/closed_questions/isa_filtri.md
+FC-0341	official_closed	chiusa	ufficiale_kb	isa	"Quale modalita di indirizzamento usa `lw $t0, 8($s0)`?
+
+- Immediate addressing
+- Register addressing
+- Base addressing
+- Pseudodirect addressing"	Risposta: Base addressing	06_exam_training/closed_questions/isa_filtri.md
+FC-0342	official_closed	chiusa	ufficiale_kb	isa	"Quale modalita di indirizzamento usa `j Exit`?
+
+- Base addressing
+- PC-relative addressing
+- Pseudodirect addressing
+- Register addressing"	Risposta: Pseudodirect addressing	06_exam_training/closed_questions/isa_filtri.md
+FC-0343	official_closed	chiusa	ufficiale_kb	isa	"Un'istruzione MIPS assemblata occupa:
+
+- 8 bit
+- 16 bit
+- 32 bit
+- dipende dall'istruzione"	Risposta: 32 bit	06_exam_training/closed_questions/isa_filtri.md
+FC-0344	official_closed	chiusa	ufficiale_kb	isa	"La stringa assembly `j xx`, se rappresentata in ASCII con 4 caratteri, occupa:
+
+- 4 bit
+- 8 bit
+- 16 bit
+- 32 bit"	Risposta: 32 bit	06_exam_training/closed_questions/isa_filtri.md
+FC-0345	official_closed	chiusa	ufficiale_kb	isa	"Se l'opcode di un'istruzione MIPS e' `001000`, l'istruzione e':
+
+- `add`
+- `addi`
+- `lw`
+- `j`"	Risposta: `addi`	06_exam_training/closed_questions/isa_filtri.md
+FC-0346	official_closed	chiusa	ufficiale_kb	isa	"Se l'opcode e' 0 in una istruzione MIPS R-type, per identificare l'operazione specifica bisogna guardare:
+
+- `rs`
+- `rt`
+- `rd`
+- `funct`"	Risposta: `funct`	06_exam_training/closed_questions/isa_filtri.md
+FC-0347	official_closed	chiusa	ufficiale_kb	isa	"L'istruzione `lw $4, 0($29)` usa:
+
+- register addressing
+- base addressing
+- pseudodirect addressing
+- PC-relative addressing"	Risposta: base addressing	06_exam_training/closed_questions/isa_filtri.md
+FC-0348	official_closed	chiusa	ufficiale_kb	isa	"In un accesso a una word 14 parole dopo un indirizzo base, l'offset in byte e':
+
+- 14
+- 28
+- 56
+- 64"	Risposta: 56	06_exam_training/closed_questions/isa_filtri.md
+FC-0349	official_closed	chiusa	ufficiale_kb	isa	"Nel formato J-type il campo target e' lungo:
+
+- 16 bit
+- 26 bit
+- 28 bit
+- 32 bit"	Risposta: 26 bit	06_exam_training/closed_questions/isa_filtri.md
+FC-0350	official_closed	chiusa	ufficiale_kb	isa	"Nel calcolo dell'indirizzo di una `j target`, perche vengono aggiunti due zeri finali?
+
+- perche MIPS usa solo indirizzi pari
+- perche le istruzioni sono allineate a multipli di 4 byte
+- perche il target e' signed
+- perche il PC viene azzerato"	Risposta: perche le istruzioni sono allineate a multipli di 4 byte	06_exam_training/closed_questions/isa_filtri.md
+FC-0351	official_closed	chiusa	ufficiale_kb	isa	"L'opcode di `beq` e':
+
+- `000000`
+- `000010`
+- `000100`
+- `000101`"	Risposta: `000100`	06_exam_training/closed_questions/isa_filtri.md
+FC-0352	official_closed	chiusa	ufficiale_kb	isa	"Quale tra queste e' una pseudoistruzione MIPS?
+
+- `add`
+- `and`
+- `move`
+- `sub`"	Risposta: `move`	06_exam_training/closed_questions/isa_filtri.md
+FC-0353	official_closed	chiusa	ufficiale_kb	isa	"Quale istruzione nativa puo copiare `$2` in `$1`?
+
+- `move $1, $2`
+- `add $1, $2, $zero`
+- `li $1, $2`
+- `j $2`"	Risposta: `add $1, $2, $zero`	06_exam_training/closed_questions/isa_filtri.md
+FC-0354	official_closed	chiusa	ufficiale_kb	memoria	"Una RAM da `4096 Kbit` con parola da `4 byte` ha altezza:
+
+- `2^12`
+- `2^15`
+- `2^17`
+- `2^22`"	Risposta: `2^17`	06_exam_training/closed_questions/memoria_filtri.md
+FC-0355	official_closed	chiusa	ufficiale_kb	memoria	"Se una memoria ha `2^17` parole, servono indirizzi di:
+
+- 8 bit
+- 16 bit
+- 17 bit
+- 32 bit"	Risposta: 17 bit	06_exam_training/closed_questions/memoria_filtri.md
+FC-0356	official_closed	chiusa	ufficiale_kb	memoria	"Una memoria con indirizzi di parola da 30 bit e parole da 64 bit ha capacita:
+
+- 1024 MB
+- 4096 MB
+- 8192 MB
+- `2^30 MB`"	Risposta: 8192 MB	06_exam_training/closed_questions/memoria_filtri.md
+FC-0357	official_closed	chiusa	ufficiale_kb	memoria	"Il tempo d'accesso SRAM, secondo l'esercitazione, dipende da posizione, dimensione o tipo di dato?
+
+- solo posizione
+- solo dimensione
+- solo tipo di dato
+- nessuna delle tre"	Risposta: nessuna delle tre	06_exam_training/closed_questions/memoria_filtri.md
+FC-0358	official_closed	chiusa	ufficiale_kb	memoria	"Le DRAM richiedono refresh periodico?
+
+- si
+- no"	Risposta: si	06_exam_training/closed_questions/memoria_filtri.md
+FC-0359	official_closed	chiusa	ufficiale_kb	memoria	"Le DRAM sono generalmente piu' lente delle SRAM?
+
+- si, circa 5-10 volte
+- no, sono piu' veloci
+- hanno la stessa velocita
+- dipende dal tipo di dato"	Risposta: si, circa 5-10 volte	06_exam_training/closed_questions/memoria_filtri.md
+FC-0360	official_closed	chiusa	ufficiale_kb	sequenziali	"Un circuito combinatorio calcola funzioni che dipendono:
+
+- solo dagli input correnti
+- dallo stato precedente
+- dal contenuto dei latch
+- solo dal clock"	Risposta: solo dagli input correnti	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0361	official_closed	chiusa	ufficiale_kb	sequenziali	"In un S-R latch con NOR, cosa succede con `S=0, R=0`?
+
+- mantiene il valore precedente
+- forza `Q=1`
+- forza `Q=0`
+- produce sempre configurazione proibita"	Risposta: mantiene il valore precedente	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0362	official_closed	chiusa	ufficiale_kb	sequenziali	"In un S-R latch con NOR, cosa succede con `S=0, R=1`?
+
+- set
+- reset
+- hold
+- configurazione proibita"	Risposta: reset	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0363	official_closed	chiusa	ufficiale_kb	sequenziali	"In un S-R latch con NOR, cosa succede con `S=1, R=0`?
+
+- set
+- reset
+- hold
+- configurazione proibita"	Risposta: set	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0364	official_closed	chiusa	ufficiale_kb	sequenziali	"In un S-R latch con NOR, la configurazione `S=1, R=1` produce:
+
+- `Q=1, Q'=0`
+- `Q=0, Q'=1`
+- `Q=0, Q'=0`
+- mantiene sempre `Old_Q`"	Risposta: `Q=0, Q'=0`	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0365	official_closed	chiusa	ufficiale_kb	sequenziali	"Perche' `S=1, R=1` e' una configurazione non valida in un S-R latch con NOR?
+
+- perche' produce `Q=1, Q'=1`
+- perche' produce `Q=0, Q'=0`, violando la complementarieta
+- perche' mantiene il valore precedente
+- perche' equivale a reset valido"	Risposta: perche' produce `Q=0, Q'=0`, violando la complementarieta	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0366	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel caso `S=0, R=1, Old_Q=1`, il risultato finale e':
+
+- `Q=1, Q'=0`
+- `Q=0, Q'=1`
+- `Q=0, Q'=0`
+- indefinito"	Risposta: `Q=0, Q'=1`	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0367	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel caso `S=1, R=0, Old_Q=0`, il risultato finale e':
+
+- `Q=1, Q'=0`
+- `Q=0, Q'=1`
+- `Q=0, Q'=0`
+- mantiene sempre `Old_Q=0`"	Risposta: `Q=1, Q'=0`	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0368	official_closed	chiusa	ufficiale_kb	sequenziali	"Un circuito sequenziale calcola funzioni che dipendono anche da:
+
+- solo ingressi correnti
+- uno stato memorizzato
+- solo porte AND
+- solo segnali di reset"	Risposta: uno stato memorizzato	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0369	official_closed	chiusa	ufficiale_kb	sequenziali	"Quale tra questi e' un esempio di circuito sequenziale asincrono?
+
+- SR latch
+- D flip-flop
+- ALU
+- decoder"	Risposta: SR latch	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0370	official_closed	chiusa	ufficiale_kb	sequenziali	"Quale tra questi e' un esempio di circuito sequenziale sincrono?
+
+- SR latch puro
+- Flip-flop
+- porta OR
+- decoder"	Risposta: Flip-flop	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0371	official_closed	chiusa	ufficiale_kb	sequenziali	"La frequenza del clock e':
+
+- `T`
+- `1/T`
+- `T^2`
+- indipendente dal periodo"	Risposta: `1/T`	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0372	official_closed	chiusa	ufficiale_kb	sequenziali	"Il clock e' tipicamente rappresentato come:
+
+- una tensione costante
+- un'onda quadra periodica
+- una porta NOR
+- un indirizzo di memoria"	Risposta: un'onda quadra periodica	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0373	official_closed	chiusa	ufficiale_kb	sequenziali	"Un SR latch con porte NOR e' composto da:
+
+- due porte AND indipendenti
+- due porte NOR concatenate
+- un solo mux
+- una ALU a 1 bit"	Risposta: due porte NOR concatenate	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0374	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel SR latch, `S` significa:
+
+- Set
+- Store
+- Shift
+- Select"	Risposta: Set	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0375	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel SR latch, `R` significa:
+
+- Reset
+- Read
+- Register
+- Ripple"	Risposta: Reset	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0376	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel SR latch, la combinazione `S=0, R=0`:
+
+- mantiene il valore precedente
+- forza Q=1
+- forza Q=0
+- e' sempre instabile"	Risposta: mantiene il valore precedente	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0377	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel SR latch, la combinazione `S=1, R=0`:
+
+- forza Q=1
+- forza Q=0
+- mantiene il valore precedente
+- produce Q=Q'=1"	Risposta: forza Q=1	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0378	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel SR latch, la combinazione `S=0, R=1`:
+
+- forza Q=1
+- forza Q=0
+- mantiene il valore precedente
+- e' il caso di set"	Risposta: forza Q=0	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0379	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel SR latch con NOR, la combinazione `S=1, R=1`:
+
+- mantiene il valore precedente
+- e' sempre corretta
+- viola la complementarieta' tra Q e Q'
+- equivale a clock deasserted"	Risposta: viola la complementarieta' tra Q e Q'	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0380	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel D latch, quando il clock e' deasserted:
+
+- viene mantenuto il valore precedente
+- Q segue sempre D
+- S e R sono entrambi 1
+- il circuito diventa combinatorio puro"	Risposta: viene mantenuto il valore precedente	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0381	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel D latch, quando il clock e' asserted:
+
+- viene memorizzato un valore in funzione di D
+- il valore D viene ignorato
+- il latch e' sempre instabile
+- il clock non ha effetto"	Risposta: viene memorizzato un valore in funzione di D	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0382	official_closed	chiusa	ufficiale_kb	sequenziali	"Un D flip-flop e' realizzato ponendo in serie:
+
+- due D latch, master e slave
+- due ALU
+- due decoder
+- due porte XOR"	Risposta: due D latch, master e slave	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0383	official_closed	chiusa	ufficiale_kb	sequenziali	"Un flip-flop e' tipicamente:
+
+- level-sensitive
+- edge-triggered
+- senza stato
+- sempre asincrono"	Risposta: edge-triggered	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0384	official_closed	chiusa	ufficiale_kb	sequenziali	"Un registro a 32 bit puo' essere costruito con:
+
+- 32 D flip-flop
+- 1 solo latch
+- 32 ALU
+- 1 decoder"	Risposta: 32 D flip-flop	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0385	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel register file, il decoder serve principalmente a:
+
+- selezionare il registro da scrivere
+- sommare due registri
+- invertire il clock
+- generare il valore della ALU"	Risposta: selezionare il registro da scrivere	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0386	official_closed	chiusa	ufficiale_kb	sequenziali	"Nel datapath, il segnale `Write` determina:
+
+- se al fronte di clock il valore D deve essere memorizzato
+- quale operazione fa la ALU
+- la frequenza del clock
+- il valore di Q'"	Risposta: se al fronte di clock il valore D deve essere memorizzato	06_exam_training/closed_questions/sequenziali_filtri.md
+FC-0387	official_open	aperta	ufficiale_kb	alu	Spiega cos'e' la ALU	"Punti:
+
+- Arithmetic Logic Unit;
+- parte del processore che svolge operazioni aritmetico-logiche;
+- insieme di circuiti combinatori;
+- operazioni aritmetiche: add, sub;
+- operazioni logiche: and, or, nor;
+- confronto: slt, beq/bne.
+
+---"	06_exam_training/open_questions/alu_open_questions.md
+FC-0388	official_open	aperta	ufficiale_kb	alu	Spiega come si costruisce una ALU a 1 bit	"Punti:
+
+- blocchi base: AND, OR, inverter, mux, full-adder;
+- AND e OR calcolati in parallelo;
+- full-adder calcola la somma;
+- mux seleziona il risultato;
+- `Operation` decide quale uscita usare.
+
+---"	06_exam_training/open_questions/alu_open_questions.md
+FC-0389	official_open	aperta	ufficiale_kb	alu	Spiega il full-adder	"Punti:
+
+- input: `a`, `b`, `CarryIn`;
+- output: `Sum`, `CarryOut`;
+- `CarryOut` vale 1 se almeno due ingressi valgono 1;
+- formula `CarryOut = a*b + a*CarryIn + b*CarryIn`;
+- `Sum = a XOR b XOR CarryIn`.
+
+---"	06_exam_training/open_questions/alu_open_questions.md
+FC-0390	official_open	aperta	ufficiale_kb	alu	Spiega come la ALU implementa la sottrazione	"Punti:
+
+- in CA2 `a - b = a + (b' + 1)`;
+- si inverte `b`;
+- si mette `CarryIn = 1`;
+- si riusa lo stesso sommatore dell'addizione;
+- `Bnegate` puo' unificare `Binvert` e `CarryIn`.
+
+---"	06_exam_training/open_questions/alu_open_questions.md
+FC-0391	official_open	aperta	ufficiale_kb	alu	Spiega ripple carry	"Punti:
+
+- ALU a 32 bit = 32 ALU a 1 bit;
+- CarryOut di un bit va al CarryIn del successivo;
+- semplice da implementare;
+- possibile lentezza per propagazione del carry.
+
+---"	06_exam_training/open_questions/alu_open_questions.md
+FC-0392	official_open	aperta	ufficiale_kb	alu	Spiega come implementare NOR nella ALU	"Punti:
+
+- NOR = `NOT(a OR b)`;
+- per De Morgan `NOT(a OR b) = NOT a AND NOT b`;
+- invertendo `a` e `b` e selezionando AND si ottiene NOR;
+- servono segnali `Ainvert` e `Binvert`.
+
+---"	06_exam_training/open_questions/alu_open_questions.md
+FC-0393	official_open	aperta	ufficiale_kb	alu	Spiega come la ALU implementa SLT	"Punti:
+
+- `slt rd, rs, rt`;
+- produce 1 se `rs < rt`;
+- si calcola `rs - rt`;
+- se il risultato e' negativo, `rs < rt`;
+- il bit 0 riceve il valore del confronto;
+- gli altri bit vengono posti a 0;
+- usare `Less`.
+
+---"	06_exam_training/open_questions/alu_open_questions.md
+FC-0394	official_open	aperta	ufficiale_kb	alu	Spiega come la ALU implementa BEQ	"Punti:
+
+- `beq rs, rt, label`;
+- si calcola `rs - rt`;
+- se il risultato e' zero, i registri sono uguali;
+- la ALU produce segnale `Zero`;
+- se `Zero = 1`, branch preso per BEQ;
+- per BNE branch preso se `Zero = 0`."	06_exam_training/open_questions/alu_open_questions.md
+FC-0395	official_open	aperta	ufficiale_kb	asm	Tracciare l'esecuzione di istruzioni aritmetiche	"Data una sequenza di `add`/`sub` e valori iniziali nei registri, calcolare i valori finali.
+
+Metodo:
+
+- eseguire una istruzione alla volta;
+- aggiornare solo il registro destinazione;
+- usare valori gia' aggiornati nelle istruzioni successive.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0396	official_open	aperta	ufficiale_kb	asm	Spiegare differenza tra `lw` e `la`	"Punti:
+
+- label = indirizzo;
+- `la` carica indirizzo;
+- `lw` carica contenuto in memoria;
+- offset in byte.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0397	official_open	aperta	ufficiale_kb	asm	Scrivere un ciclo su array di word	"Punti:
+
+- inizializzare puntatore;
+- inizializzare contatore;
+- leggere con `lw`;
+- aggiornare valore;
+- salvare con `sw`;
+- avanzare puntatore di 4;
+- branch per ripetere.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0398	official_open	aperta	ufficiale_kb	asm	Tradurre un if-then-else in MIPS	"Punti:
+
+- usare branch per casi positivi/negativi/zero;
+- usare label `then`, `else`, `fine`;
+- usare `j fine` per non eseguire piu' rami;
+- salvare risultato con `sw`.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0399	official_open	aperta	ufficiale_kb	asm	Spiegare procedure foglia e non foglia	"Punti:
+
+- `jal` salva return address in `$ra`;
+- `jr $ra` ritorna;
+- procedura foglia non chiama altre procedure;
+- procedura non foglia deve salvare `$ra`;
+- stack pointer cresce verso indirizzi piu' bassi;
+- usare `addi $sp, $sp, -4`, `sw`, `lw`, `addi $sp, $sp, 4`.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0400	official_open	aperta	ufficiale_kb	asm	Spiega la catena programmativa	"Punti da includere:
+
+- linguaggio alto livello;
+- compilatore;
+- assembly;
+- assembler;
+- file oggetto;
+- linker;
+- file eseguibile;
+- loader;
+- programma caricato in memoria.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0401	official_open	aperta	ufficiale_kb	asm	Spiega il ruolo dell'assembler	"Punti:
+
+- traduce assembly in linguaggio macchina;
+- gestisce mnemonici;
+- gestisce registri simbolici;
+- gestisce label;
+- costruisce tabella dei simboli;
+- gestisce pseudoistruzioni;
+- lavora in due passi per risolvere riferimenti in avanti.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0402	official_open	aperta	ufficiale_kb	asm	Spiega il ruolo del linker	"Punti:
+
+- unisce file oggetto e librerie;
+- risolve riferimenti interni ed esterni;
+- corregge riferimenti in sospeso;
+- genera il file eseguibile.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0403	official_open	aperta	ufficiale_kb	asm	Spiega il ruolo del loader	"Punti:
+
+- legge intestazione dell'eseguibile;
+- crea spazio di indirizzamento;
+- copia testo e dati in memoria;
+- inizializza registri e stack pointer;
+- chiama startup;
+- startup chiama main;
+- alla fine termina il programma.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0404	official_open	aperta	ufficiale_kb	asm	Spiega le direttive dell'assemblatore	"Punti:
+
+- non sono istruzioni macchina;
+- danno indicazioni all'assembler;
+- `.data`;
+- `.text`;
+- `.word`;
+- `.byte`;
+- `.globl`;
+- servono per segmenti, dati e simboli.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0405	official_open	aperta	ufficiale_kb	asm	Spiega pseudoistruzioni e fai esempi	"Punti:
+
+- pseudoistruzione = assembly senza istruzione macchina corrispondente diretta;
+- tradotta dall'assembler in una sequenza;
+- `li $s0, 4000000` -> `lui` + `ori`;
+- `move $t0, $t1` -> `add $t0, $zero, $t1`.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0406	official_open	aperta	ufficiale_kb	asm	Come si carica una costante di 32 bit in MIPS?	"Punti:
+
+- immediato da 16 bit;
+- dividere costante in parte alta e bassa;
+- `lui` carica parte alta;
+- `ori` completa parte bassa;
+- esempio `4000000 = 0x003D0900`.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0407	official_open	aperta	ufficiale_kb	asm	Spiega `jal` e `jr`	"Punti:
+
+- `jal` significa jump and link;
+- salta alla procedura;
+- salva in `$ra` l'indirizzo dell'istruzione successiva;
+- `$ra` e' registro 31;
+- `jr registro` salta all'indirizzo contenuto nel registro;
+- `jr $ra` torna al chiamante.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0408	official_open	aperta	ufficiale_kb	asm	Spiega il passaggio parametri in MIPS	"Punti:
+
+- `$a0-$a3` per parametri;
+- `$v0-$v1` per risultati;
+- e' una convenzione software;
+- dal punto di vista hardware sono registri normali;
+- parametri possono essere dati o indirizzi;
+- collegamento con `lw` e `la`.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0409	official_open	aperta	ufficiale_kb	asm	Spiega i sei passi di una procedura	"Punti:
+
+1. impostare parametri;
+2. trasferire controllo;
+3. acquisire risorse;
+4. eseguire compito;
+5. mettere risultato in luogo accessibile al chiamante;
+6. restituire controllo.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0410	official_open	aperta	ufficiale_kb	asm	Spiega syscall MIPS	"Punti:
+
+- simula chiamate al sistema operativo;
+- analoga a chiamata a procedura;
+- codice syscall in `$v0`;
+- parametri in `$a0-$a3`;
+- eseguire `syscall`;
+- esempio `print_int` codice 1 per valore;
+- esempio `print_string` codice 4 per indirizzo.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0411	official_open	aperta	ufficiale_kb	asm	Scrivere una procedura che somma due interi	"Punti:
+
+- parametri in `$a0`, `$a1`;
+- risultato in `$v0`;
+- `add $v0, $a0, $a1`;
+- ritorno con `jr $ra`.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0412	official_open	aperta	ufficiale_kb	asm	Calcolare lunghezza di una stringa	"Punti:
+
+- stringa termina con `\0`;
+- passare indirizzo in `$a0`;
+- usare `lb`;
+- incrementare puntatore di 1;
+- contare caratteri fino al terminatore;
+- restituire risultato in `$v0`.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0413	official_open	aperta	ufficiale_kb	asm	Spiega la differenza tra registri `$t` e `$s`	"Punti:
+
+- `$t` sono temporary;
+- procedura chiamata puo' modificarli;
+- se il chiamante vuole conservarli, li salva prima della chiamata;
+- `$s` sono saved temporaries;
+- la procedura chiamata deve preservarli se li usa;
+- si salvano sullo stack.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0414	official_open	aperta	ufficiale_kb	asm	Spiega procedure foglia e non foglia	"Punti:
+
+- foglia = non chiama altre procedure;
+- non foglia = chiama altre procedure;
+- ogni `jal` sovrascrive `$ra`;
+- procedura non foglia deve salvare `$ra`;
+- salvare e ripristinare avviene sullo stack.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0415	official_open	aperta	ufficiale_kb	asm	Spiega uso dello stack nelle procedure	"Punti:
+
+- parametri oltre i primi 4;
+- registri salvati;
+- return address;
+- frame pointer;
+- variabili locali;
+- dati con lifetime limitato alla procedura;
+- stack cresce verso indirizzi piu' bassi;
+- `$sp` decrementato all'inizio e incrementato alla fine.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0416	official_open	aperta	ufficiale_kb	asm	Spiega stack frame, `$sp` e `$fp`	"Punti:
+
+- stack frame = blocco di memoria associato a una procedura;
+- `$sp` punta alla prima parola del frame;
+- `$fp` punta all'ultima parola del frame;
+- frame spesso multiplo di 8 byte;
+- esempio frame da 32 byte:
+  - `addi $sp, $sp, -32`;
+  - `addi $fp, $sp, 28`;
+  - `sw $ra, 0($fp)`.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0417	official_open	aperta	ufficiale_kb	asm	Descrivi prologo ed epilogo di procedura	"Punti:
+
+- prologo:
+  - allocare frame;
+  - salvare registri da preservare;
+  - impostare `$fp`;
+- epilogo:
+  - mettere risultato in `$v0/$v1`;
+  - ripristinare registri;
+  - liberare frame;
+  - `jr $ra`.
+
+---"	06_exam_training/open_questions/asm_open_questions.md
+FC-0418	official_open	aperta	ufficiale_kb	asm	Spiega l'esercizio `min_array`	"Punti:
+
+- `main` passa indirizzo array in `$a0`;
+- passa dimensione in `$a1`;
+- chiama `min_array`;
+- `min_array` e' non foglia perche' chiama `min2numeri`;
+- salva `$ra` e registri necessari sullo stack;
+- `min2numeri` confronta due numeri con `slt`;
+- il minimo finale rimane in `$v0`;
+- `main` stampa `$v0` tramite syscall `print_int`."	06_exam_training/open_questions/asm_open_questions.md
+FC-0419	official_open	aperta	ufficiale_kb	cache	Spiega il mappaggio diretto	"Punti:
+
+- ogni blocco di memoria puo' andare in una sola posizione della cache;
+- con blocchi da 1 word e indirizzi alla word: `index = indirizzo % numero_blocchi`;
+- se il numero blocchi e' potenza di due, l'indice corrisponde agli ultimi bit;
+- blocchi diversi possono avere stesso indice e causare conflitti;
+- il tag serve a distinguere quale blocco e' davvero presente.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0420	official_open	aperta	ufficiale_kb	cache	Spiega TAG, INDEX e OFFSET	"Punti:
+
+- indirizzo diviso in `TAG | INDEX | OFFSET`;
+- index seleziona riga cache;
+- offset seleziona word/byte dentro il blocco;
+- tag distingue i blocchi di memoria che mappano sulla stessa riga;
+- con indirizzi al byte e blocchi da 4 word l'offset e' 4 bit;
+- formula: `tag_bits = address_bits - index_bits - offset_bits`.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0421	official_open	aperta	ufficiale_kb	cache	Spiega come simulare hit/miss in una cache direct-mapped	"Punti:
+
+- calcola index e tag;
+- controlla valid bit;
+- se invalid, miss;
+- se valid e tag uguale, hit;
+- se valid e tag diverso, miss con sostituzione;
+- su miss aggiorna riga con nuovo tag e dato;
+- in cache inizialmente vuota i primi accessi a righe nuove sono miss.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0422	official_open	aperta	ufficiale_kb	cache	Spiega come calcolare la dimensione totale di una cache	"Punti:
+
+- non basta contare i dati;
+- per ogni blocco servono dati, tag e valid bit;
+- calcolare numero blocchi;
+- calcolare bit dati per blocco;
+- calcolare tag;
+- aggiungere 1 valid bit;
+- moltiplicare per numero blocchi.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0423	official_open	aperta	ufficiale_kb	cache	Spiega la differenza tra direct-mapped e fully-associative	"Punti:
+
+- direct-mapped: ogni blocco di memoria ha una sola riga possibile;
+- fully-associative: un blocco puo' stare in qualunque riga;
+- fully-associative riduce conflict miss;
+- se cache piena serve politica di rimpiazzamento;
+- LRU sostituisce il blocco usato meno recentemente.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0424	official_open	aperta	ufficiale_kb	cache	Spiega come si calcolano le prestazioni con hit probability e miss penalty	"Punti:
+
+- `P(miss)=1-P(hit)`;
+- usare media pesata secondo la convenzione della traccia;
+- esempio slide: `0,75*5 + 0,25*15 = 7,5`;
+- per istruzioni/sec: `frequenza_clock / CPI_medio`;
+- esempio: `600MHz / 3 = 200 milioni istr/sec`.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0425	official_open	aperta	ufficiale_kb	cache	Spiega perche' si usa una gerarchia di memoria	"Punti:
+
+- memoria ideale sarebbe grande, veloce ed economica;
+- questo non e' possibile;
+- memorie piu' veloci costano di piu' per bit;
+- si usano piu' livelli;
+- vicino alla CPU: veloce, piccolo, costoso;
+- lontano dalla CPU: grande, lento, economico;
+- i dati vengono trasferiti tra livelli adiacenti.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0426	official_open	aperta	ufficiale_kb	cache	Spiega il principio di localita	"Punti:
+
+- un programma accede solo a una piccola porzione dello spazio di indirizzamento;
+- localita temporale: riuso dello stesso elemento dopo poco tempo;
+- localita spaziale: accesso a elementi con indirizzi vicini;
+- la cache sfrutta entrambe;
+- i programmi non vedono la gerarchia.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0427	official_open	aperta	ufficiale_kb	cache	Spiega hit, miss, hit rate e miss rate	"Punti:
+
+- hit: dato trovato;
+- miss: dato non trovato, serve livello sottostante;
+- hit rate: frazione accessi trovati;
+- miss rate: frazione accessi non trovati;
+- `miss rate = 1 - hit rate`;
+- tempo di hit;
+- tempo di miss.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0428	official_open	aperta	ufficiale_kb	cache	Confronta direct mapped, fully associative e set associative	"Punti:
+
+- direct mapped: una sola possibile locazione, semplice e veloce, piu' conflict miss;
+- fully associative: ogni blocco puo' stare ovunque, ricerca in tutte le linee, costosa perche' serve ricerca parallela;
+- set associative: compromesso, un blocco puo' stare in N locazioni del suo set, richiede piu' comparatori e multiplexer.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0429	official_open	aperta	ufficiale_kb	cache	Spiega il valid bit e il dirty bit	"Punti:
+
+- valid bit indica se la linea contiene dati validi;
+- a cache vuota `valid = 0`;
+- hit richiede valid bit attivo e tag uguale;
+- dirty bit indica se i dati sono stati modificati in cache;
+- dirty bit serve con write-back;
+- se dirty = 1, prima del rimpiazzo bisogna scrivere in RAM.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0430	official_open	aperta	ufficiale_kb	cache	Spiega la gestione di un miss in lettura	"Punti:
+
+- CPU in stallo;
+- invio indirizzo a memoria;
+- lettura dal livello inferiore;
+- scrittura in cache di dato, tag e valid bit;
+- riavvio dell'istruzione che ha causato il miss.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0431	official_open	aperta	ufficiale_kb	cache	Spiega le politiche di sostituzione	"Punti:
+
+- direct mapped: non c'e' scelta;
+- fully associative: tutti i blocchi candidati;
+- set associative: scelta dentro il set;
+- Random;
+- LRU;
+- FIFO;
+- LFU;
+- MRU;
+- LRU sfrutta localita temporale.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0432	official_open	aperta	ufficiale_kb	cache	Spiega LRU	"Punti:
+
+- Least Recently Used;
+- sostituisce il blocco meno recentemente usato;
+- usa lista ordinata, contatori o bit;
+- contatore globale aumenta a ogni accesso;
+- contatore locale aggiornato per il blocco acceduto;
+- in set associative si applica solo dentro il set.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0433	official_open	aperta	ufficiale_kb	cache	Spiega write-through e write-back	"Punti:
+
+- scrivere solo in cache crea incoerenza;
+- write-through: scrive cache e livello inferiore, semplice e coerente, lento e piu' traffico bus;
+- write-back: scrive solo in cache, aggiorna livello inferiore quando blocco dirty viene sostituito, richiede dirty bit, meno traffico ma piu' complesso.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0434	official_open	aperta	ufficiale_kb	cache	Spiega write allocate e no-write allocate	"Punti:
+
+- write miss = scrittura su blocco non presente in cache;
+- write allocate: carica blocco in cache e poi scrive, tipico con write-back;
+- no-write allocate: scrive direttamente nel livello inferiore, tipico con write-through.
+
+---"	06_exam_training/open_questions/cache_open_questions.md
+FC-0435	official_open	aperta	ufficiale_kb	cache	Spiega perche' blocchi piu' grandi possono aumentare la miss penalty	"Punti:
+
+- blocchi grandi sfruttano localita spaziale;
+- possono ridurre miss;
+- pero' aumentano costo di ogni miss;
+- se troppo grandi rispetto alla cache riducono il numero di blocchi disponibili;
+- miss penalty = latenza prima parola + trasferimento resto blocco."	06_exam_training/open_questions/cache_open_questions.md
+FC-0436	official_open	aperta	ufficiale_kb	circuiti	Spiega la differenza tra rete combinatoria e sequenziale	"Punti:
+
+- combinatoria: output dipende solo dagli input correnti;
+- non ha memoria;
+- esempi: porte, decoder, mux;
+- sequenziale: dipende anche da stato/valori precedenti;
+- ha memoria.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0437	official_open	aperta	ufficiale_kb	circuiti	Spiega le porte logiche fondamentali e derivate	"Punti:
+
+- AND prodotto logico;
+- OR somma logica;
+- NOT negazione;
+- NAND = NOT(AND);
+- NOR = NOT(OR);
+- XOR = disgiunzione esclusiva.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0438	official_open	aperta	ufficiale_kb	circuiti	Perche NAND e NOR sono universali?	"Punti:
+
+- qualunque funzione puo' essere costruita con AND/OR/NOT;
+- NAND e NOR permettono di ottenere NOT e le altre operazioni;
+- esempio `A NAND 1 = NOT(A)`.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0439	official_open	aperta	ufficiale_kb	circuiti	Spiega il decoder	"Punti:
+
+- n ingressi;
+- `2^n` uscite;
+- input unsigned;
+- una sola uscita attiva;
+- uscita attiva corrisponde al valore decimale dell'input.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0440	official_open	aperta	ufficiale_kb	circuiti	Spiega il multiplexer	"Punti:
+
+- detto selettore;
+- `2^n` ingressi;
+- `n` selettori;
+- 1 uscita;
+- formula 2-to-1;
+- struttura con decoder, AND, OR.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0441	official_open	aperta	ufficiale_kb	circuiti	Spiega somma di prodotti e PLA	"Punti:
+
+- selezionare righe con uscita 1;
+- costruire minterm;
+- OR dei minterm;
+- PLA implementa funzioni come somma di prodotti.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0442	official_open	aperta	ufficiale_kb	circuiti	Spiega bus e array di elementi logici	"Punti:
+
+- bus = insieme di linee trattate come segnale unico;
+- operazioni a 32 bit richiedono array;
+- mux 32 bit = 32 mux a 1 bit.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0443	official_open	aperta	ufficiale_kb	circuiti	Come si ricava una funzione logica da un circuito?	"Punti:
+
+- partire dagli ingressi;
+- calcolare output intermedi;
+- associare ogni porta alla relativa operazione;
+- comporre la formula finale;
+- semplificare solo se richiesto.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0444	official_open	aperta	ufficiale_kb	circuiti	Come si calcola la sequenza di output di un circuito?	"Punti:
+
+- usare l'ordine delle righe della tabella di input;
+- per ogni riga calcolare le porte intermedie;
+- valutare la porta finale;
+- scrivere la sequenza nello stesso ordine.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0445	official_open	aperta	ufficiale_kb	circuiti	Come si ricava una somma di prodotti da una tabella?	"Punti:
+
+- prendere righe con uscita 1;
+- per ogni riga costruire un prodotto;
+- variabile negata se input 0;
+- variabile diretta se input 1;
+- fare OR di tutti i prodotti;
+- esempio esercizio 5 o 6.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0446	official_open	aperta	ufficiale_kb	circuiti	Spiega l'universalita della porta NAND	"Punti:
+
+- `NAND(x,y)=NOT(x AND y)`;
+- `NOT(x)=NAND(x,x)`;
+- `AND(x,y)=NAND(NAND(x,y),NAND(x,y))`;
+- `OR(x,y)=NAND(NAND(x,x),NAND(y,y))`;
+- quindi NAND permette di costruire NOT, AND e OR.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0447	official_open	aperta	ufficiale_kb	circuiti	Spiega l'esercizio del display a 7 segmenti	"Punti:
+
+- costruire tabella di verita;
+- input 0 accende orizzontali `a,d,g`;
+- input 1 accende verticali `b,c,e,f`;
+- punto `h` sempre spento;
+- `a=d=g=not(input)`;
+- `b=c=e=f=input`;
+- `h=0`.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0448	official_open	aperta	ufficiale_kb	circuiti	Spiega il register file MIPS32	"Punti:
+
+- legge due registri e puo' scriverne uno;
+- ingressi: due registri da leggere, registro da scrivere, dato da scrivere, segnale Write;
+- uscite: Read Data 1, Read Data 2;
+- se Write=0 non scrive;
+- se Write=1 scrive al fronte attivo del clock;
+- leggere `$8` e `$9` restituisce i valori contenuti in quei registri.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0449	official_open	aperta	ufficiale_kb	circuiti	Spiega cos'e' il clock e come si calcola la frequenza	"Punti:
+
+- onda quadra periodica;
+- periodo predeterminato e costante;
+- frequenza misurata in Hertz;
+- `f=1/T`;
+- esempi: `0,02 us -> 50 MHz`, `10 ns -> 100 MHz`.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0450	official_open	aperta	ufficiale_kb	circuiti	Spiega come costruire una FSM da una descrizione	"Punti:
+
+- identificare stati;
+- identificare input;
+- identificare output;
+- disegnare transizioni;
+- costruire tabella stato/input/next;
+- ricavare next-state function;
+- per FSM Moore, output dipende dallo stato.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0451	official_open	aperta	ufficiale_kb	circuiti	Spiega la FSM del coin locker	"Punti:
+
+- stati: Locked, Unlocked;
+- input: Coin, Push;
+- da Locked con Coin passa a Unlocked;
+- da Locked con Push resta Locked;
+- da Unlocked con Coin resta Unlocked;
+- da Unlocked con Push passa a Locked.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0452	official_open	aperta	ufficiale_kb	circuiti	Spiega la FSM dell'ascensore a 2 piani	"Punti:
+
+- stati: piano 0, piano 1;
+- input: chiamata piano 0, chiamata piano 1;
+- se chiamato all'altro piano, si sposta;
+- se chiamato a entrambi i piani, prevale la chiamata al piano dove non si trova;
+- funzione semplificata: `Next_state(p,ch0,ch1)=p*not(ch0)+not(p)*ch1`.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0453	official_open	aperta	ufficiale_kb	circuiti	Spiega la FSM del motore con A/S	"Punti:
+
+- stati: spento/acceso;
+- input A=accendi, S=spegni;
+- S prevale su A;
+- se spento si accende solo con A=1 e S=0;
+- se acceso si spegne con S=1;
+- funzione semplificata `next = not(S)*(A+state)`.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0454	official_open	aperta	ufficiale_kb	circuiti	Spiega la FSM della cassaforte	"Punti:
+
+- sequenza corretta `2 -> 6 -> 5`;
+- stati: q0, q1, q2, q3;
+- q0 iniziale;
+- q1 dopo 2;
+- q2 dopo `2 -> 6`;
+- q3 dopo `2 -> 6 -> 5`;
+- input sbagliato riporta a q0.
+
+---"	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0455	official_open	aperta	ufficiale_kb	circuiti	Spiega la FSM delle lampadine	"Punti:
+
+- output SCD;
+- input I;
+- se I=0 sequenza `100 -> 010 -> 001 -> 100`;
+- se I=1 sequenza `110 -> 011 -> 101 -> 110`;
+- 6 stati ammissibili;
+- output dello stato coincide con configurazione lampadine."	06_exam_training/open_questions/circuiti_open_questions.md
+FC-0456	official_open	aperta	ufficiale_kb	datapath	Spiega la differenza tra datapath e control unit	"Punti:
+
+- datapath contiene e manipola dati;
+- control unit genera segnali;
+- mux selezionano sorgenti;
+- segnali abilitano scritture;
+- ALU control sceglie operazione ALU;
+- tutto dipende dal tipo di istruzione.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0457	official_open	aperta	ufficiale_kb	datapath	Spiega i passi comuni dell'esecuzione di un'istruzione MIPS	"Punti:
+
+- PC manda indirizzo a instruction memory;
+- instruction memory restituisce istruzione;
+- PC viene incrementato a PC+4;
+- register file legge uno o due registri;
+- dopo questi passi il flusso dipende dalla classe dell'istruzione.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0458	official_open	aperta	ufficiale_kb	datapath	Spiega il datapath per una istruzione R-type	"Punti:
+
+- legge due registri;
+- ALU esegue operazione;
+- risultato scritto in `rd`;
+- `RegDst=1`;
+- `ALUSrc=0`;
+- `MemtoReg=0`;
+- `RegWrite=1`;
+- `ALUOp=10`.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0459	official_open	aperta	ufficiale_kb	datapath	Spiega il datapath per `lw`	"Punti:
+
+- legge registro base;
+- sign-extend offset;
+- ALU calcola indirizzo;
+- data memory legge;
+- dato letto scritto in `rt`;
+- `RegDst=0`;
+- `ALUSrc=1`;
+- `MemtoReg=1`;
+- `RegWrite=1`;
+- `MemRead=1`.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0460	official_open	aperta	ufficiale_kb	datapath	Spiega il datapath per `sw`	"Punti:
+
+- legge registro base e registro dati;
+- sign-extend offset;
+- ALU calcola indirizzo;
+- data memory scrive;
+- non scrive nel register file;
+- `ALUSrc=1`;
+- `MemWrite=1`;
+- `RegWrite=0`.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0461	official_open	aperta	ufficiale_kb	datapath	Spiega il datapath per `beq`	"Punti:
+
+- legge due registri;
+- ALU sottrae;
+- se risultato zero, `Zero=1`;
+- branch target = `PC+4+(sign_extend(offset)<<2)`;
+- PCSrc = `Branch AND Zero`;
+- se branch non presa, PC = `PC+4`.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0462	official_open	aperta	ufficiale_kb	datapath	Spiega perche serve `shift left 2` nel branch	"Punti:
+
+- offset branch espresso in parole;
+- istruzioni MIPS lunghe 4 byte;
+- shift left 2 equivale a moltiplicare per 4;
+- si ottiene offset in byte;
+- target = `PC+4+(offset<<2)`.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0463	official_open	aperta	ufficiale_kb	datapath	Spiega la tabella dei segnali di controllo single-cycle	"Punti:
+
+- R-format scrive `rd`, usa ALU e non memoria;
+- `lw` usa ALU per indirizzo, legge memoria, scrive `rt`;
+- `sw` usa ALU per indirizzo, scrive memoria, non scrive registro;
+- `beq` confronta con ALU, non scrive registri/memoria, usa Branch.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0464	official_open	aperta	ufficiale_kb	datapath	Spiega single-cycle vs multicycle	"Punti:
+
+- single-cycle: una istruzione per ciclo, ciclo lungo, controllo semplice;
+- multicycle: istruzione in piu' cicli, ciclo piu' corto, risorse riusate;
+- multicycle richiede registri intermedi;
+- multicycle control come FSM;
+- CPI single-cycle = 1, multicycle variabile.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0465	official_open	aperta	ufficiale_kb	datapath	Spiega i registri intermedi nel multicycle datapath	"Punti:
+
+- `IR`: conserva istruzione;
+- `MDR`: conserva dato letto da memoria;
+- `A` e `B`: conservano valori letti dal register file;
+- `ALUOut`: conserva risultato ALU;
+- servono perche' i dati devono vivere tra cicli diversi.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0466	official_open	aperta	ufficiale_kb	datapath	Spiega come viene scritto il PC nel multicycle	"Punti:
+
+- `PCWrite` scrive PC incondizionatamente;
+- `PCWriteCond` abilita scrittura condizionata per branch;
+- `Zero` indica confronto vero;
+- controllo finale: `PCWrite OR (PCWriteCond AND Zero)`.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0467	official_open	aperta	ufficiale_kb	datapath	Come si realizza un datapath?	"Punti:
+
+- stabilire set di istruzioni;
+- identificare componenti;
+- stabilire metodologia di clocking;
+- assemblare datapath;
+- identificare segnali di controllo;
+- analizzare implementazione di ogni istruzione;
+- determinare setting dei segnali;
+- assemblare logica di controllo.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0468	official_open	aperta	ufficiale_kb	datapath	Spiega fetch, decode, execute	"Punti:
+
+- fetch legge istruzione da memoria;
+- l'indirizzo e' nel PC;
+- istruzione salvata nell'Instruction Register;
+- PC incrementato di 4;
+- decode legge campi istruzione;
+- opcode identifica tipo istruzione;
+- funct code usato se necessario;
+- execute esegue i passi specifici dell'istruzione.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0469	official_open	aperta	ufficiale_kb	datapath	Spiega cosa serve per implementare il fetch	"Punti:
+
+- instruction memory;
+- PC;
+- adder;
+- PC contiene indirizzo istruzione;
+- instruction memory restituisce istruzione;
+- adder calcola `PC+4`.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0470	official_open	aperta	ufficiale_kb	datapath	Spiega execute per R-Type secondo la Lezione 4	"Punti:
+
+- usa register file e ALU;
+- legge due registri;
+- ALU esegue operazione;
+- risultato scritto nel register file;
+- segnali importanti: `RegWrite`, `ALU operation`.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0471	official_open	aperta	ufficiale_kb	datapath	Spiega execute per load/store secondo la Lezione 4	"Punti:
+
+- usa data memory;
+- usa sign extend da 16 a 32 bit;
+- ALU calcola indirizzo;
+- `lw` legge da memoria e scrive nel registro;
+- `sw` scrive in memoria;
+- segnali importanti: `MemRead`, `MemWrite`.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0472	official_open	aperta	ufficiale_kb	datapath	Spiega execute per beq secondo la Lezione 4	"Punti:
+
+- legge due registri;
+- ALU valuta condizione;
+- segnale `Zero` indica uguaglianza;
+- sign extend dell'offset;
+- shift left 2;
+- adder calcola branch target;
+- control logic decide se usare branch target o `PC+4`.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0473	official_open	aperta	ufficiale_kb	datapath	Perche servono i multiplexer nel datapath?	"Punti:
+
+- per integrare componenti condivisi;
+- la stessa ALU serve per R-Type, load/store e branch;
+- mux seleziona input ALU da registro o immediato;
+- mux seleziona write-back da ALU o memoria;
+- mux seleziona PC successivo tra `PC+4` e branch target.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0474	official_open	aperta	ufficiale_kb	datapath	Confronta single-cycle e multi-cycle secondo la Lezione 4	"Punti:
+
+- single-cycle: un ciclo per istruzione, ciclo lungo quanto istruzione piu' lunga, spreco di tempo;
+- multi-cycle: ciclo piu' corto, ogni istruzione usa piu' cicli, istruzioni diverse possono avere numero diverso di cicli.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0475	official_open	aperta	ufficiale_kb	datapath	Spiega il datapath multi-ciclo	"Punti:
+
+- istruzione divisa in piu' passi;
+- ogni passo in un ciclo di clock;
+- ciclo piu' corto rispetto al single-cycle;
+- istruzioni diverse possono usare numeri diversi di cicli;
+- unita funzionali riusate;
+- meno replicazione;
+- registri intermedi per salvare risultati parziali.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0476	official_open	aperta	ufficiale_kb	datapath	Quali registri aggiuntivi usa il datapath multi-ciclo?	"Punti:
+
+- `IR`: Instruction Register, istruzione letta;
+- `MDR`: Memory Data Register, dato letto dalla memoria;
+- `A` e `B`: valori letti dal register file;
+- `ALUOut`: output della ALU;
+- servono per conservare valori tra cicli successivi.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0477	official_open	aperta	ufficiale_kb	datapath	Spiega i primi due passi comuni nel multi-ciclo	"Punti:
+
+- fetch: `IR <- M[PC]`, `PC <- PC+4`;
+- decode/register fetch: `A <- Reg[IR[25:21]]`, `B <- Reg[IR[20:16]]`;
+- in decode si calcola anche `ALUOut <- PC + (sign-extend(IR[15:0]) << 2)`;
+- il branch target viene precomputato.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0478	official_open	aperta	ufficiale_kb	datapath	Spiega i passi di una R-Type nel multi-ciclo	"Punti:
+
+- fetch;
+- decode/register fetch;
+- execute: `ALUOut <- A op B`;
+- completion: `Reg[IR[15:11]] <- ALUOut`;
+- totale 4 passi.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0479	official_open	aperta	ufficiale_kb	datapath	Spiega i passi di `lw` nel multi-ciclo	"Punti:
+
+- fetch;
+- decode/register fetch;
+- address computation: `ALUOut <- A + sign-extend(IR[15:0])`;
+- memory access: `MDR <- M[ALUOut]`;
+- write-back: `Reg[IR[20:16]] <- MDR`;
+- totale 5 passi.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0480	official_open	aperta	ufficiale_kb	datapath	Spiega i passi di `sw` nel multi-ciclo	"Punti:
+
+- fetch;
+- decode/register fetch;
+- address computation: `ALUOut <- A + sign-extend(IR[15:0])`;
+- memory write: `M[ALUOut] <- B`;
+- totale 4 passi.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0481	official_open	aperta	ufficiale_kb	datapath	Spiega i passi di `beq` nel multi-ciclo	"Punti:
+
+- fetch;
+- decode/register fetch con calcolo anticipato branch target in `ALUOut`;
+- branch completion: confronta `A` e `B`;
+- se uguali, `PC <- ALUOut`;
+- segnali: `ALUOp=01`, `PCWriteCond`, `PCSource=01`;
+- totale 3 passi.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0482	official_open	aperta	ufficiale_kb	datapath	Spiega i passi di `j` nel multi-ciclo	"Punti:
+
+- fetch;
+- decode;
+- jump completion: `PC <- {PC[31:28], IR[25:0] << 2}`;
+- segnali: `PCWrite`, `PCSource=10`;
+- totale 3 passi.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0483	official_open	aperta	ufficiale_kb	datapath	Spiega i segnali di controllo a 1 bit del multi-ciclo	"Punti:
+
+- `RegDst`: rt/rd;
+- `RegWrite`: scrive register file;
+- `ALUSrcA`: PC/A;
+- `MemRead`: legge memoria;
+- `MemWrite`: scrive memoria;
+- `MemtoReg`: ALUOut/MDR;
+- `IorD`: PC/ALUOut come indirizzo memoria;
+- `IRWrite`: scrive IR;
+- `PCWrite`: scrive PC;
+- `PCWriteCond`: scrive PC se Zero attivo.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0484	official_open	aperta	ufficiale_kb	datapath	Spiega i segnali di controllo a 2 bit del multi-ciclo	"Punti:
+
+- `ALUOp`: `00` add, `01` subtract, `10` funct;
+- `ALUSrcB`: `00` B, `01` 4, `10` immediato esteso, `11` immediato esteso shiftato;
+- `PCSource`: `00` ALU output, `01` ALUOut branch target, `10` jump target.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0485	official_open	aperta	ufficiale_kb	datapath	Spiega la FSM di controllo multi-ciclo	"Punti:
+
+- la control unit e' una FSM;
+- state register memorizza stato corrente;
+- blocco combinatorio/PLA calcola next-state e output;
+- opcode determina il tipo di istruzione;
+- per R-Type serve anche funct code;
+- ogni stato produce segnali di controllo;
+- dopo completamento istruzione si torna a fetch.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0486	official_open	aperta	ufficiale_kb	datapath	Spiega il controllo a due livelli	"Punti:
+
+- primo livello: opcode determina classe istruzione;
+- secondo livello: per R-Type il funct code determina operazione ALU;
+- state register mantiene lo stato corrente;
+- PLA/blocco combinatorio calcola next-state e output;
+- output controllano datapath.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0487	official_open	aperta	ufficiale_kb	datapath	Distingui eccezione e interruzione	"Punti:
+
+- eccezione: evento sincrono;
+- eccezione: generata dentro il processore;
+- eccezione: legata all'esecuzione di una istruzione;
+- esempi: overflow, istruzione non valida, errore memoria;
+- interruzione: evento asincrono;
+- interruzione: generata fuori dal processore;
+- esempio: fine operazione I/O;
+- interruzione gestita tra due istruzioni consecutive.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0488	official_open	aperta	ufficiale_kb	datapath	Spiega la gestione generale di una eccezione	"Punti:
+
+- interrompere il programma corrente;
+- salvare almeno parte dello stato;
+- salvare un indirizzo utile per riprendere o diagnosticare;
+- saltare a un handler del sistema operativo;
+- eseguire l'handler;
+- se possibile ripristinare lo stato e continuare;
+- se non e' possibile, terminare il programma.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0489	official_open	aperta	ufficiale_kb	datapath	Confronta indirizzo fisso e interruzioni vettorizzate	"Punti:
+
+- indirizzo fisso: si salta sempre allo stesso handler;
+- la causa viene salvata in un registro dedicato, per esempio `Cause`;
+- l'handler legge `Cause` e decide cosa fare;
+- interruzioni vettorizzate: cause diverse hanno handler diversi;
+- un vettore associa la causa all'indirizzo dell'handler;
+- MIPS nella lezione usa indirizzo fisso con `Cause`.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0490	official_open	aperta	ufficiale_kb	datapath	Spiega come MIPS gestisce una eccezione	"Punti:
+
+- individua evento e causa;
+- scrive la causa in `Cause`;
+- salva in `EPC` l'indirizzo dell'istruzione corrente;
+- nel multi-ciclo della lezione: `EPC <- PC - 4`;
+- carica `PC = 0x80000180`;
+- l'handler usa `Cause` ed `EPC`;
+- altri registri non vengono salvati automaticamente dal processore nel modello MIPS.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0491	official_open	aperta	ufficiale_kb	datapath	Spiega le modifiche al datapath per gestire eccezioni	"Punti:
+
+- aggiungere registro `EPC`;
+- aggiungere registro `Cause`;
+- aggiungere segnale `EPCWrite`;
+- aggiungere segnale `CauseWrite`;
+- aggiungere selezione `IntCause`;
+- estendere il mux del `PC` con `PCSource=11`;
+- `PCSource=11` seleziona `0x80000180`;
+- aggiungere stati FSM per istruzione non valida e overflow.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0492	official_open	aperta	ufficiale_kb	datapath	Spiega il ruolo dei registri CP0 nelle eccezioni	"Punti:
+
+- `BadVAddr` numero 8: indirizzo problematico;
+- `Status` numero 12: stato e maschere;
+- `Cause` numero 13: causa dell'evento;
+- `EPC` numero 14: indirizzo dell'istruzione coinvolta;
+- `mfc0` legge da CP0;
+- `mtc0` scrive su CP0.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0493	official_open	aperta	ufficiale_kb	datapath	Analizza l'esempio di overflow della lezione	"Punti:
+
+- `li $t0, 0x7fffffff`;
+- `li $t1, 2`;
+- `add $a0, $t0, $t1` genera overflow;
+- `0x7fffffff` e' il massimo positivo signed a 32 bit;
+- dopo l'eccezione `PC = 0x80000180`;
+- `EPC = 0x00400030`;
+- `Cause = 0x00000030`;
+- `BadVAddr = 0x00000000`;
+- il messaggio ""Exception occurred"" e' prodotto dal simulatore.
+
+---"	06_exam_training/open_questions/datapath_open_questions.md
+FC-0494	official_open	aperta	ufficiale_kb	datapath	Analizza l'esercizio con accesso memoria non allineato	"Punti:
+
+- `dato` si trova a `0x10010000`;
+- `lw $t1, 0($t0)` e' allineata;
+- `lw $t2, 3($t0)` calcola `0x10010003`;
+- una `lw` richiede indirizzo multiplo di 4;
+- l'istruzione genera eccezione;
+- `BadVAddr = 0x10010003`;
+- `Cause = AdEL`;
+- se `la` e' contata come singola istruzione, `EPC = 0x0040002c`;
+- in simulatore `la` puo' espandersi e cambiare gli indirizzi effettivi."	06_exam_training/open_questions/datapath_open_questions.md
+FC-0495	official_open	aperta	ufficiale_kb	io	Spiega cos'e' l'Input/Output	"Punti:
+
+- comunicazione tra CPU e periferiche;
+- serve un canale di comunicazione;
+- CPU e periferiche possono essere molto diverse;
+- servono interfacce standard hardware e software;
+- la soluzione migliore dipende dal contesto.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0496	official_open	aperta	ufficiale_kb	io	Spiega il bus di sistema	"Punti:
+
+- collega processore, memoria e periferiche;
+- Data Bus: dati e istruzioni;
+- Control Bus: tipo di operazione e sincronizzazione;
+- Address Bus: indirizzi;
+- vantaggi: costo, semplicita, flessibilita;
+- svantaggi: bus condiviso, collo di bottiglia, necessita di protocollo di accesso.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0497	official_open	aperta	ufficiale_kb	io	Spiega il Memory Mapped I/O	"Punti:
+
+- alcuni indirizzi rappresentano registri di periferica;
+- registro di stato;
+- registro dati;
+- CPU usa load/store;
+- QTSPIM usa questo modello;
+- normalmente accessibile solo al sistema operativo;
+- QTSPIM non implementa la separazione tra SO e programmi utente.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0498	official_open	aperta	ufficiale_kb	io	Spiega il Programmed I/O	"Punti:
+
+- tecnica software;
+- CPU controlla stato e trasferimento;
+- periferica passiva;
+- polling/busy waiting;
+- vantaggio: latenza minima;
+- svantaggio: CPU occupata e sprecata.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0499	official_open	aperta	ufficiale_kb	io	Spiega l'I/O ad interrupt	"Punti:
+
+- periferica invia interrupt;
+- interrupt = evento asincrono;
+- CPU invia acknowledge;
+- salvataggio contesto;
+- handler/gestore eccezioni;
+- trasferimento dati;
+- ritorno al programma;
+- niente busy waiting;
+- overhead e latenza maggiore rispetto al polling secondo la dispensa.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0500	official_open	aperta	ufficiale_kb	io	Spiega il DMA	"Punti:
+
+- Direct Memory Access;
+- hardware dedicato;
+- CPU configura trasferimento;
+- registri aggiuntivi: indirizzo e quantita;
+- periferica/controller trasferisce direttamente da o verso memoria;
+- CPU libera;
+- completamento tramite interrupt;
+- QTSPIM non supporta DMA.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0501	official_open	aperta	ufficiale_kb	io	Confronta Programmed I/O, Interrupt I/O e DMA	"Punti:
+
+- Programmed I/O: polling, latenza minima, CPU sprecata;
+- Interrupt I/O: periferica segnala, niente busy waiting, overhead interrupt, latenza maggiore;
+- DMA: trasferimento hardware diretto, CPU libera, banda massima, richiede hardware dedicato.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0502	official_open	aperta	ufficiale_kb	io	Spiega banda passante e latenza nell'I/O	"Punti:
+
+- banda passante = quantita di dati trasferiti per unita di tempo;
+- latenza = tempo tra periferica pronta e dato trasferito;
+- Programmed I/O: banda alta e latenza minima, ma CPU occupata;
+- Interrupt I/O: banda minore e latenza maggiore per overhead;
+- DMA: banda massima e latenza minima secondo la dispensa.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0503	official_open	aperta	ufficiale_kb	io	Spiega il terminal device SPIM	"Punti:
+
+- SPIM simula una periferica terminal device;
+- permette input da tastiera e output su console;
+- richiede `Enable Mapped I/O`;
+- e' diviso in Receiver e Transmitter;
+- Receiver legge caratteri ASCII;
+- Transmitter stampa caratteri ASCII;
+- sono indipendenti: serve eco esplicito.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0504	official_open	aperta	ufficiale_kb	io	Spiega i quattro registri memory-mapped del terminal device	"Punti:
+
+- Receiver Control `0xffff0000`;
+- Receiver Data `0xffff0004`;
+- Transmitter Control `0xffff0008`;
+- Transmitter Data `0xffff000c`;
+- registri di controllo: ready bit e interrupt enable bit;
+- registri dati: 8 bit ASCII;
+- Receiver Data valido solo se ready=1;
+- scrivere Transmitter Data e' valido solo se Transmitter ready=1.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0505	official_open	aperta	ufficiale_kb	io	Spiega il busy wait su Receiver in SPIM	"Punti:
+
+- CPU legge Receiver Control;
+- isola bit 0 con `andi`;
+- se bit 0 = 0, ripete il ciclo;
+- se bit 0 = 1, legge Receiver Data;
+- lettura di Receiver Data azzera il ready bit;
+- poi il programma puo' stampare o salvare il carattere.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0506	official_open	aperta	ufficiale_kb	io	Spiega come abilitare interrupt da tastiera in SPIM	"Punti:
+
+- abilitare interrupt globali nella CPU con Status bit 0;
+- abilitare interrupt mask del Receiver nello Status;
+- abilitare interrupt enable bit nel Receiver Control;
+- usare `mfc0` e `mtc0` per Status;
+- usare `lw/sw` su `0xffff0000` per Receiver Control;
+- interrupt effettivo richiede sia abilitazione periferica sia CPU.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0507	official_open	aperta	ufficiale_kb	io	Spiega il ruolo dei registri Status e Cause	"Punti:
+
+- Status contiene interrupt enable globale;
+- Status contiene interrupt mask;
+- Status contiene exception level;
+- Cause contiene exception type;
+- Cause contiene pending interrupt bits;
+- CPU viene interrotta solo se interrupt e' pending in Cause e abilitato in Status;
+- in interrupt l'exception code e' 0.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0508	official_open	aperta	ufficiale_kb	io	Spiega l'esempio di interrupt handler per Receiver	"Punti:
+
+- controlla Cause register copiato in `$k0`;
+- isola pending interrupt bits;
+- verifica se e' interrupt da Receiver;
+- disabilita temporaneamente interrupt da Receiver nella periferica;
+- disabilita interrupt da Receiver nella CPU;
+- legge il carattere da Receiver Data;
+- stampa/gestisce il carattere;
+- riabilita interrupt a fine handler.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0509	official_open	aperta	ufficiale_kb	io	Spiega come si calcola l'uso CPU nei trasferimenti I/O	"Punti:
+
+- Programmed I/O: cicli utili per byte/word, tempo periferica, cicli totali disponibili, percentuale;
+- Interrupt: interrupt al secondo, cicli per interrupt, rapporto con frequenza CPU;
+- DMA: costo setup + interrupt finale, DMA al secondo, cicli CPU usati, rapporto con frequenza CPU;
+- risultati tipici: `0,00008%`, `50%`, `0,3%`, `10^-11`, `2%`, `80%`.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0510	official_open	aperta	ufficiale_kb	io	Spiega perche' si usa DMA	"Punti:
+
+- DMA = Direct Memory Access;
+- supera limiti di banda e latenza dell'I/O a interrupt;
+- evita busy wait;
+- rende periferica autonoma nell'accesso alla memoria;
+- utile per trasferimenti veloci di grandi quantita di dati;
+- libera la CPU dal trasferimento elementare.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0511	official_open	aperta	ufficiale_kb	io	Spiega i registri necessari per DMA	"Punti:
+
+- registri base: controllo/stato e dati;
+- registri aggiuntivi: indirizzo di memoria e quantita dati;
+- sono mappati in memoria;
+- servono per sapere dove trasferire e quanti dati trasferire;
+- il contatore viene aggiornato durante il trasferimento.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0512	official_open	aperta	ufficiale_kb	io	Spiega i quattro passi del DMA	"Punti:
+
+- predisposizione: CPU imposta indirizzo e quantita;
+- attivazione: CPU avvia trasferimento con un bit di controllo e poi puo' fare altro;
+- trasferimento elementare: periferica accede alla memoria, trasferisce dato, aggiorna puntatore e contatore;
+- se `Cont > 0`, continua con un altro trasferimento elementare;
+- se `Cont = 0`, il trasferimento e' finito;
+- interruzione finale: periferica genera interrupt per notificare la fine.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0513	official_open	aperta	ufficiale_kb	io	Spiega il problema dell'arbitraggio nel DMA	"Punti:
+
+- periferica accede direttamente alla memoria;
+- anche la CPU puo' voler accedere alla memoria;
+- esempi CPU: fetch istruzione, `lw`, `sw`;
+- serve arbitraggio per decidere chi usa il bus;
+- nel corso i dettagli non vengono trattati;
+- richiede linee di controllo e interfacce piu' complesse.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0514	official_open	aperta	ufficiale_kb	io	Spiega perche' il DMA ha banda massima e latenza minima	"Punti:
+
+- CPU non esegue istruzioni per ogni trasferimento;
+- trasferimento diretto tra periferica e memoria;
+- la CPU configura e poi puo' fare altro;
+- banda massima perche' non c'e' passaggio continuo attraverso la CPU;
+- latenza minima perche' l'unico ritardo rilevante e' ottenere accesso al bus;
+- a fine trasferimento si usa interrupt finale.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0515	official_open	aperta	ufficiale_kb	io	Spiega perche' si usano gli interrupt	"Punti:
+
+- servono a liberare la CPU dal busy wait;
+- permettono alla CPU di fare altro mentre la periferica lavora;
+- la periferica segnala quando e' pronta;
+- richiedono una linea di richiesta interrupt;
+- richiedono una leggera complicazione hardware.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0516	official_open	aperta	ufficiale_kb	io	Spiega il flusso di gestione di un interrupt	"Punti:
+
+- periferica genera interrupt;
+- controllo passa automaticamente alla routine nel kernel;
+- save dello stato;
+- identificazione periferica;
+- gestione periferica / trasferimento dati;
+- restore dello stato;
+- ritorno dall'interrupt con `rfe`;
+- ripresa dall'istruzione successiva all'ultima eseguita.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0517	official_open	aperta	ufficiale_kb	io	Spiega il problema dell'identificazione della periferica	"Punti:
+
+- con una sola linea di interrupt la CPU sa solo che una periferica ha interrotto;
+- non sa quale;
+- deve controllare i bit di stato delle periferiche;
+- questa operazione e' onerosa se le periferiche sono molte;
+- la vettorizzazione serve a migliorare questo aspetto.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0518	official_open	aperta	ufficiale_kb	io	Spiega la vettorizzazione degli interrupt	"Punti:
+
+- la periferica invia un codice identificativo;
+- esiste una base del vettore delle interruzioni;
+- il codice viene usato come spiazzamento;
+- la CPU esegue il gestore a `base_vettore + codice_periferica`;
+- il vettore contiene gli indirizzi dei gestori;
+- MIPS32 ha un unico gestore e usa i bit del Cause register.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0519	official_open	aperta	ufficiale_kb	io	Spiega il mascheramento degli interrupt	"Punti:
+
+- serve a disabilitare temporaneamente gli interrupt;
+- utile quando non si vuole essere interrotti;
+- esempio: mentre si sta gia' gestendo un interrupt;
+- mascheramento globale: un bit abilita/disabilita tutti gli interrupt;
+- mascheramento per linea: AND tra Cause bit e mask bit;
+- in MIPS si usano i bit 8-15 dello Status register;
+- esistono interrupt non mascherabili per emergenze.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0520	official_open	aperta	ufficiale_kb	io	Spiega perche' l'I/O ad interrupt ha minore banda e maggiore latenza rispetto al controllo di programma	"Punti:
+
+- per ogni trasferimento bisogna attraversare piu' codice;
+- overhead iniziale;
+- passaggio alla routine interrupt;
+- save dello stato;
+- identificazione periferica;
+- gestione;
+- restore;
+- ritorno;
+- quindi il trasferimento richiede piu' tempo.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0521	official_open	aperta	ufficiale_kb	io	Spiega il modello di bus di sistema usato nel corso	"Punti:
+
+- modello didattico con unico bus;
+- usato sia per memoria sia per periferiche;
+- composto da bus dati, controllo, indirizzi;
+- le architetture reali possono usare gerarchie di bus;
+- nel corso ci si limita al modello semplificato.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0522	official_open	aperta	ufficiale_kb	io	Spiega il Memory Mapped I/O secondo il modello del corso	"Punti:
+
+- i registri della periferica appaiono in memoria;
+- ogni registro ha una locazione dedicata;
+- lo spazio oltre `0x7FFFFFFC` e' riservato al sistema e usato anche per periferiche;
+- accedere a periferiche diventa simile a leggere/scrivere memoria;
+- non tutte le architetture usano questo schema.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0523	official_open	aperta	ufficiale_kb	io	Spiega come viene selezionata una periferica	"Punti:
+
+- la CPU pone un indirizzo sul bus indirizzi;
+- ogni periferica ha un circuito di selezione;
+- la selezione si attiva solo se la combinazione di bit corrisponde all'indirizzo della periferica;
+- solo la periferica selezionata partecipa al trasferimento.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0524	official_open	aperta	ufficiale_kb	io	Spiega l'interfaccia di una periferica	"Punti:
+
+- CPU comunica con la periferica tramite registri;
+- due registri principali: stato e dati;
+- registro stato: dice se periferica pronta/occupata;
+- registro dati: contiene il dato da leggere o scrivere;
+- insieme costituiscono l'interfaccia della periferica.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0525	official_open	aperta	ufficiale_kb	io	Spiega l'esempio della stampante	"Punti:
+
+- stampante pronta se ha finito di stampare il dato precedente;
+- quando pronta scrive 1 nel registro di stato;
+- CPU legge registro di stato;
+- se trova 1, scrive prossimo carattere nel registro dati;
+- dopo la scrittura, stato diventa 0;
+- CPU deve attendere che torni a 1.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0526	official_open	aperta	ufficiale_kb	io	Spiega le periferiche in PCSPIM	"Punti:
+
+- PCSPIM simula tastiera e console;
+- tastiera = Receiver;
+- console = Transmitter;
+- entrambe usano registri memory-mapped;
+- servono quattro registri: Receiver Control, Receiver Data, Transmitter Control, Transmitter Data;
+- Receiver e Transmitter sono indipendenti;
+- un tasto premuto non appare automaticamente su console;
+- serve eco esplicito.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0527	official_open	aperta	ufficiale_kb	io	Spiega Receiver Control e Receiver Data	"Punti:
+
+- Receiver Control usa bit 0 e 1;
+- bit 0 Ready;
+- bit 1 Interrupt Enable;
+- Ready = 1 se e' stato ricevuto un carattere;
+- Ready e' a sola lettura;
+- Receiver Data usa i primi 8 bit;
+- contiene codice ASCII del tasto premuto;
+- codice valido solo se Ready = 1;
+- dopo lettura di Receiver Data, Ready torna a 0.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0528	official_open	aperta	ufficiale_kb	io	Spiega Transmitter Control e Transmitter Data	"Punti:
+
+- Transmitter Control usa bit 0 e 1;
+- bit 0 Ready;
+- bit 1 Interrupt Enable;
+- Ready = 1 se puo' inviare un nuovo carattere;
+- Ready = 0 se sta ancora scrivendo il carattere precedente;
+- Transmitter Data usa i primi 8 bit;
+- contiene codice ASCII del carattere da stampare;
+- se si scrive quando Ready = 0, il carattere va perso.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0529	official_open	aperta	ufficiale_kb	io	Spiega il controllo di programma	"Punti:
+
+- tecnica piu' semplice;
+- CPU controlla stato periferica;
+- se periferica non pronta, CPU continua a controllare;
+- se periferica pronta, CPU trasferisce il dato;
+- ciclo `READY?`;
+- busy wait;
+- latenza minima;
+- CPU sprecata durante l'attesa.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0530	official_open	aperta	ufficiale_kb	io	Spiega i trasferimenti multipli con controllo di programma	"Punti:
+
+- spesso bisogna trasferire piu' di un byte;
+- si usano due cicli: ciclo interno per attendere ready, ciclo esterno per trasferire tutti i dati;
+- bisogna decrementare contatore;
+- bisogna incrementare puntatore;
+- bisogna testare fine trasferimento;
+- il busy wait puo' rendere il metodo inefficiente.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0531	official_open	aperta	ufficiale_kb	io	Spiega perche' alcune periferiche sono critiche	"Punti:
+
+- periferiche diverse hanno urgenze diverse;
+- una stampante e' lenta e spesso non critica;
+- un disco puo' generare dati che devono essere letti prima che vengano persi/sovrascritti;
+- il controllo di programma non sempre basta;
+- servono interrupt o DMA.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0532	official_open	aperta	ufficiale_kb	io	Spiega cosa si intende per Input/Output nella lezione 2025-2026	"Punti:
+
+- insieme di architetture e dispositivi;
+- trasferimento di informazioni da e verso l'elaboratore;
+- dispositivi eterogenei per velocita, latenza, sincronizzazione e modalita di interazione;
+- necessita di tecniche diverse di gestione.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0533	official_open	aperta	ufficiale_kb	io	Spiega il bus di sistema nella lezione 2025-2026	"Punti:
+
+- nel corso si usa un bus comune;
+- collega CPU, memoria e periferiche;
+- contiene dati, indirizzi e segnali di controllo;
+- bus dati: dati e istruzioni;
+- bus controllo: operazioni e sincronizzazione;
+- bus indirizzi: indirizzi memoria/periferica;
+- vantaggi: flessibilita, semplicita, basso costo;
+- svantaggio: gestione complessa del canale condiviso.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0534	official_open	aperta	ufficiale_kb	io	Spiega le periferiche e le interfacce nella lezione 2025-2026	"Punti:
+
+- periferiche = dispositivi per I/O;
+- collegate tramite bus e/o interfacce;
+- interfacce standardizzate;
+- componente hardware: controllore;
+- componente software: driver;
+- interfaccia con registri dati/buffer e registri di stato.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0535	official_open	aperta	ufficiale_kb	io	Spiega le periferiche mappate in memoria nella lezione 2025-2026	"Punti:
+
+- parte della memoria riservata al sistema e' usata per periferiche;
+- ogni periferica ha spazio dedicato e identificatore/indirizzo unico;
+- registri dell'interfaccia mappati in memoria;
+- non accessibili direttamente da programmi utente;
+- utenti passano dal sistema operativo;
+- per la CPU accesso simile a memoria, per esempio `lw`/`sw`;
+- non tutte le architetture usano questa soluzione.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0536	official_open	aperta	ufficiale_kb	io	Spiega i passi semplificati dell'I/O	"Punti:
+
+- CPU interroga stato della periferica;
+- periferica restituisce stato;
+- se pronta, CPU richiede trasferimento;
+- CPU invia o riceve dati.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0537	official_open	aperta	ufficiale_kb	io	Spiega Programmed I/O nella lezione 2025-2026	"Punti:
+
+- periferica passiva;
+- CPU controlla e trasferisce;
+- CPU predispone controllore periferica;
+- CPU interroga registro stato;
+- attende ready bit;
+- vantaggio: risposta veloce al ready bit;
+- svantaggio: CPU bloccata in busy waiting.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0538	official_open	aperta	ufficiale_kb	io	Spiega Interrupt Driven I/O nella lezione 2025-2026	"Punti:
+
+- interrupt = evento asincrono;
+- periferica segnala attenzione sul bus controllo;
+- attiva interrupt request;
+- CPU se ne accorge, per esempio in fetch;
+- CPU invia interrupt acknowledge;
+- CPU salva contesto;
+- esegue procedura di risposta;
+- riprende programma interrotto;
+- vantaggio: no busy waiting;
+- svantaggio: CPU gestisce ancora trasferimento.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0539	official_open	aperta	ufficiale_kb	io	Spiega DMA nella lezione 2025-2026	"Punti:
+
+- Direct Memory Access;
+- usato per trasferire velocemente grandi quantita di dati;
+- periferica autonoma nell'accesso alla memoria;
+- CPU non interviene nel trasferimento;
+- servono due registri aggiuntivi:
+  - indirizzo memoria;
+  - quantita dati;
+- anche questi registri sono memory-mapped;
+- a fine trasferimento periferica invia interrupt.
+
+---"	06_exam_training/open_questions/io_open_questions.md
+FC-0540	official_open	aperta	ufficiale_kb	io	Confronta le prestazioni delle tre tecniche I/O nella lezione 2025-2026	"Punti:
+
+- definire banda passante;
+- definire latenza;
+- Programmed I/O: banda alta, latenza minima, busy waiting;
+- Interrupt I/O: banda minore, latenza maggiore, piu' operazioni da eseguire;
+- DMA: banda massima, latenza minima, CPU non esegue istruzioni per il trasferimento."	06_exam_training/open_questions/io_open_questions.md
+FC-0541	official_open	aperta	ufficiale_kb	isa	Spiega il funzionamento di `lw` e `sw` in MIPS	"### Risposta attesa
+
+`lw` e `sw` sono istruzioni I-type che usano indirizzamento base + offset. L'indirizzo effettivo e' `contenuto registro base + offset`. `lw` trasferisce una word da memoria a registro, quindi `rt` e' destinazione. `sw` trasferisce una word da registro a memoria, quindi `rt` e' sorgente. Gli offset sono in byte e una word vale 4 byte.
+
+### Punti da includere
+
+- I-type.
+- Registro base + offset.
+- Offset in byte.
+- Differenza del ruolo di `rt`."	06_exam_training/open_questions/isa_open_questions.md
+FC-0542	official_open	aperta	ufficiale_kb	isa	Spiegare jump J-type	"Punti:
+
+- campo target da 26 bit;
+- indirizzo effettivo costruito con primi 4 bit del PC, target, `00`;
+- istruzioni allineate a word;
+- se i primi 4 bit non coincidono, il salto non e' possibile con singola `j`."	06_exam_training/open_questions/isa_open_questions.md
+FC-0543	official_open	aperta	ufficiale_kb	isa	Spiegare branch offset	"Punti:
+
+- branch I-type;
+- offset su 16 bit;
+- offset indica numero di istruzioni/word;
+- per indirizzo byte si moltiplica per 4;
+- attenzione a PC gia incrementato o meno."	06_exam_training/open_questions/isa_open_questions.md
+FC-0544	official_open	aperta	ufficiale_kb	memoria	Come si calcola l'altezza di una RAM e il numero di bit di indirizzo?	"Punti:
+
+- convertire capacita totale in bit;
+- convertire dimensione parola in bit;
+- numero parole = capacita / dimensione parola;
+- se numero parole = `2^n`, servono `n` bit di indirizzo;
+- esempio `4096 Kbit`, parola `4 byte` -> `2^17` parole -> `17 bit`.
+
+---"	06_exam_training/open_questions/memoria_open_questions.md
+FC-0545	official_open	aperta	ufficiale_kb	memoria	Spiega SRAM e DRAM	"Punti:
+
+- SRAM: piu' veloce, piu' piccola, volatile, no refresh;
+- DRAM: piu' grande, piu' lenta, volatile, refresh periodico;
+- refresh ritarda accessi circa 1%-2%;
+- DRAM 5-10 volte piu' lente delle SRAM secondo materiale."	06_exam_training/open_questions/memoria_open_questions.md
+FC-0546	official_open	aperta	ufficiale_kb	sequenziali	Spiega la differenza tra circuiti combinatori e sequenziali	"Punti:
+
+- combinatori: dipendono solo dagli input;
+- sequenziali: dipendono anche dallo stato;
+- lo stato e' informazione memorizzata;
+- circuiti sequenziali = elementi di memoria + rete combinatoria;
+- esempi: latch, flip-flop, register file.
+
+---"	06_exam_training/open_questions/sequenziali_open_questions.md
+FC-0547	official_open	aperta	ufficiale_kb	sequenziali	Spiega cos'e' il clock	"Punti:
+
+- segnale periodico a onda quadra;
+- periodo `T`;
+- frequenza `F = 1/T`;
+- rising edge e falling edge;
+- sincronizza scrittura e aggiornamento dello stato;
+- il periodo deve permettere stabilita' degli output.
+
+---"	06_exam_training/open_questions/sequenziali_open_questions.md
+FC-0548	official_open	aperta	ufficiale_kb	sequenziali	Spiega l'SR latch	"Punti:
+
+- circuito asincrono;
+- composto da due NOR concatenate;
+- memorizza un bit;
+- `S = Set`, `R = Reset`;
+- `S=R=0` mantiene;
+- `S=1,R=0` set;
+- `S=0,R=1` reset;
+- `S=R=1` configurazione proibita/instabile.
+
+---"	06_exam_training/open_questions/sequenziali_open_questions.md
+FC-0549	official_open	aperta	ufficiale_kb	sequenziali	Spiega perche serve il clock nei circuiti sequenziali	"Punti:
+
+- gli ingressi del latch possono provenire da circuiti combinatori;
+- gli output combinatori si stabilizzano dopo un certo ritardo;
+- bisogna evitare di memorizzare valori intermedi;
+- il clock abilita la scrittura solo in momenti controllati;
+- il circuito diventa sincrono.
+
+---"	06_exam_training/open_questions/sequenziali_open_questions.md
+FC-0550	official_open	aperta	ufficiale_kb	sequenziali	Spiega D latch e D flip-flop	"Punti:
+
+- D latch elimina la combinazione proibita dell'SR latch;
+- quando clock deasserted mantiene;
+- quando clock asserted memorizza/segue D;
+- D flip-flop = due D latch in serie, master e slave;
+- flip-flop edge-triggered;
+- nel PDF: falling triggered.
+
+---"	06_exam_training/open_questions/sequenziali_open_questions.md
+FC-0551	official_open	aperta	ufficiale_kb	sequenziali	Spiega setup time e hold time	"Punti:
+
+- setup time: dato stabile prima del fronte attivo;
+- hold time: dato stabile dopo il fronte attivo;
+- il periodo di clock deve essere sufficiente;
+- se non rispettati, possibile memorizzazione errata/instabile.
+
+---"	06_exam_training/open_questions/sequenziali_open_questions.md
+FC-0552	official_open	aperta	ufficiale_kb	sequenziali	Spiega cos'e' un register file	"Punti:
+
+- memoria veloce dentro la CPU;
+- contiene registri temporanei;
+- ogni bit e' memorizzato in un D flip-flop;
+- mux per leggere;
+- decoder per scrivere;
+- segnali di controllo e clock per gestire scrittura;
+- collegamento con datapath e ALU.
+
+---"	06_exam_training/open_questions/sequenziali_open_questions.md
+FC-0553	official_open	aperta	ufficiale_kb	sequenziali	Spiega il funzionamento dell'S-R latch con NOR	"Punti:
+
+- e' composto da due porte NOR concatenate;
+- ha input `S` e `R`;
+- ha uscite `Q` e `Q'`;
+- `S=0,R=0` mantiene il valore precedente;
+- `S=0,R=1` resetta, quindi `Q=0`;
+- `S=1,R=0` setta, quindi `Q=1`;
+- `S=1,R=1` e' proibito perche' produce `Q=0,Q'=0`.
+
+---"	06_exam_training/open_questions/sequenziali_open_questions.md
+FC-0554	official_open	aperta	ufficiale_kb	sequenziali	Perche `S=1,R=1` e' proibito?	"Punti:
+
+- in un latch NOR entrambe le NOR ricevono almeno un ingresso a 1;
+- quindi entrambe producono 0;
+- si ottiene `Q=0` e `Q'=0`;
+- questo viola la condizione `Q'=NOT(Q)`;
+- percio' e' una configurazione non valida.
+
+---"	06_exam_training/open_questions/sequenziali_open_questions.md
+FC-0555	official_open	aperta	ufficiale_kb	sequenziali	Cosa significa che un S-R latch e' stabile?	"Punti:
+
+- il circuito ha retroazione;
+- le uscite vengono reinserite come ingressi;
+- uno stato e' stabile se, reinserendo le uscite, si ottengono gli stessi valori;
+- esempi validi stabili: reset `Q=0,Q'=1`, set `Q=1,Q'=0`, hold;
+- `S=1,R=1` puo' produrre un valore stabile ma non valido perche' non complementare."	06_exam_training/open_questions/sequenziali_open_questions.md
+FC-0556	mega_real_confirmed	aperta	mega_asset_reale	cache_memoria	Si descrivano write-through e write-back, con vantaggi e svantaggi.	Write-through: ogni scrittura in cache aggiorna subito anche il livello inferiore; semplice e coerente, ma genera piu traffico e spesso richiede write buffer. Write-back: aggiorna solo la cache e marca la linea dirty; scrive in memoria al rimpiazzo; riduce traffico ma complica coerenza e gestione.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0557	mega_real_confirmed	aperta	mega_asset_reale	cache_memoria	Perche una cache L1 molto grande non e sempre migliore?	Riduce capacity miss, ma aumenta hit time, area, consumo e complessita. Poiche L1 e nel cammino critico della CPU, spesso conviene piccola e veloce, con L2/L3 piu grandi.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0558	mega_real_confirmed	aperta	mega_asset_reale	cache_memoria	Perche molti processori usano replacement random in cache?	Random e semplice, veloce ed economico in hardware. Evita contatori/timestamp di LRU; il guadagno di politiche piu precise spesso non giustifica costo e latenza.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0559	mega_real_confirmed	aperta	mega_asset_reale	pipelining	Il pipelining diminuisce il tempo di completamento di una singola istruzione?	No: aumenta il throughput sovrapponendo fasi di istruzioni diverse, ma una singola istruzione deve attraversare tutte le fasi e puo subire stall.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0560	mega_real_confirmed	aperta	mega_asset_reale	pipelining	Una lunga sequenza senza salti condizionati migliora o peggiora una CPU pipeline?	Migliora il rendimento: riduce control hazard e flush, consente alla pipeline di restare piena e completare piu istruzioni per unita di tempo.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0561	mega_real_confirmed	aperta	mega_asset_reale	pipelining	Cos e un data hazard? Fai un esempio e una soluzione.	Dipendenza da un risultato non ancora disponibile. Esempio: add $t0,$t1,$t2; sub $t3,$t0,$t4. Soluzioni: forwarding, stall, hazard detection, riordinamento del compilatore.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0562	mega_real_confirmed	aperta	mega_asset_reale	io_dma_interrupt	Perche il DMA e migliorativo rispetto a programmed I/O e interrupt per grandi trasferimenti?	La CPU configura il controller e poi prosegue; il DMA trasferisce direttamente periferica-memoria. Riduce busy waiting e overhead per dato, usando interrupt finale per completamento.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0563	mega_real_confirmed	aperta	mega_asset_reale	io_dma_interrupt	Ha senso un sistema con DMA ma senza interrupt?	Non in generale: senza interrupt la CPU dovrebbe fare polling sul controller per sapere fine/errori, perdendo parte del vantaggio. DMA e interrupt sono complementari.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0564	mega_real_confirmed	aperta	mega_asset_reale	io_dma_interrupt	Nel Memory Mapped I/O come accede la CPU ai dispositivi?	Accede a registri di stato/controllo/dati mappati nello spazio indirizzi usando normali istruzioni di load/store.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0565	mega_real_confirmed	aperta	mega_asset_reale	eccezioni	Quali operazioni hardware avvengono quando si attiva un gestore di eccezioni MIPS?	Salva l indirizzo in EPC, scrive il codice in Cause, imposta PC all handler 0x80000180, trasferisce controllo al gestore. Il software salva/ripristina registri e ritorna con eret.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0566	mega_real_confirmed	aperta	mega_asset_reale	isa_mips	Relazione tra formato R, registri MIPS e numero di registri accessibili.	Nel formato R ogni campo registro ha 5 bit, quindi indirizza 2^5=32 registri general purpose.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0567	mega_real_confirmed	aperta	mega_asset_reale	isa_mips	Relazione tra formato J e finestra di salto MIPS.	J ha campo address di 26 bit; si shiftano 2 bit a sinistra e si concatenano i 4 bit alti del PC, raggiungendo una regione da 2^28 byte = 256 MiB.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0568	mega_real_confirmed	aperta	mega_asset_reale	isa_mips	A una pseudoistruzione MIPS32 corrisponde cosa?	Una o piu istruzioni macchina native generate dall assemblatore; non e implementata direttamente dall hardware.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0569	mega_real_confirmed	aperta	mega_asset_reale	assembly_catena	Cosa fa il linker nella catena programmativa?	Prende object file e librerie, risolve riferimenti esterni, riloca indirizzi, produce eseguibile senza unresolved references.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0570	mega_real_confirmed	aperta	mega_asset_reale	assembly_catena	Cosa fa l assemblatore nella catena programmativa?	Traduce assembly in object file, costruisce symbol table, codifica istruzioni, registra relocation info e unresolved references.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0571	mega_real_confirmed	aperta	mega_asset_reale	assembly_catena	In MIPS/SPIM cosa identifica un etichetta?	Una locazione di memoria, gestita dall assemblatore tramite symbol table.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0572	mega_real_confirmed	aperta	mega_asset_reale	datapath	Quali segnali si scambiano datapath e control unit?	La control unit riceve opcode/funct e segnali di stato come Zero/Overflow; invia segnali a mux, ALU, registri e memoria: RegWrite, MemRead, MemWrite, ALUSrc, ALUOp, PCWrite, PCSource, IorD.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0573	mega_real_confirmed	aperta	mega_asset_reale	datapath	Perche il register file fornisce due registri in uscita contemporaneamente?	Molte istruzioni MIPS usano due operandi sorgente nello stesso ciclo/fase, per esempio R-type e branch; due porte di lettura evitano letture seriali.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0574	mega_real_confirmed	aperta	mega_asset_reale	numeri_codifica	Si descriva il problema dell overflow.	Overflow: il risultato matematico di un operazione non e rappresentabile nel numero di bit disponibili. In CA2, somma di due positivi che produce negativo o due negativi che produce positivo indica overflow.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0575	mega_real_confirmed	aperta	mega_asset_reale	numeri_codifica	Come si ottiene -x in complemento a 2 su n bit?	Rappresenti x su n bit, inverti tutti i bit e aggiungi 1. Valido se x e nel range rappresentabile.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0576	mega_real_confirmed	aperta	mega_asset_reale	circuiti	Ingressi e uscite di un full-adder.	Ingressi: A, B, CarryIn. Uscite: Sum e CarryOut. Somma tre bit e produce bit risultato piu riporto.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0577	mega_real_confirmed	aperta	mega_asset_reale	circuiti	Differenza tra macchina combinatoria e sequenziale.	Combinatoria: uscita dipende solo dagli ingressi correnti. Sequenziale: uscita/stato futuro dipende da ingressi e stato precedente, quindi ha memoria.	06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md
+FC-0578	codex_gap_coverage	mista	codex_generata_da_kb	numeri_codifica	Qual e il range CA2 su n bit?	Da -2^(n-1) a 2^(n-1)-1.	00_index/INDEX.md
+FC-0579	codex_gap_coverage	mista	codex_generata_da_kb	numeri_codifica	Qual e il range unsigned su n bit?	Da 0 a 2^n - 1.	00_index/INDEX.md
+FC-0580	codex_gap_coverage	mista	codex_generata_da_kb	numeri_codifica	Quando c e overflow nella somma CA2?	Quando sommi due numeri dello stesso segno e ottieni risultato di segno opposto.	00_index/INDEX.md
+FC-0581	codex_gap_coverage	mista	codex_generata_da_kb	numeri_codifica	Perche in CA2 esiste un negativo in piu rispetto ai positivi?	Perche lo zero occupa una configurazione tra i non negativi; con n bit ci sono 2^n configurazioni totali e il range e asimmetrico.	00_index/INDEX.md
+FC-0582	codex_gap_coverage	mista	codex_generata_da_kb	numeri_codifica	A cosa serve il bit nascosto in IEEE 754?	Nei normalizzati binari il primo bit della mantissa e sempre 1, quindi non viene memorizzato e si guadagna un bit di precisione.	00_index/INDEX.md
+FC-0583	codex_gap_coverage	mista	codex_generata_da_kb	numeri_codifica	Come si calcola l esponente reale in IEEE 754 single precision?	e = E - 127, dove E e l esponente memorizzato su 8 bit.	00_index/INDEX.md
+FC-0584	codex_gap_coverage	mista	codex_generata_da_kb	isa_mips	Formato R-type MIPS: campi e dimensioni.	op 6, rs 5, rt 5, rd 5, shamt 5, funct 6.	00_index/INDEX.md
+FC-0585	codex_gap_coverage	mista	codex_generata_da_kb	isa_mips	Formato I-type MIPS: campi e dimensioni.	op 6, rs 5, rt 5, immediate 16.	00_index/INDEX.md
+FC-0586	codex_gap_coverage	mista	codex_generata_da_kb	isa_mips	Formato J-type MIPS: campi e dimensioni.	op 6, address 26.	00_index/INDEX.md
+FC-0587	codex_gap_coverage	mista	codex_generata_da_kb	isa_mips	Formula target branch MIPS.	target = PC + 4 + (sign_extend(immediate) << 2).	00_index/INDEX.md
+FC-0588	codex_gap_coverage	mista	codex_generata_da_kb	isa_mips	Perche offset lw/sw e in byte?	MIPS e byte-addressable: gli indirizzi identificano byte, anche quando si carica una word.	00_index/INDEX.md
+FC-0589	codex_gap_coverage	mista	codex_generata_da_kb	assembly_catena	Differenza tra .ascii e .asciiz.	.ascii memorizza i caratteri senza terminatore; .asciiz aggiunge byte zero finale.	00_index/INDEX.md
+FC-0590	codex_gap_coverage	mista	codex_generata_da_kb	assembly_catena	Perche le procedure non foglia salvano $ra?	Ogni jal sovrascrive $ra; se la procedura chiama un altra procedura deve preservare il proprio indirizzo di ritorno.	00_index/INDEX.md
+FC-0591	codex_gap_coverage	mista	codex_generata_da_kb	assembly_catena	Differenza caller-saved e callee-saved.	Caller-saved: il chiamante salva registri temporanei che vuole conservare. Callee-saved: la procedura chiamata salva/ripristina registri saved che usa.	00_index/INDEX.md
+FC-0592	codex_gap_coverage	mista	codex_generata_da_kb	circuiti	A cosa serve un decoder?	Attiva una sola uscita tra 2^n in base agli n bit di ingresso, spesso per selezione one-hot.	00_index/INDEX.md
+FC-0593	codex_gap_coverage	mista	codex_generata_da_kb	circuiti	A cosa serve un multiplexer?	Seleziona uno tra piu ingressi dati in base alle linee di selezione.	00_index/INDEX.md
+FC-0594	codex_gap_coverage	mista	codex_generata_da_kb	circuiti	Che cos e un latch SR con NOR?	Elemento di memoria bistabile con ingressi Set e Reset; mantiene stato quando S=R=0, setta/resetta con un ingresso attivo, S=R=1 e proibito/instabile.	00_index/INDEX.md
+FC-0595	codex_gap_coverage	mista	codex_generata_da_kb	datapath	Segnali principali per lw single-cycle.	RegDst=0, ALUSrc=1, MemtoReg=1, RegWrite=1, MemRead=1, MemWrite=0, Branch=0, ALUOp=00.	00_index/INDEX.md
+FC-0596	codex_gap_coverage	mista	codex_generata_da_kb	datapath	Segnali principali per sw single-cycle.	ALUSrc=1, RegWrite=0, MemRead=0, MemWrite=1, Branch=0, ALUOp=00.	00_index/INDEX.md
+FC-0597	codex_gap_coverage	mista	codex_generata_da_kb	datapath	Segnali principali per R-type single-cycle.	RegDst=1, ALUSrc=0, MemtoReg=0, RegWrite=1, MemRead=0, MemWrite=0, Branch=0, ALUOp=10.	00_index/INDEX.md
+FC-0598	codex_gap_coverage	mista	codex_generata_da_kb	datapath	Perche il datapath multiciclo usa registri intermedi?	Per conservare valori tra cicli diversi mentre riusa le stesse unita funzionali in fasi successive.	00_index/INDEX.md
+FC-0599	codex_gap_coverage	mista	codex_generata_da_kb	eccezioni	Cosa contiene Cause[6:2]?	Il codice dell eccezione.	00_index/INDEX.md
+FC-0600	codex_gap_coverage	mista	codex_generata_da_kb	eccezioni	A cosa serve EPC?	Memorizza l indirizzo dell istruzione coinvolta/interrotta, usato per riprendere o avanzare dopo la gestione.	00_index/INDEX.md
+FC-0601	codex_gap_coverage	mista	codex_generata_da_kb	io_dma_interrupt	Differenza tra programmed I/O e interrupt-driven I/O.	Programmed I/O: CPU controlla continuamente/polla la periferica. Interrupt: periferica segnala evento alla CPU, riducendo busy waiting ma aggiungendo overhead handler.	00_index/INDEX.md
+FC-0602	codex_gap_coverage	mista	codex_generata_da_kb	io_dma_interrupt	Cosa sono Receiver Control e Receiver Data in SPIM?	Registri memory-mapped del terminal device: controllo/stato del ricevitore e dato ricevuto.	00_index/INDEX.md
+FC-0603	codex_gap_coverage	mista	codex_generata_da_kb	cache_memoria	Come si calcolano tag, index, offset in cache direct mapped?	Offset seleziona byte/word nel blocco, index seleziona linea/set, tag identifica quale blocco di memoria e presente.	00_index/INDEX.md
+FC-0604	codex_gap_coverage	mista	codex_generata_da_kb	cache_memoria	Differenza hit e miss.	Hit: dato richiesto presente in cache. Miss: assente, serve caricare dal livello inferiore con penalita.	00_index/INDEX.md
+FC-0605	codex_gap_coverage	mista	codex_generata_da_kb	cache_memoria	Differenza write allocate e no-write allocate.	Write allocate carica il blocco in cache su write miss; no-write allocate scrive direttamente al livello inferiore senza caricare.	00_index/INDEX.md

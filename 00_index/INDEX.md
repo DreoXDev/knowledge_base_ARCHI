@@ -1,5 +1,15 @@
 # Knowledge base ARCHI
 
+## Stato progetto
+
+- [[00_index/COMPLETENESS_AUDIT|Completeness audit e prossimi passi]]
+- [[00_index/VAULT_QA_REPORT_2026-07-14|Vault QA report - 2026-07-14]]
+- [[00_index/KB_MAINTENANCE_REPORT_2026-07-14|KB maintenance report - 2026-07-14]]
+- [[00_index/RAW_ASSETS_EXAM_ANALYSIS_STATUS|Raw assets - stato analisi esame]]
+- [[00_index/BIBBIA_ESAME_ARCHI|Bibbia esame ARCHI]]
+- [[00_index/PIANO_STUDIO_ESAME_2026-07-22|Piano studio esame - 22 luglio 2026]]
+- [[00_index/PIANO_STUDIO_DOMANDE_FIRST_2026-07-22|Piano studio question-first - 22 luglio 2026]]
+
 ## Fonti ufficiali
 
 - [[01_sources/official_lectures/02_sistemi_numerici|02 - Sistemi numerici]]
@@ -109,6 +119,12 @@
 
 ## Domande
 
+- [[06_exam_training/mega_question_bank/MEGA_ANALYSIS_STATUS|Mega - stato analisi domande note]]
+- [[06_exam_training/mega_question_bank/mega_asset_inventory|Mega - inventario asset]]
+- [[06_exam_training/mega_question_bank/mega_frequency_map_pdf|Mega - frequenze domande PDF]]
+- [[06_exam_training/mega_question_bank/mega_high_frequency_solutions|Mega - soluzioni domande frequenti]]
+- [[06_exam_training/mega_question_bank/mega_image_transcriptions|Mega - trascrizioni immagini]]
+- [[06_exam_training/flashcards/FLASHCARDS_INDEX|Flashcards - indice]]
 - [[03_closed_questions/filters/filtro_sistemi_numerici|Filtro - sistemi numerici]]
 - [[04_open_questions/sistemi_numerici_open_questions|Domande aperte - sistemi numerici]]
 - [[03_exam_training/closed_questions/candidate_questions_sistemi_numerici|Candidate questions - numeri con segno]]
@@ -248,6 +264,8 @@
 ## Cheatsheet ed esercizi
 
 - [[04_cheatsheets/sistemi_numerici_cheatsheet|Cheatsheet - sistemi numerici]]
+- [[04_cheatsheets/assembly_catena_cheatsheet|Cheatsheet - Assembly e catena programmativa]]
+- [[04_cheatsheets/datapath_io_cache_cheatsheet|Cheatsheet - Datapath, I/O e cache]]
 - [[05_exercises/sistemi_numerici/esercizi_numeri_con_segno|Esercizi - numeri con segno]]
 - [[04_exercises/01_codifica_numeri_testo/esercitazione_01_svolta|Esercitazione 1 - codifica numeri e testo]]
 - [[04_exercises/isa/lezione1_isa1_esercizi_guidati|Lezione 1 ISA1 - esercizi guidati]]
@@ -266,6 +284,7 @@
 - [[04_exercises/asm/08_syscall_print|Lezione 5 Procedure - syscall print]]
 - [[04_exercises/asm/09_lunghezza_stringa|Lezione 5 Procedure - lunghezza stringa]]
 - [[04_exercises/asm/10_min_array_procedure_stack|Lezione 6 ProcStack - min array]]
+- [[04_exercises/asm/11_catena_programmativa|Esercitazione 4 ASM - catena programmativa]]
 - [[04_exercises/circuiti/01_tabelle_porte_logiche|Circuiti - esercizi porte logiche]]
 - [[04_exercises/circuiti/02_decoder|Circuiti - esercizi decoder]]
 - [[04_exercises/circuiti/03_multiplexer_funzioni|Circuiti - esercizi multiplexer]]
@@ -330,6 +349,8 @@
 - [[04_exercises/datapath/14_overflow_exception_example|Datapath - overflow eccezione]]
 - [[04_exercises/datapath/15_badaddr_memory_exception|Datapath - BadVAddr]]
 - [[04_exercises/datapath/16_coprocessore0_registers|Datapath - registri CP0]]
+- [[04_exercises/datapath/17_esercitazione7_datapath|Datapath - esercitazione 7]]
+- [[04_exercises/datapath/18_esercitazione_eccezioni|Datapath - esercitazione eccezioni]]
 - [[04_exercises/io/01_memory_mapped_io|I/O - Memory Mapped I/O]]
 - [[04_exercises/io/02_confronto_tecniche_io|I/O - confronto tecniche]]
 - [[04_exercises/io/03_polling_busy_waiting|I/O - polling]]
@@ -369,6 +390,7 @@
 - [[02_ingestion_reports/official_lectures/06_lezione3_isa3|Ingestion Lezione 3 ISA3]]
 - [[02_ingestion_reports/official_exercises/02_esercitazione2_isa|Ingestion Esercitazione 2 ISA]]
 - [[02_ingestion_reports/official_exercises/03_esercitazione3_asm|Ingestion Esercitazione 3 ASM]]
+- [[02_ingestion_reports/official_exercises/04_esercitazione_catena_programmativa|Ingestion Esercitazione 4 Catena programmativa]]
 - [[02_ingestion_reports/official_lectures/07_lezione4_asm1|Ingestion Lezione 4 ASM1]]
 - [[02_ingestion_reports/official_lectures/08_lezione5_procedure|Ingestion Lezione 5 Procedure]]
 - [[02_ingestion_reports/official_lectures/09_lezione6_procstack|Ingestion Lezione 6 ProcStack]]
@@ -381,7 +403,9 @@
 - [[02_ingestion_reports/official_lectures/13_cap5_datapath|Ingestion Cap5 Datapath]]
 - [[02_ingestion_reports/official_lectures/14_lezione4_datapath|Ingestion Lezione 4 Datapath]]
 - [[02_ingestion_reports/official_lectures/15_lezione5_datapath_multicycle|Ingestion Lezione 5 Datapath multi-ciclo]]
+- [[02_ingestion_reports/official_exercises/07_esercitazione_datapath|Ingestion Esercitazione 7 Datapath]]
 - [[02_ingestion_reports/official_lectures/16_lezione6_eccezioni|Ingestion Lezione 6 Eccezioni]]
+- [[02_ingestion_reports/official_exercises/08_esercitazione_eccezioni|Ingestion Esercitazione Eccezioni]]
 - [[02_ingestion_reports/official_handouts/01_dispensa_io|Ingestion Dispensa I/O]]
 - [[02_ingestion_reports/official_exercises/09_esercitazione_gestione_io|Ingestion Esercitazione 9 Gestione I/O]]
 - [[02_ingestion_reports/official_exercises/10_esercitazione_cache|Ingestion Esercitazione 10 Cache]]

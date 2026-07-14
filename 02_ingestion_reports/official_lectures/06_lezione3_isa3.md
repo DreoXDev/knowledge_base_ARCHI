@@ -87,14 +87,14 @@ shift left: 9 << 4 = 144
 
 ## Collegamenti con altri file
 
-- [[../../../03_notes/isa/05_j_type_jump]]
-- [[../../../03_notes/isa/06_branch_pc_relative]]
-- [[../../../03_notes/isa/07_addressing_modes]]
-- [[../../../03_notes/isa/08_shift_instructions]]
-- [[../../../04_exercises/isa/03_jump_branch_if_else]]
-- [[../../../05_method_cards/isa/branch_offset]]
-- [[../../../05_method_cards/isa/jump_address]]
-- [[../../../05_method_cards/isa/addressing_modes]]
+- [[03_notes/isa/05_j_type_jump]]
+- [[03_notes/isa/06_branch_pc_relative]]
+- [[03_notes/isa/07_addressing_modes]]
+- [[03_notes/isa/08_shift_instructions]]
+- [[04_exercises/isa/03_jump_branch_if_else]]
+- [[05_method_cards/isa/branch_offset]]
+- [[05_method_cards/isa/jump_address]]
+- [[05_method_cards/isa/addressing_modes]]
 
 ## Checklist
 
@@ -114,4 +114,3 @@ shift left: 9 << 4 = 144
 - [x] Aggiornato RAG_PATTERN_MAP.
 - [x] Segnalato possibile refuso `$t10`.
 - [x] Verificati branch offset, jump address e shift left.
-

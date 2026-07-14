@@ -75,11 +75,11 @@ target esercizio 12 -> 0x22C5623C
 
 ## Collegamenti con lezioni precedenti
 
-- [[../../../03_notes/isa/05_r_type_encoding]]
-- [[../../../03_notes/isa/02_istruzioni_i_type]]
-- [[../../../03_notes/isa/05_j_type_jump]]
-- [[../../../03_notes/isa/06_branch_pc_relative]]
-- [[../../../03_notes/isa/04_load_store]]
+- [[02_notes/isa/05_r_type_encoding]]
+- [[03_notes/isa/02_istruzioni_i_type]]
+- [[03_notes/isa/05_j_type_jump]]
+- [[03_notes/isa/06_branch_pc_relative]]
+- [[03_notes/isa/04_load_store]]
 
 ## Checklist
 
@@ -101,4 +101,3 @@ target esercizio 12 -> 0x22C5623C
 - [x] Segnalata ambiguita PC nell'esercizio 12.
 - [x] Corretta impaginazione slide 38.
 - [x] Usata notazione canonica `lw rt, offset(rs)` / `sw rt, offset(rs)`.
-

@@ -6,7 +6,7 @@ I numeri reali non sono rappresentati come gli interi. Il problema principale e'
 
 Le due famiglie introdotte dal corso sono:
 
-- [[virgola_fissa|virgola fissa]]
+- [[02_teoria/virgola_fissa|virgola fissa]]
 - [[virgola_mobile|virgola mobile]]
 
 ## Differenza centrale
@@ -21,5 +21,4 @@ Le due famiglie introdotte dal corso sono:
 - Conversioni tra basi: [[../02_notes/sistemi_numerici/04_conversioni_tra_basi]]
 - Eccesso: [[../02_notes/02_sistemi_numerici/09_eccesso_128]]
 - IEEE 754: [[ieee_754]]
-- Caratteri: [[codifica_caratteri]]
-
+- Caratteri: [[02_teoria/codifica_caratteri]]

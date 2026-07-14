@@ -127,9 +127,9 @@ Query tipiche:
 | "virgola mobile" | [[02_teoria/virgola_mobile]] | mantissa, esponente, segno |
 | "IEEE 754" | [[02_teoria/ieee_754]], [[03_method_cards/MC_virgola_mobile_ieee754_decode]] | single precision |
 | "mantissa esponente segno" | [[02_teoria/virgola_mobile]] | definizioni |
-| "bit nascosto" | [[02_teoria/ieee_754#bit-nascosto]] | normalizzazione |
-| "eccesso 127" | [[02_teoria/ieee_754#esponente-in-eccesso-127]] | esponente IEEE |
-| "perdita precisione" | [[02_teoria/ieee_754#perdita-di-precisione]] | interi oltre 2^24 |
+| "bit nascosto" | [[02_teoria/ieee_754#Bit nascosto]] | normalizzazione |
+| "eccesso 127" | [[02_teoria/ieee_754#Esponente in eccesso 127]] | esponente IEEE |
+| "perdita precisione" | [[02_teoria/ieee_754#Perdita di precisione]] | interi oltre 2^24 |
 | "ASCII Unicode" | [[02_teoria/codifica_caratteri]], [[03_method_cards/MC_ascii_unicode]] | rappresentazione caratteri |
 | "UTF-8" | [[02_teoria/codifica_caratteri#utf-8]] | codifica Unicode compatta |
 
@@ -427,6 +427,7 @@ Aprire:
 
 1. [[05_method_cards/asm/toolchain]]
 2. [[03_notes/asm/08_toolchain_compiler_assembler_linker_loader]]
+3. [[04_exercises/asm/11_catena_programmativa]]
 
 ## Pattern: assembler due passi tabella simboli
 

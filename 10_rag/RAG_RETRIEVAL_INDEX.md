@@ -46,10 +46,10 @@ Fonte primaria: `4 - NumeriDecimaliECaratteri.pdf`, slide 1-45. Affidabilita: pr
 | converti numero frazionario | [[03_method_cards/MC_virgola_fissa_conversioni]], [[02_teoria/virgola_fissa]] |
 | virgola mobile | [[02_teoria/virgola_mobile]] |
 | IEEE 754 | [[02_teoria/ieee_754]], [[03_method_cards/MC_virgola_mobile_ieee754_decode]], [[03_method_cards/MC_ieee754_encode_base]] |
-| bit nascosto | [[02_teoria/ieee_754#bit-nascosto]] |
-| eccesso 127 | [[02_teoria/ieee_754#esponente-in-eccesso-127]] |
-| perdita precisione floating point | [[02_teoria/ieee_754#perdita-di-precisione]] |
-| errore assoluto relativo | [[02_teoria/ieee_754#errore-assoluto-ed-errore-relativo]] |
+| bit nascosto | [[02_teoria/ieee_754#Bit nascosto]] |
+| eccesso 127 | [[02_teoria/ieee_754#Esponente in eccesso 127]] |
+| perdita precisione floating point | [[02_teoria/ieee_754#Perdita di precisione]] |
+| errore assoluto relativo | [[02_teoria/ieee_754#Errore assoluto ed errore relativo]] |
 | ASCII Unicode | [[02_teoria/codifica_caratteri]], [[03_method_cards/MC_ascii_unicode]] |
 | UTF-8 | [[02_teoria/codifica_caratteri#utf-8]], [[03_method_cards/MC_ascii_unicode]] |
 | domande IEEE 754 | [[04_domande_chiuse/filtri/rappresentazione_reali_ieee754]], [[05_domande_aperte/numeri_reali_ieee754]] |
@@ -345,11 +345,12 @@ File generati/aggiornati:
 - [[05_method_cards/asm/symbol_table_two_pass]]
 - [[05_method_cards/asm/load_32bit_constant]]
 - [[04_exercises/asm/06_costanti_pseudoistruzioni]]
+- [[04_exercises/asm/11_catena_programmativa]]
 
 | Query | File da aprire | Note |
 |---|---|---|
-| compiler assembler linker loader | [[05_method_cards/asm/toolchain]], [[03_notes/asm/08_toolchain_compiler_assembler_linker_loader]] | toolchain |
-| assembler due passi tabella simboli | [[05_method_cards/asm/symbol_table_two_pass]], [[03_notes/asm/09_assembler_due_passi_tabella_simboli]] | riferimenti in avanti |
+| compiler assembler linker loader | [[05_method_cards/asm/toolchain]], [[03_notes/asm/08_toolchain_compiler_assembler_linker_loader]], [[04_exercises/asm/11_catena_programmativa]] | toolchain |
+| assembler due passi tabella simboli | [[05_method_cards/asm/symbol_table_two_pass]], [[03_notes/asm/09_assembler_due_passi_tabella_simboli]], [[04_exercises/asm/11_catena_programmativa]] | riferimenti in avanti |
 | direttive data text word globl | [[03_notes/asm/02_data_text_labels]], [[03_notes/asm/10_layout_memoria_mips]] | segmenti |
 | pseudoistruzione li move | [[05_method_cards/isa/native_vs_pseudo]], [[03_notes/asm/12_costanti_lui_ori_pseudo_li]] | traduzione assembler |
 | costante 32 bit lui ori | [[05_method_cards/asm/load_32bit_constant]], [[04_exercises/asm/06_costanti_pseudoistruzioni]] | 4000000 |
@@ -1066,15 +1067,16 @@ File generati/aggiornati:
 - [[04_exercises/datapath/09_multicycle_instruction_steps_by_type]]
 - [[04_exercises/datapath/10_multicycle_control_signals]]
 - [[04_exercises/datapath/11_multicycle_fsm_control]]
+- [[04_exercises/datapath/17_esercitazione7_datapath]]
 - [[05_method_cards/datapath/multicycle_steps]]
 - [[05_method_cards/datapath/multicycle_control_signals]]
 - [[05_method_cards/datapath/multicycle_fsm]]
 
 | Query | File da aprire | Note |
 |---|---|---|
-| datapath multi-ciclo registri intermedi riuso unita | [[03_notes/datapath/15_multicycle_datapath]], [[03_notes/datapath/14_single_cycle_vs_multicycle]], [[05_method_cards/datapath/multicycle_overview]] | overview |
-| passi multi-ciclo lw R-Type beq jump | [[05_method_cards/datapath/multicycle_steps]], [[03_notes/datapath/20_multicycle_passi_istruzioni]], [[04_exercises/datapath/09_multicycle_instruction_steps_by_type]] | passi |
-| segnali controllo multi-ciclo IorD ALUSrcB PCSource | [[05_method_cards/datapath/multicycle_control_signals]], [[03_notes/datapath/23_multicycle_control_signals_1bit]], [[03_notes/datapath/24_multicycle_control_signals_2bit]] | segnali |
+| datapath multi-ciclo registri intermedi riuso unita | [[03_notes/datapath/15_multicycle_datapath]], [[03_notes/datapath/14_single_cycle_vs_multicycle]], [[05_method_cards/datapath/multicycle_overview]], [[04_exercises/datapath/17_esercitazione7_datapath]] | overview |
+| passi multi-ciclo lw R-Type beq jump | [[05_method_cards/datapath/multicycle_steps]], [[03_notes/datapath/20_multicycle_passi_istruzioni]], [[04_exercises/datapath/09_multicycle_instruction_steps_by_type]], [[04_exercises/datapath/17_esercitazione7_datapath]] | passi |
+| segnali controllo multi-ciclo IorD ALUSrcB PCSource | [[05_method_cards/datapath/multicycle_control_signals]], [[03_notes/datapath/23_multicycle_control_signals_1bit]], [[03_notes/datapath/24_multicycle_control_signals_2bit]], [[04_exercises/datapath/17_esercitazione7_datapath]] | segnali |
 | FSM controllo state register PLA next-state output | [[05_method_cards/datapath/multicycle_fsm]], [[03_notes/datapath/16_multicycle_control_fsm]], [[04_exercises/datapath/11_multicycle_fsm_control]] | FSM |
 
 ## Lezione6-Eccezioni-2025.pdf
@@ -1121,6 +1123,7 @@ File generati/aggiornati:
 - [[04_exercises/datapath/14_overflow_exception_example]]
 - [[04_exercises/datapath/15_badaddr_memory_exception]]
 - [[04_exercises/datapath/16_coprocessore0_registers]]
+- [[04_exercises/datapath/18_esercitazione_eccezioni]]
 - [[05_method_cards/datapath/exceptions_interrupts]]
 - [[05_method_cards/datapath/mips_exception_handling]]
 - [[05_method_cards/datapath/coprocessor0_registers]]

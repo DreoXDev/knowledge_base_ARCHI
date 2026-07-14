@@ -58,9 +58,8 @@ La lezione accenna al problema dell'ordine dei byte in memoria:
 - little endian;
 - big endian.
 
-TODO: collegare a una futura lezione quando l'argomento verra approfondito.
+Per gli esercizi d'esame su accesso a memoria, il punto operativo e' in [[03_notes/isa/04_load_store|load/store]]: base register, offset in byte e indirizzo effettivo.
 
 ## Tabella simboli e processore
 
 Il processore ragiona in termini di indirizzi, non di nomi simbolici. Nomi come `costoRiso` o `costoBurro` vengono risolti dalla catena di programmazione tramite assemblatore, linker e loader.
-

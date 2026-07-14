@@ -49,5 +49,5 @@ In base 2 la forma normalizzata e':
 1.xxx * 2^yy
 ```
 
-Nei numeri binari normalizzati il primo bit della mantissa e' sempre 1. Questo permette a IEEE 754 di non memorizzarlo esplicitamente: e' il [[ieee_754#bit-nascosto|bit nascosto]].
+Nei numeri binari normalizzati il primo bit della mantissa e' sempre 1. Questo permette a IEEE 754 di non memorizzarlo esplicitamente: e' il [[ieee_754#Bit nascosto|bit nascosto]].
 

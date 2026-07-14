@@ -68,11 +68,11 @@ lw $9, 8($10) -> 0x8D490008
 
 ## Collegamenti con altri file
 
-- [[../../../03_notes/isa/02_istruzioni_i_type]]
-- [[../../../03_notes/isa/03_memoria_indirizzamento]]
-- [[../../../03_notes/isa/04_load_store]]
-- [[../../../04_exercises/isa/02_i_type_load_store]]
-- [[../../../05_method_cards/isa/encode_decode_i_type]]
+- [[03_notes/isa/02_istruzioni_i_type]]
+- [[03_notes/isa/03_memoria_indirizzamento]]
+- [[03_notes/isa/04_load_store]]
+- [[04_exercises/isa/02_i_type_load_store]]
+- [[05_method_cards/isa/encode_decode_i_type]]
 
 ## Checklist
 
@@ -89,4 +89,3 @@ lw $9, 8($10) -> 0x8D490008
 - [x] Aggiornato RAG pattern map.
 - [x] Segnalati refusi slide 11 e 13.
 - [x] Verificati `lw`, `addi` e offset 68.
-

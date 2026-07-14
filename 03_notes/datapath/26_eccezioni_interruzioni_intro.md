@@ -11,7 +11,7 @@ Esempi tipici:
 - overflow aritmetico;
 - istruzione non valida;
 - errore di accesso in memoria;
-- pagina non presente in memoria.
+- page fault, cioe' pagina virtuale non caricata in memoria fisica.
 
 L'eccezione e' sincrona rispetto al programma perche' e' collegata a una specifica istruzione.
 
@@ -40,4 +40,3 @@ L'interruzione non e' legata a una specifica istruzione del programma. Per quest
 Se l'evento e' risolvibile, il sistema operativo puo' ripristinare lo stato e far riprendere il programma.
 
 Se non e' risolvibile, il programma viene terminato.
-

@@ -56,7 +56,7 @@ Nei numeri binari normalizzati la mantissa ha forma `1.xxx`. Poiche il primo bit
 
 ### Collegamenti
 
-[[../02_teoria/ieee_754#bit-nascosto]]
+[[../02_teoria/ieee_754#Bit nascosto]]
 
 ## QA-RI-005 - Perche la virgola mobile introduce errori di approssimazione?
 
@@ -70,7 +70,7 @@ Un numero reale puo richiedere infinite cifre per essere rappresentato in binari
 
 ### Collegamenti
 
-[[../02_teoria/ieee_754#errore-assoluto-ed-errore-relativo]]
+[[../02_teoria/ieee_754#Errore assoluto ed errore relativo]]
 
 ## QA-RI-006 - Perche IEEE 754 non e' ideale per interi grandi?
 
@@ -84,7 +84,7 @@ IEEE 754 single precision usa 32 bit, ma non tutti sono dedicati alla precisione
 
 ### Collegamenti
 
-[[../02_teoria/ieee_754#perdita-di-precisione]]
+[[../02_teoria/ieee_754#Perdita di precisione]]
 
 ## QA-RI-007 - Decodificare un numero IEEE 754 a 32 bit
 

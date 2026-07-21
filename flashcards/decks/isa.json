@@ -1,0 +1,975 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-isa",
+    "name": "Architettura - ISA MIPS",
+    "description": "Flashcard ARCHI generate dalla KB per ISA MIPS.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "isa"
+    ],
+    "cards": [
+      {
+        "id": "isa-fc-0326",
+        "type": "closed",
+        "question": "In MIPS, quanti bit sono riservati all'immediato in una istruzione I-type?",
+        "options": [
+          {
+            "id": "a",
+            "text": "5"
+          },
+          {
+            "id": "b",
+            "text": "6"
+          },
+          {
+            "id": "c",
+            "text": "16"
+          },
+          {
+            "id": "d",
+            "text": "32"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 16.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0327",
+        "type": "closed",
+        "question": "Qual e' il range rappresentabile da un immediato signed su 16 bit in complemento a 2?",
+        "options": [
+          {
+            "id": "a",
+            "text": "0 ... 65535"
+          },
+          {
+            "id": "b",
+            "text": "-32768 ... 32767"
+          },
+          {
+            "id": "c",
+            "text": "-32767 ... 32768"
+          },
+          {
+            "id": "d",
+            "text": "-65536 ... 65535"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: -32768 ... 32767.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0328",
+        "type": "closed",
+        "question": "In `lw $10, 4($8)`, quale registro contiene l'indirizzo base?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`$10`"
+          },
+          {
+            "id": "b",
+            "text": "`$8`"
+          },
+          {
+            "id": "c",
+            "text": "`$4`"
+          },
+          {
+            "id": "d",
+            "text": "`$0`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `$8`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0329",
+        "type": "closed",
+        "question": "In `sw $10, 4($8)`, quale registro contiene il dato da scrivere in memoria?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`$10`"
+          },
+          {
+            "id": "b",
+            "text": "`$8`"
+          },
+          {
+            "id": "c",
+            "text": "`$4`"
+          },
+          {
+            "id": "d",
+            "text": "`$0`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `$10`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0330",
+        "type": "closed",
+        "question": "Gli offset delle istruzioni `lw`/`sw` sono espressi in:",
+        "options": [
+          {
+            "id": "a",
+            "text": "byte"
+          },
+          {
+            "id": "b",
+            "text": "word"
+          },
+          {
+            "id": "c",
+            "text": "bit"
+          },
+          {
+            "id": "d",
+            "text": "registri"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: byte.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0331",
+        "type": "closed",
+        "question": "Quale campo non e' presente nel formato I-type?",
+        "options": [
+          {
+            "id": "a",
+            "text": "opcode"
+          },
+          {
+            "id": "b",
+            "text": "rs"
+          },
+          {
+            "id": "c",
+            "text": "rt"
+          },
+          {
+            "id": "d",
+            "text": "funct"
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": "Risposta corretta: funct.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0332",
+        "type": "closed",
+        "question": "Quale istruzione trasferisce una word dalla memoria a un registro?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`lw`"
+          },
+          {
+            "id": "b",
+            "text": "`sw`"
+          },
+          {
+            "id": "c",
+            "text": "`add`"
+          },
+          {
+            "id": "d",
+            "text": "`slt`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `lw`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0333",
+        "type": "closed",
+        "question": "Quale istruzione trasferisce una word da un registro alla memoria?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`lw`"
+          },
+          {
+            "id": "b",
+            "text": "`sw`"
+          },
+          {
+            "id": "c",
+            "text": "`addi`"
+          },
+          {
+            "id": "d",
+            "text": "`sub`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `sw`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0334",
+        "type": "closed",
+        "question": "Se una variabile word e' a offset 56, tre word piu avanti corrisponde a quale offset?",
+        "options": [
+          {
+            "id": "a",
+            "text": "59"
+          },
+          {
+            "id": "b",
+            "text": "60"
+          },
+          {
+            "id": "c",
+            "text": "68"
+          },
+          {
+            "id": "d",
+            "text": "72"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 68.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0335",
+        "type": "closed",
+        "question": "Quanti bit ha il campo address nel formato J-type MIPS?",
+        "options": [
+          {
+            "id": "a",
+            "text": "16"
+          },
+          {
+            "id": "b",
+            "text": "21"
+          },
+          {
+            "id": "c",
+            "text": "26"
+          },
+          {
+            "id": "d",
+            "text": "32"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 26.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0336",
+        "type": "closed",
+        "question": "Qual e' l'opcode dell'istruzione `j`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`000000`"
+          },
+          {
+            "id": "b",
+            "text": "`000001`"
+          },
+          {
+            "id": "c",
+            "text": "`000010`"
+          },
+          {
+            "id": "d",
+            "text": "`000101`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `000010`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0337",
+        "type": "closed",
+        "question": "Perche nel formato J-type si aggiungono due zeri a destra all'indirizzo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "perche gli indirizzi sono sempre pari"
+          },
+          {
+            "id": "b",
+            "text": "perche le istruzioni sono allineate a word, quindi gli ultimi 2 bit sono `00`"
+          },
+          {
+            "id": "c",
+            "text": "perche il formato J-type ha solo 24 bit"
+          },
+          {
+            "id": "d",
+            "text": "perche il PC e' sempre zero"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: perche le istruzioni sono allineate a word, quindi gli ultimi 2 bit sono `00`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0338",
+        "type": "closed",
+        "question": "Quale formula descrive il target di un branch MIPS?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`target = CA + offset`"
+          },
+          {
+            "id": "b",
+            "text": "`target = CA + offset * 4`"
+          },
+          {
+            "id": "c",
+            "text": "`target = CA + 4 + offset * 4`"
+          },
+          {
+            "id": "d",
+            "text": "`target = PC * 4 + offset`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `target = CA + 4 + offset * 4`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0339",
+        "type": "closed",
+        "question": "In `bne $s0, $s1, Exit`, cosa rappresenta `Exit`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "un registro"
+          },
+          {
+            "id": "b",
+            "text": "un opcode"
+          },
+          {
+            "id": "c",
+            "text": "una etichetta tradotta dall'assembler in uno spiazzamento"
+          },
+          {
+            "id": "d",
+            "text": "un valore immediato sempre positivo"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: una etichetta tradotta dall'assembler in uno spiazzamento.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0340",
+        "type": "closed",
+        "question": "Quale modalita di indirizzamento usa tipicamente un branch condizionato MIPS?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Register addressing"
+          },
+          {
+            "id": "b",
+            "text": "Base addressing"
+          },
+          {
+            "id": "c",
+            "text": "PC-relative addressing"
+          },
+          {
+            "id": "d",
+            "text": "Immediate addressing puro"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: PC-relative addressing.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0341",
+        "type": "closed",
+        "question": "Quale modalita di indirizzamento usa `lw $t0, 8($s0)`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Immediate addressing"
+          },
+          {
+            "id": "b",
+            "text": "Register addressing"
+          },
+          {
+            "id": "c",
+            "text": "Base addressing"
+          },
+          {
+            "id": "d",
+            "text": "Pseudodirect addressing"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: Base addressing.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0342",
+        "type": "closed",
+        "question": "Quale modalita di indirizzamento usa `j Exit`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Base addressing"
+          },
+          {
+            "id": "b",
+            "text": "PC-relative addressing"
+          },
+          {
+            "id": "c",
+            "text": "Pseudodirect addressing"
+          },
+          {
+            "id": "d",
+            "text": "Register addressing"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: Pseudodirect addressing.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0343",
+        "type": "closed",
+        "question": "Un'istruzione MIPS assemblata occupa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "8 bit"
+          },
+          {
+            "id": "b",
+            "text": "16 bit"
+          },
+          {
+            "id": "c",
+            "text": "32 bit"
+          },
+          {
+            "id": "d",
+            "text": "dipende dall'istruzione"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 32 bit.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0344",
+        "type": "closed",
+        "question": "La stringa assembly `j xx`, se rappresentata in ASCII con 4 caratteri, occupa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "4 bit"
+          },
+          {
+            "id": "b",
+            "text": "8 bit"
+          },
+          {
+            "id": "c",
+            "text": "16 bit"
+          },
+          {
+            "id": "d",
+            "text": "32 bit"
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": "Risposta corretta: 32 bit.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0345",
+        "type": "closed",
+        "question": "Se l'opcode di un'istruzione MIPS e' `001000`, l'istruzione e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`add`"
+          },
+          {
+            "id": "b",
+            "text": "`addi`"
+          },
+          {
+            "id": "c",
+            "text": "`lw`"
+          },
+          {
+            "id": "d",
+            "text": "`j`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `addi`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0346",
+        "type": "closed",
+        "question": "Se l'opcode e' 0 in una istruzione MIPS R-type, per identificare l'operazione specifica bisogna guardare:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`rs`"
+          },
+          {
+            "id": "b",
+            "text": "`rt`"
+          },
+          {
+            "id": "c",
+            "text": "`rd`"
+          },
+          {
+            "id": "d",
+            "text": "`funct`"
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": "Risposta corretta: `funct`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0347",
+        "type": "closed",
+        "question": "L'istruzione `lw $4, 0($29)` usa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "register addressing"
+          },
+          {
+            "id": "b",
+            "text": "base addressing"
+          },
+          {
+            "id": "c",
+            "text": "pseudodirect addressing"
+          },
+          {
+            "id": "d",
+            "text": "PC-relative addressing"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: base addressing.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0348",
+        "type": "closed",
+        "question": "In un accesso a una word 14 parole dopo un indirizzo base, l'offset in byte e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "14"
+          },
+          {
+            "id": "b",
+            "text": "28"
+          },
+          {
+            "id": "c",
+            "text": "56"
+          },
+          {
+            "id": "d",
+            "text": "64"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 56.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0349",
+        "type": "closed",
+        "question": "Nel formato J-type il campo target e' lungo:",
+        "options": [
+          {
+            "id": "a",
+            "text": "16 bit"
+          },
+          {
+            "id": "b",
+            "text": "26 bit"
+          },
+          {
+            "id": "c",
+            "text": "28 bit"
+          },
+          {
+            "id": "d",
+            "text": "32 bit"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 26 bit.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0350",
+        "type": "closed",
+        "question": "Nel calcolo dell'indirizzo di una `j target`, perche vengono aggiunti due zeri finali?",
+        "options": [
+          {
+            "id": "a",
+            "text": "perche MIPS usa solo indirizzi pari"
+          },
+          {
+            "id": "b",
+            "text": "perche le istruzioni sono allineate a multipli di 4 byte"
+          },
+          {
+            "id": "c",
+            "text": "perche il target e' signed"
+          },
+          {
+            "id": "d",
+            "text": "perche il PC viene azzerato"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: perche le istruzioni sono allineate a multipli di 4 byte.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0351",
+        "type": "closed",
+        "question": "L'opcode di `beq` e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`000000`"
+          },
+          {
+            "id": "b",
+            "text": "`000010`"
+          },
+          {
+            "id": "c",
+            "text": "`000100`"
+          },
+          {
+            "id": "d",
+            "text": "`000101`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `000100`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0352",
+        "type": "closed",
+        "question": "Quale tra queste e' una pseudoistruzione MIPS?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`add`"
+          },
+          {
+            "id": "b",
+            "text": "`and`"
+          },
+          {
+            "id": "c",
+            "text": "`move`"
+          },
+          {
+            "id": "d",
+            "text": "`sub`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `move`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0353",
+        "type": "closed",
+        "question": "Quale istruzione nativa puo copiare `$2` in `$1`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`move $1, $2`"
+          },
+          {
+            "id": "b",
+            "text": "`add $1, $2, $zero`"
+          },
+          {
+            "id": "c",
+            "text": "`li $1, $2`"
+          },
+          {
+            "id": "d",
+            "text": "`j $2`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `add $1, $2, $zero`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/isa_filtri.md"
+      },
+      {
+        "id": "isa-fc-0541",
+        "type": "open",
+        "question": "Spiega il funzionamento di `lw` e `sw` in MIPS",
+        "answer": "### Risposta attesa.\n\n`lw` e `sw` sono istruzioni I-type che usano indirizzamento base + offset. L'indirizzo effettivo e' `contenuto registro base + offset`. `lw` trasferisce una word da memoria a registro, quindi `rt` e' destinazione. `sw` trasferisce una word da registro a memoria, quindi `rt` e' sorgente. Gli offset sono in byte e una word vale 4 byte.\n\n### Punti da includere.\n\n- I-type.\n- Registro base + offset.\n- Offset in byte.\n- Differenza del ruolo di `rt`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/isa_open_questions.md"
+      },
+      {
+        "id": "isa-fc-0542",
+        "type": "open",
+        "question": "Spiegare jump J-type",
+        "answer": "Punti:\n\n- campo target da 26 bit;\n- indirizzo effettivo costruito con primi 4 bit del PC, target, `00`;\n- istruzioni allineate a word;\n- se i primi 4 bit non coincidono, il salto non e' possibile con singola `j`.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/isa_open_questions.md"
+      },
+      {
+        "id": "isa-fc-0543",
+        "type": "open",
+        "question": "Spiegare branch offset",
+        "answer": "Punti:\n\n- branch I-type;\n- offset su 16 bit;\n- offset indica numero di istruzioni/word;\n- per indirizzo byte si moltiplica per 4;\n- attenzione a PC gia incrementato o meno.",
+        "tags": [
+          "isa",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/isa_open_questions.md"
+      }
+    ]
+  }
+}

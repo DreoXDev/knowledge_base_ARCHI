@@ -1,0 +1,1638 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-cache",
+    "name": "Architettura - Cache",
+    "description": "Flashcard ARCHI generate dalla KB per Cache.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "cache"
+    ],
+    "cards": [
+      {
+        "id": "cache-fc-0063",
+        "type": "closed",
+        "question": "In una cache direct-mapped con blocchi da 1 word e indirizzi alla word, l'indice si calcola come:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`indirizzo % numero_blocchi_cache`"
+          },
+          {
+            "id": "b",
+            "text": "`indirizzo / numero_blocchi_cache` senza resto"
+          },
+          {
+            "id": "c",
+            "text": "`tag + offset`"
+          },
+          {
+            "id": "d",
+            "text": "sempre 0"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `indirizzo % numero_blocchi_cache`.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0064",
+        "type": "closed",
+        "question": "In una cache direct-mapped con 32 blocchi da 1 word, quanti bit servono per l'indice?",
+        "options": [
+          {
+            "id": "a",
+            "text": "3"
+          },
+          {
+            "id": "b",
+            "text": "4"
+          },
+          {
+            "id": "c",
+            "text": "5"
+          },
+          {
+            "id": "d",
+            "text": "32"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 5.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0066",
+        "type": "closed",
+        "question": "L'indirizzo 301 e' mappato nel blocco 13 di una cache direct-mapped da 32 blocchi?",
+        "options": [
+          {
+            "id": "a",
+            "text": "si', perche' `301 % 32 = 13`"
+          },
+          {
+            "id": "b",
+            "text": "no, perche' `301 % 32 = 45`"
+          },
+          {
+            "id": "c",
+            "text": "si', perche' `301 % 64 = 13`"
+          },
+          {
+            "id": "d",
+            "text": "no, perche' non e' binario"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: si', perche' `301 % 32 = 13`.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0067",
+        "type": "closed",
+        "question": "L'indirizzo 301 e' mappato nel blocco 13 di una cache direct-mapped da 64 blocchi?",
+        "options": [
+          {
+            "id": "a",
+            "text": "si'"
+          },
+          {
+            "id": "b",
+            "text": "no, perche' `301 % 64 = 45`"
+          },
+          {
+            "id": "c",
+            "text": "si', perche' `301 % 32 = 13`"
+          },
+          {
+            "id": "d",
+            "text": "sempre si'"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: no, perche' `301 % 64 = 45`.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0068",
+        "type": "closed",
+        "question": "In un indirizzo cache, il TAG e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "la parte alta non usata per indice e offset"
+          },
+          {
+            "id": "b",
+            "text": "sempre l'ultimo bit"
+          },
+          {
+            "id": "c",
+            "text": "il bit di validita"
+          },
+          {
+            "id": "d",
+            "text": "il contenuto del dato"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: la parte alta non usata per indice e offset.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0069",
+        "type": "closed",
+        "question": "Con blocchi da 4 word e indirizzi al byte, quanti bit di offset servono?",
+        "options": [
+          {
+            "id": "a",
+            "text": "2"
+          },
+          {
+            "id": "b",
+            "text": "3"
+          },
+          {
+            "id": "c",
+            "text": "4"
+          },
+          {
+            "id": "d",
+            "text": "8"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 4.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0070",
+        "type": "closed",
+        "question": "Con blocchi da 4 word e indirizzi alla word, quanti bit servono per selezionare la parola nel blocco?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1"
+          },
+          {
+            "id": "b",
+            "text": "2"
+          },
+          {
+            "id": "c",
+            "text": "4"
+          },
+          {
+            "id": "d",
+            "text": "8"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 2.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0071",
+        "type": "closed",
+        "question": "Cache direct-mapped da 16 blocchi, blocchi da 2 word, indirizzo alla word `301 = 100101101`: il TAG e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`1001`"
+          },
+          {
+            "id": "b",
+            "text": "`0110`"
+          },
+          {
+            "id": "c",
+            "text": "`1`"
+          },
+          {
+            "id": "d",
+            "text": "`301`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `1001`.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0072",
+        "type": "closed",
+        "question": "Cache direct-mapped, 32 word totali, blocchi da 4 word, indirizzi da 16 bit: i bit del TAG sono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "3"
+          },
+          {
+            "id": "b",
+            "text": "8"
+          },
+          {
+            "id": "c",
+            "text": "11"
+          },
+          {
+            "id": "d",
+            "text": "16"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 11.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0073",
+        "type": "closed",
+        "question": "Nell'esercizio con cache da 8 blocchi e sequenza `22,26,22,26,16,3,16,18,16`, la sequenza hit/miss e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`M, M, H, H, M, M, H, M, H`"
+          },
+          {
+            "id": "b",
+            "text": "`M, H, M, H, M, H, M, H, M`"
+          },
+          {
+            "id": "c",
+            "text": "sempre miss"
+          },
+          {
+            "id": "d",
+            "text": "sempre hit"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `M, M, H, H, M, M, H, M, H`.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0074",
+        "type": "closed",
+        "question": "Nell'esercizio con blocchi da 4 word e sequenza `1,4,8,5,33,66,32,56,9,11,4,43,88,6,32`, il risultato e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`9 miss` e `6 hit`"
+          },
+          {
+            "id": "b",
+            "text": "`6 miss` e `9 hit`"
+          },
+          {
+            "id": "c",
+            "text": "solo hit"
+          },
+          {
+            "id": "d",
+            "text": "solo miss"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `9 miss` e `6 hit`.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0075",
+        "type": "closed",
+        "question": "Nell'esercizio con ciclo ripetuto 10 volte sugli indirizzi `0,1,2,3,4`, con cache direct-mapped da 4 blocchi di 2 word, i miss totali sono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "1"
+          },
+          {
+            "id": "b",
+            "text": "2"
+          },
+          {
+            "id": "c",
+            "text": "3"
+          },
+          {
+            "id": "d",
+            "text": "10"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 3.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0076",
+        "type": "closed",
+        "question": "In MIPS, una cache direct-mapped da 64 KiB con blocchi da 4 word ha quanti bit di TAG?",
+        "options": [
+          {
+            "id": "a",
+            "text": "12"
+          },
+          {
+            "id": "b",
+            "text": "16"
+          },
+          {
+            "id": "c",
+            "text": "18"
+          },
+          {
+            "id": "d",
+            "text": "32"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 16.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0077",
+        "type": "closed",
+        "question": "In MIPS, una cache direct-mapped da 16 KiB di dati con blocchi da 4 word ha quanti bit di TAG?",
+        "options": [
+          {
+            "id": "a",
+            "text": "10"
+          },
+          {
+            "id": "b",
+            "text": "16"
+          },
+          {
+            "id": "c",
+            "text": "18"
+          },
+          {
+            "id": "d",
+            "text": "32"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 18.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0078",
+        "type": "closed",
+        "question": "Per calcolare la dimensione totale della cache bisogna includere:",
+        "options": [
+          {
+            "id": "a",
+            "text": "dati, tag e valid bit"
+          },
+          {
+            "id": "b",
+            "text": "solo i dati"
+          },
+          {
+            "id": "c",
+            "text": "solo il tag"
+          },
+          {
+            "id": "d",
+            "text": "solo l'indice"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: dati, tag e valid bit.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0079",
+        "type": "closed",
+        "question": "Nell'esercizio 9, la dimensione totale della cache e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "16 KiB esatti"
+          },
+          {
+            "id": "b",
+            "text": "147 Kibit circa 18 KiByte"
+          },
+          {
+            "id": "c",
+            "text": "64 KiB"
+          },
+          {
+            "id": "d",
+            "text": "32 bit"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 147 Kibit circa 18 KiByte.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0080",
+        "type": "closed",
+        "question": "In una cache fully-associative un blocco puo' essere caricato:",
+        "options": [
+          {
+            "id": "a",
+            "text": "in qualunque riga della cache"
+          },
+          {
+            "id": "b",
+            "text": "solo nella riga con stesso indice"
+          },
+          {
+            "id": "c",
+            "text": "solo nella riga zero"
+          },
+          {
+            "id": "d",
+            "text": "solo se il tag e' nullo"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: in qualunque riga della cache.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0081",
+        "type": "closed",
+        "question": "LRU significa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "Least Recently Used"
+          },
+          {
+            "id": "b",
+            "text": "Last Register Used"
+          },
+          {
+            "id": "c",
+            "text": "Load Recently Updated"
+          },
+          {
+            "id": "d",
+            "text": "Least Random Unit"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Least Recently Used.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0082",
+        "type": "closed",
+        "question": "Nell'esercizio 12, la cache direct-mapped C1 produce:",
+        "options": [
+          {
+            "id": "a",
+            "text": "9 miss e 0 hit"
+          },
+          {
+            "id": "b",
+            "text": "6 miss e 3 hit"
+          },
+          {
+            "id": "c",
+            "text": "3 miss e 6 hit"
+          },
+          {
+            "id": "d",
+            "text": "solo hit"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: 9 miss e 0 hit.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0083",
+        "type": "closed",
+        "question": "Nell'esercizio 12, la cache fully-associative con LRU produce:",
+        "options": [
+          {
+            "id": "a",
+            "text": "9 miss e 0 hit"
+          },
+          {
+            "id": "b",
+            "text": "6 miss e 3 hit"
+          },
+          {
+            "id": "c",
+            "text": "3 miss e 6 hit"
+          },
+          {
+            "id": "d",
+            "text": "solo miss"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 6 miss e 3 hit.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0084",
+        "type": "closed",
+        "question": "Se `P(hit)=0,75`, allora `P(miss)` e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "0,75"
+          },
+          {
+            "id": "b",
+            "text": "0,25"
+          },
+          {
+            "id": "c",
+            "text": "1,75"
+          },
+          {
+            "id": "d",
+            "text": "15"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 0,25.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0085",
+        "type": "closed",
+        "question": "Nell'esercizio 10, il numero medio di cicli per accesso alla memoria e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "5"
+          },
+          {
+            "id": "b",
+            "text": "7,5"
+          },
+          {
+            "id": "c",
+            "text": "15"
+          },
+          {
+            "id": "d",
+            "text": "20"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 7,5.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0086",
+        "type": "closed",
+        "question": "Nell'esercizio 11, la velocita media e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "100 milioni istr/sec"
+          },
+          {
+            "id": "b",
+            "text": "200 milioni istr/sec"
+          },
+          {
+            "id": "c",
+            "text": "600 milioni istr/sec"
+          },
+          {
+            "id": "d",
+            "text": "3 istr/sec"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 200 milioni istr/sec.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0087",
+        "type": "closed",
+        "question": "Una gerarchia di memoria serve per:",
+        "options": [
+          {
+            "id": "a",
+            "text": "combinare livelli con velocita, dimensione e costo diversi"
+          },
+          {
+            "id": "b",
+            "text": "eliminare completamente la memoria centrale"
+          },
+          {
+            "id": "c",
+            "text": "sostituire i registri con il disco"
+          },
+          {
+            "id": "d",
+            "text": "rendere tutte le memorie identiche"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: combinare livelli con velocita, dimensione e costo diversi.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0088",
+        "type": "closed",
+        "question": "Avvicinandosi alla CPU, in una gerarchia di memoria:",
+        "options": [
+          {
+            "id": "a",
+            "text": "aumenta la velocita e diminuisce la capacita"
+          },
+          {
+            "id": "b",
+            "text": "diminuisce la velocita e aumenta la capacita"
+          },
+          {
+            "id": "c",
+            "text": "aumenta sempre la capacita"
+          },
+          {
+            "id": "d",
+            "text": "il costo per bit diventa nullo"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: aumenta la velocita e diminuisce la capacita.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0089",
+        "type": "closed",
+        "question": "La localita temporale indica che:",
+        "options": [
+          {
+            "id": "a",
+            "text": "un elemento usato ora tende a essere riusato dopo poco"
+          },
+          {
+            "id": "b",
+            "text": "si accedono solo indirizzi lontani"
+          },
+          {
+            "id": "c",
+            "text": "la cache non serve"
+          },
+          {
+            "id": "d",
+            "text": "ogni accesso e' casuale"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: un elemento usato ora tende a essere riusato dopo poco.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0090",
+        "type": "closed",
+        "question": "La localita spaziale indica che:",
+        "options": [
+          {
+            "id": "a",
+            "text": "dopo un accesso si tende ad accedere a indirizzi vicini"
+          },
+          {
+            "id": "b",
+            "text": "lo stesso dato non viene mai riusato"
+          },
+          {
+            "id": "c",
+            "text": "i dati sono sempre sul disco"
+          },
+          {
+            "id": "d",
+            "text": "il tag viene ignorato"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: dopo un accesso si tende ad accedere a indirizzi vicini.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0091",
+        "type": "closed",
+        "question": "Il miss rate e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`1 - hit rate`"
+          },
+          {
+            "id": "b",
+            "text": "sempre uguale a hit rate"
+          },
+          {
+            "id": "c",
+            "text": "sempre 0"
+          },
+          {
+            "id": "d",
+            "text": "il numero di bit del tag"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `1 - hit rate`.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0092",
+        "type": "closed",
+        "question": "In una cache direct mapped:",
+        "options": [
+          {
+            "id": "a",
+            "text": "ogni blocco di memoria corrisponde a una specifica locazione in cache"
+          },
+          {
+            "id": "b",
+            "text": "ogni blocco puo' stare ovunque"
+          },
+          {
+            "id": "c",
+            "text": "non esiste index"
+          },
+          {
+            "id": "d",
+            "text": "non si usa il tag"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: ogni blocco di memoria corrisponde a una specifica locazione in cache.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0093",
+        "type": "closed",
+        "question": "In una cache fully associative:",
+        "options": [
+          {
+            "id": "a",
+            "text": "ogni blocco puo' essere collocato in qualsiasi locazione della cache"
+          },
+          {
+            "id": "b",
+            "text": "ogni blocco ha una sola locazione obbligata"
+          },
+          {
+            "id": "c",
+            "text": "non serve cercare il blocco"
+          },
+          {
+            "id": "d",
+            "text": "si usa sempre solo un comparatore"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: ogni blocco puo' essere collocato in qualsiasi locazione della cache.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0094",
+        "type": "closed",
+        "question": "In una cache set associative:",
+        "options": [
+          {
+            "id": "a",
+            "text": "ogni blocco ha un numero fisso di possibili locazioni in un set"
+          },
+          {
+            "id": "b",
+            "text": "ogni blocco puo' stare solo in una linea"
+          },
+          {
+            "id": "c",
+            "text": "non esistono set"
+          },
+          {
+            "id": "d",
+            "text": "non si usa mai LRU"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: ogni blocco ha un numero fisso di possibili locazioni in un set.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0095",
+        "type": "closed",
+        "question": "Il tag serve a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "verificare se il blocco in cache corrisponde al blocco richiesto"
+          },
+          {
+            "id": "b",
+            "text": "selezionare il byte nella word"
+          },
+          {
+            "id": "c",
+            "text": "indicare solo il valid bit"
+          },
+          {
+            "id": "d",
+            "text": "contare i miss"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: verificare se il blocco in cache corrisponde al blocco richiesto.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0096",
+        "type": "closed",
+        "question": "L'index serve a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "selezionare il blocco o la linea della cache"
+          },
+          {
+            "id": "b",
+            "text": "selezionare il byte nella word"
+          },
+          {
+            "id": "c",
+            "text": "indicare se il dato e' dirty"
+          },
+          {
+            "id": "d",
+            "text": "calcolare il CPI"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: selezionare il blocco o la linea della cache.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0097",
+        "type": "closed",
+        "question": "L'offset serve a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "selezionare byte o word specifica nel blocco"
+          },
+          {
+            "id": "b",
+            "text": "scegliere la politica di sostituzione"
+          },
+          {
+            "id": "c",
+            "text": "indicare il miss rate"
+          },
+          {
+            "id": "d",
+            "text": "sostituire il tag"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: selezionare byte o word specifica nel blocco.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0098",
+        "type": "closed",
+        "question": "In direct mapped, se c'e' un conflict miss:",
+        "options": [
+          {
+            "id": "a",
+            "text": "si rimpiazza la linea corrispondente"
+          },
+          {
+            "id": "b",
+            "text": "si sceglie tra tutte le linee"
+          },
+          {
+            "id": "c",
+            "text": "si applica sempre LFU globale"
+          },
+          {
+            "id": "d",
+            "text": "non si puo' caricare il blocco"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: si rimpiazza la linea corrispondente.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0099",
+        "type": "closed",
+        "question": "LRU sostituisce:",
+        "options": [
+          {
+            "id": "a",
+            "text": "il blocco usato meno recentemente"
+          },
+          {
+            "id": "b",
+            "text": "il blocco piu' recentemente usato"
+          },
+          {
+            "id": "c",
+            "text": "un blocco casuale"
+          },
+          {
+            "id": "d",
+            "text": "il blocco piu' frequentemente usato"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: il blocco usato meno recentemente.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0100",
+        "type": "closed",
+        "question": "FIFO sostituisce:",
+        "options": [
+          {
+            "id": "a",
+            "text": "il blocco piu' vecchio, caricato per primo"
+          },
+          {
+            "id": "b",
+            "text": "il blocco meno frequentemente usato"
+          },
+          {
+            "id": "c",
+            "text": "il blocco piu' recente"
+          },
+          {
+            "id": "d",
+            "text": "sempre il blocco con tag piu' alto"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: il blocco piu' vecchio, caricato per primo.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0101",
+        "type": "closed",
+        "question": "LFU sostituisce:",
+        "options": [
+          {
+            "id": "a",
+            "text": "il blocco meno frequentemente usato"
+          },
+          {
+            "id": "b",
+            "text": "il blocco piu' recente"
+          },
+          {
+            "id": "c",
+            "text": "il blocco caricato per primo"
+          },
+          {
+            "id": "d",
+            "text": "un blocco casuale"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: il blocco meno frequentemente usato.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0102",
+        "type": "closed",
+        "question": "MRU sostituisce:",
+        "options": [
+          {
+            "id": "a",
+            "text": "il blocco piu' recentemente usato"
+          },
+          {
+            "id": "b",
+            "text": "il blocco meno recentemente usato"
+          },
+          {
+            "id": "c",
+            "text": "il blocco meno frequente"
+          },
+          {
+            "id": "d",
+            "text": "il blocco con valid bit a 1"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: il blocco piu' recentemente usato.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0103",
+        "type": "closed",
+        "question": "Write-through significa che:",
+        "options": [
+          {
+            "id": "a",
+            "text": "si scrive sia in cache sia nel livello inferiore"
+          },
+          {
+            "id": "b",
+            "text": "si scrive solo in cache"
+          },
+          {
+            "id": "c",
+            "text": "non si scrive mai"
+          },
+          {
+            "id": "d",
+            "text": "si elimina il tag"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: si scrive sia in cache sia nel livello inferiore.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0104",
+        "type": "closed",
+        "question": "Write-back richiede tipicamente:",
+        "options": [
+          {
+            "id": "a",
+            "text": "un dirty bit"
+          },
+          {
+            "id": "b",
+            "text": "solo il Program Counter"
+          },
+          {
+            "id": "c",
+            "text": "nessun bit aggiuntivo"
+          },
+          {
+            "id": "d",
+            "text": "il registro Cause"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: un dirty bit.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0105",
+        "type": "closed",
+        "question": "Write allocate significa che in caso di write miss:",
+        "options": [
+          {
+            "id": "a",
+            "text": "il blocco viene caricato in cache e poi scritto"
+          },
+          {
+            "id": "b",
+            "text": "si scrive solo in memoria inferiore senza caricare in cache"
+          },
+          {
+            "id": "c",
+            "text": "si ignora la scrittura"
+          },
+          {
+            "id": "d",
+            "text": "si usa sempre MRU"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: il blocco viene caricato in cache e poi scritto.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0106",
+        "type": "closed",
+        "question": "No-write allocate significa che in caso di write miss:",
+        "options": [
+          {
+            "id": "a",
+            "text": "si scrive direttamente nel livello inferiore senza trasferire il blocco in cache"
+          },
+          {
+            "id": "b",
+            "text": "si carica sempre il blocco in cache"
+          },
+          {
+            "id": "c",
+            "text": "si applica sempre LRU"
+          },
+          {
+            "id": "d",
+            "text": "si aggiorna solo il valid bit"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: si scrive direttamente nel livello inferiore senza trasferire il blocco in cache.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/cache_filtri.md"
+      },
+      {
+        "id": "cache-fc-0419",
+        "type": "open",
+        "question": "Spiega il mappaggio diretto",
+        "answer": "Punti:\n\n- ogni blocco di memoria puo' andare in una sola posizione della cache;\n- con blocchi da 1 word e indirizzi alla word: `index = indirizzo % numero_blocchi`;\n- se il numero blocchi e' potenza di due, l'indice corrisponde agli ultimi bit;\n- blocchi diversi possono avere stesso indice e causare conflitti;\n- il tag serve a distinguere quale blocco e' davvero presente.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0420",
+        "type": "open",
+        "question": "Spiega TAG, INDEX e OFFSET",
+        "answer": "Punti:\n\n- indirizzo diviso in `TAG | INDEX | OFFSET`;\n- index seleziona riga cache;\n- offset seleziona word/byte dentro il blocco;\n- tag distingue i blocchi di memoria che mappano sulla stessa riga;\n- con indirizzi al byte e blocchi da 4 word l'offset e' 4 bit;\n- formula: `tag_bits = address_bits - index_bits - offset_bits`.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0421",
+        "type": "open",
+        "question": "Spiega come simulare hit/miss in una cache direct-mapped",
+        "answer": "Punti:\n\n- calcola index e tag;\n- controlla valid bit;\n- se invalid, miss;\n- se valid e tag uguale, hit;\n- se valid e tag diverso, miss con sostituzione;\n- su miss aggiorna riga con nuovo tag e dato;\n- in cache inizialmente vuota i primi accessi a righe nuove sono miss.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0422",
+        "type": "open",
+        "question": "Spiega come calcolare la dimensione totale di una cache",
+        "answer": "Punti:\n\n- non basta contare i dati;\n- per ogni blocco servono dati, tag e valid bit;\n- calcolare numero blocchi;\n- calcolare bit dati per blocco;\n- calcolare tag;\n- aggiungere 1 valid bit;\n- moltiplicare per numero blocchi.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0423",
+        "type": "open",
+        "question": "Spiega la differenza tra direct-mapped e fully-associative",
+        "answer": "Punti:\n\n- direct-mapped: ogni blocco di memoria ha una sola riga possibile;\n- fully-associative: un blocco puo' stare in qualunque riga;\n- fully-associative riduce conflict miss;\n- se cache piena serve politica di rimpiazzamento;\n- LRU sostituisce il blocco usato meno recentemente.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0424",
+        "type": "open",
+        "question": "Spiega come si calcolano le prestazioni con hit probability e miss penalty",
+        "answer": "Punti:\n\n- `P(miss)=1-P(hit)`;\n- usare media pesata secondo la convenzione della traccia;\n- esempio slide: `0,75*5 + 0,25*15 = 7,5`;\n- per istruzioni/sec: `frequenza_clock / CPI_medio`;\n- esempio: `600MHz / 3 = 200 milioni istr/sec`.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0425",
+        "type": "open",
+        "question": "Spiega perche' si usa una gerarchia di memoria",
+        "answer": "Punti:\n\n- memoria ideale sarebbe grande, veloce ed economica;\n- questo non e' possibile;\n- memorie piu' veloci costano di piu' per bit;\n- si usano piu' livelli;\n- vicino alla CPU: veloce, piccolo, costoso;\n- lontano dalla CPU: grande, lento, economico;\n- i dati vengono trasferiti tra livelli adiacenti.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0426",
+        "type": "open",
+        "question": "Spiega il principio di localita",
+        "answer": "Punti:\n\n- un programma accede solo a una piccola porzione dello spazio di indirizzamento;\n- localita temporale: riuso dello stesso elemento dopo poco tempo;\n- localita spaziale: accesso a elementi con indirizzi vicini;\n- la cache sfrutta entrambe;\n- i programmi non vedono la gerarchia.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0427",
+        "type": "open",
+        "question": "Spiega hit, miss, hit rate e miss rate",
+        "answer": "Punti:\n\n- hit: dato trovato;\n- miss: dato non trovato, serve livello sottostante;\n- hit rate: frazione accessi trovati;\n- miss rate: frazione accessi non trovati;\n- `miss rate = 1 - hit rate`;\n- tempo di hit;\n- tempo di miss.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0428",
+        "type": "open",
+        "question": "Confronta direct mapped, fully associative e set associative",
+        "answer": "Punti:\n\n- direct mapped: una sola possibile locazione, semplice e veloce, piu' conflict miss;\n- fully associative: ogni blocco puo' stare ovunque, ricerca in tutte le linee, costosa perche' serve ricerca parallela;\n- set associative: compromesso, un blocco puo' stare in N locazioni del suo set, richiede piu' comparatori e multiplexer.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0429",
+        "type": "open",
+        "question": "Spiega il valid bit e il dirty bit",
+        "answer": "Punti:\n\n- valid bit indica se la linea contiene dati validi;\n- a cache vuota `valid = 0`;\n- hit richiede valid bit attivo e tag uguale;\n- dirty bit indica se i dati sono stati modificati in cache;\n- dirty bit serve con write-back;\n- se dirty = 1, prima del rimpiazzo bisogna scrivere in RAM.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0430",
+        "type": "open",
+        "question": "Spiega la gestione di un miss in lettura",
+        "answer": "Punti:\n\n- CPU in stallo;\n- invio indirizzo a memoria;\n- lettura dal livello inferiore;\n- scrittura in cache di dato, tag e valid bit;\n- riavvio dell'istruzione che ha causato il miss.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0431",
+        "type": "open",
+        "question": "Spiega le politiche di sostituzione",
+        "answer": "Punti:\n\n- direct mapped: non c'e' scelta;\n- fully associative: tutti i blocchi candidati;\n- set associative: scelta dentro il set;\n- Random;\n- LRU;\n- FIFO;\n- LFU;\n- MRU;\n- LRU sfrutta localita temporale.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0432",
+        "type": "open",
+        "question": "Spiega LRU",
+        "answer": "Punti:\n\n- Least Recently Used;\n- sostituisce il blocco meno recentemente usato;\n- usa lista ordinata, contatori o bit;\n- contatore globale aumenta a ogni accesso;\n- contatore locale aggiornato per il blocco acceduto;\n- in set associative si applica solo dentro il set.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0433",
+        "type": "open",
+        "question": "Spiega write-through e write-back",
+        "answer": "Punti:\n\n- scrivere solo in cache crea incoerenza;\n- write-through: scrive cache e livello inferiore, semplice e coerente, lento e piu' traffico bus;\n- write-back: scrive solo in cache, aggiorna livello inferiore quando blocco dirty viene sostituito, richiede dirty bit, meno traffico ma piu' complesso.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0434",
+        "type": "open",
+        "question": "Spiega write allocate e no-write allocate",
+        "answer": "Punti:\n\n- write miss = scrittura su blocco non presente in cache;\n- write allocate: carica blocco in cache e poi scrive, tipico con write-back;\n- no-write allocate: scrive direttamente nel livello inferiore, tipico con write-through.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      },
+      {
+        "id": "cache-fc-0435",
+        "type": "open",
+        "question": "Spiega perche' blocchi piu' grandi possono aumentare la miss penalty",
+        "answer": "Punti:\n\n- blocchi grandi sfruttano localita spaziale;\n- possono ridurre miss;\n- pero' aumentano costo di ogni miss;\n- se troppo grandi rispetto alla cache riducono il numero di blocchi disponibili;\n- miss penalty = latenza prima parola + trasferimento resto blocco.",
+        "tags": [
+          "cache",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/cache_open_questions.md"
+      }
+    ]
+  }
+}

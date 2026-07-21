@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-alu",
+    "name": "Architettura - ALU",
+    "description": "Flashcard ARCHI generate dalla KB per ALU.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "alu"
+    ],
+    "cards": [
+      {
+        "id": "alu-fc-0001",
+        "type": "closed",
+        "question": "La ALU e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "la parte del processore che svolge operazioni aritmetico-logiche"
+          },
+          {
+            "id": "b",
+            "text": "la memoria principale"
+          },
+          {
+            "id": "c",
+            "text": "il registro del program counter"
+          },
+          {
+            "id": "d",
+            "text": "il circuito che genera il clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: la parte del processore che svolge operazioni aritmetico-logiche.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/alu_filtri.md"
+      },
+      {
+        "id": "alu-fc-0002",
+        "type": "closed",
+        "question": "La ALU e' composta principalmente da:",
+        "options": [
+          {
+            "id": "a",
+            "text": "circuiti combinatori"
+          },
+          {
+            "id": "b",
+            "text": "soli circuiti sequenziali"
+          },
+          {
+            "id": "c",
+            "text": "memoria RAM"
+          },
+          {
+            "id": "d",
+            "text": "istruzioni assembly"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: circuiti combinatori.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/alu_filtri.md"
+      },
+      {
+        "id": "alu-fc-0003",
+        "type": "closed",
+        "question": "Un full-adder a 1 bit ha in ingresso:",
+        "options": [
+          {
+            "id": "a",
+            "text": "solo `a` e `b`"
+          },
+          {
+            "id": "b",
+            "text": "`a`, `b`, `CarryIn`"
+          },
+          {
+            "id": "c",
+            "text": "solo `CarryOut`"
+          },
+          {
+            "id": "d",
+            "text": "solo `Operation`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `a`, `b`, `CarryIn`.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/alu_filtri.md"
+      },
+      {
+        "id": "alu-fc-0004",
+        "type": "closed",
+        "question": "Il `CarryOut` di un full-adder vale 1 quando:",
+        "options": [
+          {
+            "id": "a",
+            "text": "esattamente un ingresso vale 1"
+          },
+          {
+            "id": "b",
+            "text": "almeno due tra `a`, `b`, `CarryIn` valgono 1"
+          },
+          {
+            "id": "c",
+            "text": "tutti gli ingressi valgono 0"
+          },
+          {
+            "id": "d",
+            "text": "il selettore vale 0"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: almeno due tra `a`, `b`, `CarryIn` valgono 1.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/alu_filtri.md"
+      },
+      {
+        "id": "alu-fc-0005",
+        "type": "closed",
+        "question": "La formula semplificata del `CarryOut` e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`a*b + a*CarryIn + b*CarryIn`"
+          },
+          {
+            "id": "b",
+            "text": "`a + b + CarryIn`"
+          },
+          {
+            "id": "c",
+            "text": "`a XOR b`"
+          },
+          {
+            "id": "d",
+            "text": "`NOT(a+b)`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `a*b + a*CarryIn + b*CarryIn`.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/alu_filtri.md"
+      },
+      {
+        "id": "alu-fc-0006",
+        "type": "closed",
+        "question": "In complemento a 2, `a - b` puo' essere calcolato come:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`a + (b' + 1)`"
+          },
+          {
+            "id": "b",
+            "text": "`a + b`"
+          },
+          {
+            "id": "c",
+            "text": "`a OR b`"
+          },
+          {
+            "id": "d",
+            "text": "`a AND b`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `a + (b' + 1)`.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/alu_filtri.md"
+      },
+      {
+        "id": "alu-fc-0007",
+        "type": "closed",
+        "question": "Per eseguire una sottrazione nella ALU bisogna tipicamente:",
+        "options": [
+          {
+            "id": "a",
+            "text": "invertire `b` e porre `CarryIn = 1`"
+          },
+          {
+            "id": "b",
+            "text": "invertire `a` e porre `CarryIn = 0`"
+          },
+          {
+            "id": "c",
+            "text": "usare solo AND"
+          },
+          {
+            "id": "d",
+            "text": "azzerare il CarryOut"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: invertire `b` e porre `CarryIn = 1`.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/alu_filtri.md"
+      },
+      {
+        "id": "alu-fc-0008",
+        "type": "closed",
+        "question": "In una ALU a 32 bit ripple carry:",
+        "options": [
+          {
+            "id": "a",
+            "text": "il CarryOut di un bit diventa il CarryIn del bit successivo"
+          },
+          {
+            "id": "b",
+            "text": "tutti i carry sono ignorati"
+          },
+          {
+            "id": "c",
+            "text": "ogni bit usa una memoria separata"
+          },
+          {
+            "id": "d",
+            "text": "il carry viene generato solo dal bit 31"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: il CarryOut di un bit diventa il CarryIn del bit successivo.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/alu_filtri.md"
+      },
+      {
+        "id": "alu-fc-0009",
+        "type": "closed",
+        "question": "Per De Morgan, `NOT(a OR b)` e' equivalente a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`NOT a AND NOT b`"
+          },
+          {
+            "id": "b",
+            "text": "`NOT a OR NOT b`"
+          },
+          {
+            "id": "c",
+            "text": "`a AND b`"
+          },
+          {
+            "id": "d",
+            "text": "`a XOR b`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `NOT a AND NOT b`.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/alu_filtri.md"
+      },
+      {
+        "id": "alu-fc-0012",
+        "type": "closed",
+        "question": "Per implementare `beq`, la ALU controlla se:",
+        "options": [
+          {
+            "id": "a",
+            "text": "il risultato di una sottrazione e' zero"
+          },
+          {
+            "id": "b",
+            "text": "il risultato di una somma e' sempre positivo"
+          },
+          {
+            "id": "c",
+            "text": "il CarryOut e' sempre 1"
+          },
+          {
+            "id": "d",
+            "text": "il bit 0 e' uguale a 1"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: il risultato di una sottrazione e' zero.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/alu_filtri.md"
+      },
+      {
+        "id": "alu-fc-0013",
+        "type": "closed",
+        "question": "Il segnale `Zero` della ALU vale 1 quando:",
+        "options": [
+          {
+            "id": "a",
+            "text": "tutti i bit del risultato sono 0"
+          },
+          {
+            "id": "b",
+            "text": "almeno un bit del risultato e' 1"
+          },
+          {
+            "id": "c",
+            "text": "il risultato e' negativo"
+          },
+          {
+            "id": "d",
+            "text": "il CarryIn e' 1"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: tutti i bit del risultato sono 0.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/alu_filtri.md"
+      },
+      {
+        "id": "alu-fc-0387",
+        "type": "open",
+        "question": "Spiega cos'e' la ALU",
+        "answer": "Punti:\n\n- Arithmetic Logic Unit;\n- parte del processore che svolge operazioni aritmetico-logiche;\n- insieme di circuiti combinatori;\n- operazioni aritmetiche: add, sub;\n- operazioni logiche: and, or, nor;\n- confronto: slt, beq/bne.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/alu_open_questions.md"
+      },
+      {
+        "id": "alu-fc-0388",
+        "type": "open",
+        "question": "Spiega come si costruisce una ALU a 1 bit",
+        "answer": "Punti:\n\n- blocchi base: AND, OR, inverter, mux, full-adder;\n- AND e OR calcolati in parallelo;\n- full-adder calcola la somma;\n- mux seleziona il risultato;\n- `Operation` decide quale uscita usare.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/alu_open_questions.md"
+      },
+      {
+        "id": "alu-fc-0389",
+        "type": "open",
+        "question": "Spiega il full-adder",
+        "answer": "Punti:\n\n- input: `a`, `b`, `CarryIn`;\n- output: `Sum`, `CarryOut`;\n- `CarryOut` vale 1 se almeno due ingressi valgono 1;\n- formula `CarryOut = a*b + a*CarryIn + b*CarryIn`;\n- `Sum = a XOR b XOR CarryIn`.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/alu_open_questions.md"
+      },
+      {
+        "id": "alu-fc-0390",
+        "type": "open",
+        "question": "Spiega come la ALU implementa la sottrazione",
+        "answer": "Punti:\n\n- in CA2 `a - b = a + (b' + 1)`;\n- si inverte `b`;\n- si mette `CarryIn = 1`;\n- si riusa lo stesso sommatore dell'addizione;\n- `Bnegate` puo' unificare `Binvert` e `CarryIn`.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/alu_open_questions.md"
+      },
+      {
+        "id": "alu-fc-0391",
+        "type": "open",
+        "question": "Spiega ripple carry",
+        "answer": "Punti:\n\n- ALU a 32 bit = 32 ALU a 1 bit;\n- CarryOut di un bit va al CarryIn del successivo;\n- semplice da implementare;\n- possibile lentezza per propagazione del carry.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/alu_open_questions.md"
+      },
+      {
+        "id": "alu-fc-0392",
+        "type": "open",
+        "question": "Spiega come implementare NOR nella ALU",
+        "answer": "Punti:\n\n- NOR = `NOT(a OR b)`;\n- per De Morgan `NOT(a OR b) = NOT a AND NOT b`;\n- invertendo `a` e `b` e selezionando AND si ottiene NOR;\n- servono segnali `Ainvert` e `Binvert`.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/alu_open_questions.md"
+      },
+      {
+        "id": "alu-fc-0393",
+        "type": "open",
+        "question": "Spiega come la ALU implementa SLT",
+        "answer": "Punti:\n\n- `slt rd, rs, rt`;\n- produce 1 se `rs < rt`;\n- si calcola `rs - rt`;\n- se il risultato e' negativo, `rs < rt`;\n- il bit 0 riceve il valore del confronto;\n- gli altri bit vengono posti a 0;\n- usare `Less`.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/alu_open_questions.md"
+      },
+      {
+        "id": "alu-fc-0394",
+        "type": "open",
+        "question": "Spiega come la ALU implementa BEQ",
+        "answer": "Punti:\n\n- `beq rs, rt, label`;\n- si calcola `rs - rt`;\n- se il risultato e' zero, i registri sono uguali;\n- la ALU produce segnale `Zero`;\n- se `Zero = 1`, branch preso per BEQ;\n- per BNE branch preso se `Zero = 0`.",
+        "tags": [
+          "alu",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/alu_open_questions.md"
+      }
+    ]
+  }
+}

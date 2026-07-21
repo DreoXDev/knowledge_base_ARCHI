@@ -1767,3 +1767,32 @@ File generati/aggiornati:
 - [[05_method_cards/io/io_performance]]
 - [[05_method_cards/io/dma]]
 - [[05_method_cards/io/interrupt_io]]
+
+## Mega question bank - immagini e PDF
+
+Argomenti:
+
+- domande note Mega
+- foto esami
+- trascrizioni immagini
+- codifica istruzioni MIPS
+- decodifica binario MIPS
+- decodifica esadecimale MIPS
+- R-type
+- I-type
+- `sub`
+- `ori`
+- `sw`
+- opzioni a scelta multipla
+- evidenze domanda fonte
+- frequenze domande PDF
+
+File generati/aggiornati:
+
+- [[06_exam_training/mega_question_bank/mega_asset_inventory_detailed]]
+- [[06_exam_training/mega_question_bank/mega_question_evidence_map]]
+- [[06_exam_training/mega_question_bank/mega_image_transcriptions]]
+- [[06_exam_training/flashcards/mega_real_confirmed]]
+- [[05_method_cards/isa/encode_decode_i_type]]
+- [[05_method_cards/isa/encode_decode_r_type]]
+- [[03_notes/isa/04_load_store]]

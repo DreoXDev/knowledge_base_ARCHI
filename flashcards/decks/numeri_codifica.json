@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-numeri-codifica",
+    "name": "Architettura - Numeri e codifica",
+    "description": "Flashcard ARCHI generate dalla KB per Numeri e codifica.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "numeri-codifica"
+    ],
+    "cards": [
+      {
+        "id": "numeri-codifica-fc-0574",
+        "type": "open",
+        "question": "Si descriva il problema dell overflow.",
+        "answer": "Overflow: il risultato matematico di un operazione non e rappresentabile nel numero di bit disponibili. In CA2, somma di due positivi che produce negativo o due negativi che produce positivo indica overflow.",
+        "tags": [
+          "numeri-codifica",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "numeri-codifica-fc-0575",
+        "type": "open",
+        "question": "Come si ottiene -x in complemento a 2 su n bit?",
+        "answer": "Rappresenti x su n bit, inverti tutti i bit e aggiungi 1. Valido se x e nel range rappresentabile.",
+        "tags": [
+          "numeri-codifica",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "numeri-codifica-fc-0578",
+        "type": "open",
+        "question": "Qual e il range CA2 su n bit?",
+        "answer": "Da -2^(n-1) a 2^(n-1)-1.",
+        "tags": [
+          "numeri-codifica",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "numeri-codifica-fc-0579",
+        "type": "open",
+        "question": "Qual e il range unsigned su n bit?",
+        "answer": "Da 0 a 2^n - 1.",
+        "tags": [
+          "numeri-codifica",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "numeri-codifica-fc-0580",
+        "type": "open",
+        "question": "Quando c e overflow nella somma CA2?",
+        "answer": "Quando sommi due numeri dello stesso segno e ottieni risultato di segno opposto.",
+        "tags": [
+          "numeri-codifica",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "numeri-codifica-fc-0581",
+        "type": "open",
+        "question": "Perche in CA2 esiste un negativo in piu rispetto ai positivi?",
+        "answer": "Perche lo zero occupa una configurazione tra i non negativi; con n bit ci sono 2^n configurazioni totali e il range e asimmetrico.",
+        "tags": [
+          "numeri-codifica",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "numeri-codifica-fc-0582",
+        "type": "open",
+        "question": "A cosa serve il bit nascosto in IEEE 754?",
+        "answer": "Nei normalizzati binari il primo bit della mantissa e sempre 1, quindi non viene memorizzato e si guadagna un bit di precisione.",
+        "tags": [
+          "numeri-codifica",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "numeri-codifica-fc-0583",
+        "type": "open",
+        "question": "Come si calcola l esponente reale in IEEE 754 single precision?",
+        "answer": "e = E - 127, dove E e l esponente memorizzato su 8 bit.",
+        "tags": [
+          "numeri-codifica",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      }
+    ]
+  }
+}

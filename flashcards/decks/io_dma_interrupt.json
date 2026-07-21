@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-io-dma-interrupt",
+    "name": "Architettura - I/O, DMA e interrupt",
+    "description": "Flashcard ARCHI generate dalla KB per I/O, DMA e interrupt.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "io-dma-interrupt"
+    ],
+    "cards": [
+      {
+        "id": "io-dma-interrupt-fc-0562",
+        "type": "open",
+        "question": "Perche il DMA e migliorativo rispetto a programmed I/O e interrupt per grandi trasferimenti?",
+        "answer": "La CPU configura il controller e poi prosegue; il DMA trasferisce direttamente periferica-memoria. Riduce busy waiting e overhead per dato, usando interrupt finale per completamento.",
+        "tags": [
+          "io-dma-interrupt",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "io-dma-interrupt-fc-0563",
+        "type": "open",
+        "question": "Ha senso un sistema con DMA ma senza interrupt?",
+        "answer": "Non in generale: senza interrupt la CPU dovrebbe fare polling sul controller per sapere fine/errori, perdendo parte del vantaggio. DMA e interrupt sono complementari.",
+        "tags": [
+          "io-dma-interrupt",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "io-dma-interrupt-fc-0564",
+        "type": "open",
+        "question": "Nel Memory Mapped I/O come accede la CPU ai dispositivi?",
+        "answer": "Accede a registri di stato/controllo/dati mappati nello spazio indirizzi usando normali istruzioni di load/store.",
+        "tags": [
+          "io-dma-interrupt",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "io-dma-interrupt-fc-0601",
+        "type": "open",
+        "question": "Differenza tra programmed I/O e interrupt-driven I/O.",
+        "answer": "Programmed I/O: CPU controlla continuamente/polla la periferica. Interrupt: periferica segnala evento alla CPU, riducendo busy waiting ma aggiungendo overhead handler.",
+        "tags": [
+          "io-dma-interrupt",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "io-dma-interrupt-fc-0602",
+        "type": "open",
+        "question": "Cosa sono Receiver Control e Receiver Data in SPIM?",
+        "answer": "Registri memory-mapped del terminal device: controllo/stato del ricevitore e dato ricevuto.",
+        "tags": [
+          "io-dma-interrupt",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      }
+    ]
+  }
+}

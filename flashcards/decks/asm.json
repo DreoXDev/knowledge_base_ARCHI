@@ -1,0 +1,1854 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-asm",
+    "name": "Architettura - Assembly MIPS",
+    "description": "Flashcard ARCHI generate dalla KB per Assembly MIPS.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "asm"
+    ],
+    "cards": [
+      {
+        "id": "asm-fc-0014",
+        "type": "closed",
+        "question": "Quale numero di registro corrisponde a `$t0`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "0"
+          },
+          {
+            "id": "b",
+            "text": "4"
+          },
+          {
+            "id": "c",
+            "text": "8"
+          },
+          {
+            "id": "d",
+            "text": "16"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 8.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0015",
+        "type": "closed",
+        "question": "I registri `$t` in MIPS sono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "temporanei non salvati dalla procedura chiamata"
+          },
+          {
+            "id": "b",
+            "text": "salvati sempre dalla procedura chiamata"
+          },
+          {
+            "id": "c",
+            "text": "usati solo per return address"
+          },
+          {
+            "id": "d",
+            "text": "riservati al kernel"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: temporanei non salvati dalla procedura chiamata.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0016",
+        "type": "closed",
+        "question": "Se il chiamante vuole conservare il valore di un registro `$t` dopo una chiamata a procedura, chi deve salvarlo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "il chiamante"
+          },
+          {
+            "id": "b",
+            "text": "la procedura chiamata sempre"
+          },
+          {
+            "id": "c",
+            "text": "il linker"
+          },
+          {
+            "id": "d",
+            "text": "il loader"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: il chiamante.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0017",
+        "type": "closed",
+        "question": "I registri `$s` sono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "temporanei non salvati"
+          },
+          {
+            "id": "b",
+            "text": "saved temporaries che la procedura chiamata deve preservare se li usa"
+          },
+          {
+            "id": "c",
+            "text": "registri argomento"
+          },
+          {
+            "id": "d",
+            "text": "registri syscall"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: saved temporaries che la procedura chiamata deve preservare se li usa.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0018",
+        "type": "closed",
+        "question": "Una procedura foglia e' una procedura che:",
+        "options": [
+          {
+            "id": "a",
+            "text": "non ritorna mai"
+          },
+          {
+            "id": "b",
+            "text": "non chiama altre procedure"
+          },
+          {
+            "id": "c",
+            "text": "non usa registri"
+          },
+          {
+            "id": "d",
+            "text": "usa sempre lo stack"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: non chiama altre procedure.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0019",
+        "type": "closed",
+        "question": "Una procedura non foglia deve salvare `$ra` perche':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`$ra` contiene sempre zero"
+          },
+          {
+            "id": "b",
+            "text": "una nuova `jal` sovrascrive `$ra`"
+          },
+          {
+            "id": "c",
+            "text": "`jr $ra` cancella `$ra`"
+          },
+          {
+            "id": "d",
+            "text": "`$ra` e' un registro `$t`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: una nuova `jal` sovrascrive `$ra`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0020",
+        "type": "closed",
+        "question": "Lo stack MIPS cresce verso:",
+        "options": [
+          {
+            "id": "a",
+            "text": "indirizzi piu' alti"
+          },
+          {
+            "id": "b",
+            "text": "indirizzi piu' bassi"
+          },
+          {
+            "id": "c",
+            "text": "il text segment"
+          },
+          {
+            "id": "d",
+            "text": "il registro `$zero`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: indirizzi piu' bassi.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0023",
+        "type": "closed",
+        "question": "Nel frame di stack mostrato a lezione, `$sp` punta:",
+        "options": [
+          {
+            "id": "a",
+            "text": "alla prima parola del frame"
+          },
+          {
+            "id": "b",
+            "text": "all'ultima parola del frame"
+          },
+          {
+            "id": "c",
+            "text": "sempre a `$ra`"
+          },
+          {
+            "id": "d",
+            "text": "sempre al text segment"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: alla prima parola del frame.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0024",
+        "type": "closed",
+        "question": "Nel frame di stack mostrato a lezione, `$fp` punta:",
+        "options": [
+          {
+            "id": "a",
+            "text": "alla prima parola del frame"
+          },
+          {
+            "id": "b",
+            "text": "all'ultima parola del frame"
+          },
+          {
+            "id": "c",
+            "text": "al registro `$zero`"
+          },
+          {
+            "id": "d",
+            "text": "alla syscall corrente"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: all'ultima parola del frame.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0025",
+        "type": "closed",
+        "question": "Nell'esercizio finale, `min_array` e' una procedura non foglia perche':",
+        "options": [
+          {
+            "id": "a",
+            "text": "usa `$v0`"
+          },
+          {
+            "id": "b",
+            "text": "stampa su schermo"
+          },
+          {
+            "id": "c",
+            "text": "chiama `min2numeri`"
+          },
+          {
+            "id": "d",
+            "text": "non usa stack"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: chiama `min2numeri`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0026",
+        "type": "closed",
+        "question": "Nell'esercizio finale, `min2numeri` riceve i due interi in:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`$a0` e `$a1`"
+          },
+          {
+            "id": "b",
+            "text": "`$v0` e `$v1`"
+          },
+          {
+            "id": "c",
+            "text": "`$sp` e `$fp`"
+          },
+          {
+            "id": "d",
+            "text": "`$ra` e `$zero`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `$a0` e `$a1`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0027",
+        "type": "closed",
+        "question": "Cosa fa l'istruzione `jal nome_procedura`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Salta alla procedura senza modificare registri"
+          },
+          {
+            "id": "b",
+            "text": "Salta alla procedura e salva in `$ra` l'indirizzo di ritorno"
+          },
+          {
+            "id": "c",
+            "text": "Ritorna dalla procedura"
+          },
+          {
+            "id": "d",
+            "text": "Salva `$sp` in memoria"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: Salta alla procedura e salva in `$ra` l'indirizzo di ritorno.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0028",
+        "type": "closed",
+        "question": "Quale indirizzo viene salvato in `$ra` da `jal`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "L'indirizzo della procedura chiamata"
+          },
+          {
+            "id": "b",
+            "text": "L'indirizzo dell'istruzione successiva alla `jal`"
+          },
+          {
+            "id": "c",
+            "text": "Sempre 0"
+          },
+          {
+            "id": "d",
+            "text": "Il contenuto di `$sp`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: L'indirizzo dell'istruzione successiva alla `jal`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0029",
+        "type": "closed",
+        "question": "Quale istruzione si usa tipicamente per tornare da una procedura?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`jal main`"
+          },
+          {
+            "id": "b",
+            "text": "`j $ra`"
+          },
+          {
+            "id": "c",
+            "text": "`jr $ra`"
+          },
+          {
+            "id": "d",
+            "text": "`syscall`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `jr $ra`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0030",
+        "type": "closed",
+        "question": "Quali registri si usano convenzionalmente per passare i parametri a una procedura?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`$v0-$v1`"
+          },
+          {
+            "id": "b",
+            "text": "`$a0-$a3`"
+          },
+          {
+            "id": "c",
+            "text": "`$ra-$sp`"
+          },
+          {
+            "id": "d",
+            "text": "`$zero-$at`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `$a0-$a3`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0031",
+        "type": "closed",
+        "question": "Quali registri si usano convenzionalmente per restituire risultati?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`$v0-$v1`"
+          },
+          {
+            "id": "b",
+            "text": "`$a0-$a3`"
+          },
+          {
+            "id": "c",
+            "text": "`$s0-$s7`"
+          },
+          {
+            "id": "d",
+            "text": "`$k0-$k1`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `$v0-$v1`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0032",
+        "type": "closed",
+        "question": "Per eseguire una syscall MIPS bisogna mettere il codice della chiamata in:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`$a0`"
+          },
+          {
+            "id": "b",
+            "text": "`$v0`"
+          },
+          {
+            "id": "c",
+            "text": "`$ra`"
+          },
+          {
+            "id": "d",
+            "text": "`$sp`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `$v0`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0033",
+        "type": "closed",
+        "question": "Qual e' il codice della syscall `print_int`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1"
+          },
+          {
+            "id": "b",
+            "text": "4"
+          },
+          {
+            "id": "c",
+            "text": "5"
+          },
+          {
+            "id": "d",
+            "text": "10"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: 1.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0034",
+        "type": "closed",
+        "question": "Qual e' il codice della syscall `print_string`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1"
+          },
+          {
+            "id": "b",
+            "text": "4"
+          },
+          {
+            "id": "c",
+            "text": "8"
+          },
+          {
+            "id": "d",
+            "text": "17"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 4.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0035",
+        "type": "closed",
+        "question": "Per `print_string`, il parametro in `$a0` e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "il valore numerico da stampare"
+          },
+          {
+            "id": "b",
+            "text": "l'indirizzo della stringa"
+          },
+          {
+            "id": "c",
+            "text": "il return address"
+          },
+          {
+            "id": "d",
+            "text": "il codice della syscall"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: l'indirizzo della stringa.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0036",
+        "type": "closed",
+        "question": "Per `print_int`, il parametro in `$a0` e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "il valore intero da stampare"
+          },
+          {
+            "id": "b",
+            "text": "l'indirizzo della stringa"
+          },
+          {
+            "id": "c",
+            "text": "il codice ASCII del terminatore"
+          },
+          {
+            "id": "d",
+            "text": "il contenuto di `$ra`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: il valore intero da stampare.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0037",
+        "type": "closed",
+        "question": "Una stringa dichiarata con `.asciiz` termina con:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`\\n`"
+          },
+          {
+            "id": "b",
+            "text": "`\\0`"
+          },
+          {
+            "id": "c",
+            "text": "`EOF`"
+          },
+          {
+            "id": "d",
+            "text": "`0xFFFFFFFF`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `\\0`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0038",
+        "type": "closed",
+        "question": "Per scorrere una stringa carattere per carattere si incrementa il puntatore di:",
+        "options": [
+          {
+            "id": "a",
+            "text": "1 byte"
+          },
+          {
+            "id": "b",
+            "text": "2 byte"
+          },
+          {
+            "id": "c",
+            "text": "4 byte"
+          },
+          {
+            "id": "d",
+            "text": "8 byte"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: 1 byte.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0039",
+        "type": "closed",
+        "question": "Quale istruzione e' adatta a leggere un singolo carattere/byte da una stringa?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`lw`"
+          },
+          {
+            "id": "b",
+            "text": "`lb`"
+          },
+          {
+            "id": "c",
+            "text": "`sw`"
+          },
+          {
+            "id": "d",
+            "text": "`jal`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `lb`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0040",
+        "type": "closed",
+        "question": "Quale linguaggio e' direttamente comprensibile dal calcolatore?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Linguaggio C"
+          },
+          {
+            "id": "b",
+            "text": "Linguaggio Assembly"
+          },
+          {
+            "id": "c",
+            "text": "Linguaggio macchina"
+          },
+          {
+            "id": "d",
+            "text": "Linguaggio Java"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: Linguaggio macchina.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0041",
+        "type": "closed",
+        "question": "Cosa fa l'assembler?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Traduce linguaggio macchina in C"
+          },
+          {
+            "id": "b",
+            "text": "Traduce assembly in linguaggio macchina / file oggetto"
+          },
+          {
+            "id": "c",
+            "text": "Carica il programma in memoria"
+          },
+          {
+            "id": "d",
+            "text": "Esegue il programma"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: Traduce assembly in linguaggio macchina / file oggetto.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0042",
+        "type": "closed",
+        "question": "Cosa fa il linker?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Traduce mnemonici in binario"
+          },
+          {
+            "id": "b",
+            "text": "Combina file oggetto e librerie risolvendo riferimenti"
+          },
+          {
+            "id": "c",
+            "text": "Inizializza il Program Counter a ogni istruzione"
+          },
+          {
+            "id": "d",
+            "text": "Esegue una syscall"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: Combina file oggetto e librerie risolvendo riferimenti.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0043",
+        "type": "closed",
+        "question": "Cosa fa il loader?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Scrive il codice sorgente"
+          },
+          {
+            "id": "b",
+            "text": "Crea la tabella dei simboli"
+          },
+          {
+            "id": "c",
+            "text": "Carica l'eseguibile in memoria e prepara l'esecuzione"
+          },
+          {
+            "id": "d",
+            "text": "Traduce `li` in `lui` e `ori`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: Carica l'eseguibile in memoria e prepara l'esecuzione.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0044",
+        "type": "closed",
+        "question": "Perche' l'assembler e' detto traduttore a due passi?",
+        "options": [
+          {
+            "id": "a",
+            "text": "perche' ogni istruzione dura due cicli"
+          },
+          {
+            "id": "b",
+            "text": "perche' traduce prima in C e poi in binario"
+          },
+          {
+            "id": "c",
+            "text": "perche' deve gestire riferimenti in avanti e costruire la tabella dei simboli"
+          },
+          {
+            "id": "d",
+            "text": "perche' usa due processori"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: perche' deve gestire riferimenti in avanti e costruire la tabella dei simboli.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0045",
+        "type": "closed",
+        "question": "Una pseudoistruzione e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "una istruzione macchina eseguita direttamente dal processore"
+          },
+          {
+            "id": "b",
+            "text": "una istruzione assembly senza corrispondente macchina diretta, tradotta dall'assembler"
+          },
+          {
+            "id": "c",
+            "text": "una direttiva di memoria"
+          },
+          {
+            "id": "d",
+            "text": "un registro speciale"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: una istruzione assembly senza corrispondente macchina diretta, tradotta dall'assembler.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0046",
+        "type": "closed",
+        "question": "Quale registro MIPS contiene sempre la costante 0?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`$zero`"
+          },
+          {
+            "id": "b",
+            "text": "`$at`"
+          },
+          {
+            "id": "c",
+            "text": "`$gp`"
+          },
+          {
+            "id": "d",
+            "text": "`$ra`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `$zero`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0047",
+        "type": "closed",
+        "question": "Quale registro e' lo stack pointer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`$gp`"
+          },
+          {
+            "id": "b",
+            "text": "`$sp`"
+          },
+          {
+            "id": "c",
+            "text": "`$fp`"
+          },
+          {
+            "id": "d",
+            "text": "`$ra`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `$sp`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0048",
+        "type": "closed",
+        "question": "Quale registro contiene il return address?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`$sp`"
+          },
+          {
+            "id": "b",
+            "text": "`$fp`"
+          },
+          {
+            "id": "c",
+            "text": "`$gp`"
+          },
+          {
+            "id": "d",
+            "text": "`$ra`"
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": "Risposta corretta: `$ra`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0049",
+        "type": "closed",
+        "question": "Le direttive dell'assemblatore:",
+        "options": [
+          {
+            "id": "a",
+            "text": "corrispondono sempre a istruzioni macchina"
+          },
+          {
+            "id": "b",
+            "text": "non corrispondono a istruzioni macchina"
+          },
+          {
+            "id": "c",
+            "text": "vengono eseguite dalla ALU"
+          },
+          {
+            "id": "d",
+            "text": "sono sempre jump"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: non corrispondono a istruzioni macchina.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0050",
+        "type": "closed",
+        "question": "Quale direttiva indica il segmento dati?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`.data`"
+          },
+          {
+            "id": "b",
+            "text": "`.text`"
+          },
+          {
+            "id": "c",
+            "text": "`.globl`"
+          },
+          {
+            "id": "d",
+            "text": "`.word`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `.data`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0051",
+        "type": "closed",
+        "question": "Quale direttiva inizializza valori in word successive?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`.data`"
+          },
+          {
+            "id": "b",
+            "text": "`.byte`"
+          },
+          {
+            "id": "c",
+            "text": "`.word`"
+          },
+          {
+            "id": "d",
+            "text": "`.text`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `.word`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0052",
+        "type": "closed",
+        "question": "Quale istruzione carica un immediato nei 16 bit alti di un registro?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`ori`"
+          },
+          {
+            "id": "b",
+            "text": "`addi`"
+          },
+          {
+            "id": "c",
+            "text": "`lui`"
+          },
+          {
+            "id": "d",
+            "text": "`move`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `lui`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0053",
+        "type": "closed",
+        "question": "La pseudoistruzione `li $s0, 4000000` puo' essere tradotta usando:",
+        "options": [
+          {
+            "id": "a",
+            "text": "solo `add`"
+          },
+          {
+            "id": "b",
+            "text": "solo `sub`"
+          },
+          {
+            "id": "c",
+            "text": "`lui` e `ori`"
+          },
+          {
+            "id": "d",
+            "text": "`j` e `jr`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `lui` e `ori`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0054",
+        "type": "closed",
+        "question": "La pseudoistruzione `move $t0, $t1` puo' essere tradotta in:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`j $t1`"
+          },
+          {
+            "id": "b",
+            "text": "`add $t0, $zero, $t1`"
+          },
+          {
+            "id": "c",
+            "text": "`lw $t0, 0($t1)`"
+          },
+          {
+            "id": "d",
+            "text": "`lui $t0, $t1`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `add $t0, $zero, $t1`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0055",
+        "type": "closed",
+        "question": "Quale numero di registro corrisponde a `$s0`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "8"
+          },
+          {
+            "id": "b",
+            "text": "10"
+          },
+          {
+            "id": "c",
+            "text": "16"
+          },
+          {
+            "id": "d",
+            "text": "31"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 16.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0056",
+        "type": "closed",
+        "question": "Cosa fa `la $t1, numeri`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "carica in `$t1` il primo valore dell'array"
+          },
+          {
+            "id": "b",
+            "text": "carica in `$t1` l'indirizzo della label `numeri`"
+          },
+          {
+            "id": "c",
+            "text": "salva `$t1` in memoria"
+          },
+          {
+            "id": "d",
+            "text": "azzera `$t1`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: carica in `$t1` l'indirizzo della label `numeri`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0057",
+        "type": "closed",
+        "question": "Cosa fa `lw $t0, numeri`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "carica in `$t0` la word all'indirizzo associato alla label `numeri`"
+          },
+          {
+            "id": "b",
+            "text": "carica in `$t0` l'indirizzo della label `numeri`"
+          },
+          {
+            "id": "c",
+            "text": "salva `$t0` nella label `numeri`"
+          },
+          {
+            "id": "d",
+            "text": "salta alla label `numeri`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: carica in `$t0` la word all'indirizzo associato alla label `numeri`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0058",
+        "type": "closed",
+        "question": "Per passare alla word successiva in memoria bisogna incrementare il puntatore di:",
+        "options": [
+          {
+            "id": "a",
+            "text": "1 byte"
+          },
+          {
+            "id": "b",
+            "text": "2 byte"
+          },
+          {
+            "id": "c",
+            "text": "4 byte"
+          },
+          {
+            "id": "d",
+            "text": "8 byte"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 4 byte.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0059",
+        "type": "closed",
+        "question": "Nel ciclo che deve scrivere i valori `8,7,6,5,4,3,2,1,0`, quale condizione permette di uscire solo dopo aver scritto anche 0?",
+        "options": [
+          {
+            "id": "a",
+            "text": "uscire quando il contatore e' maggiore di 0"
+          },
+          {
+            "id": "b",
+            "text": "uscire quando il contatore e' uguale a 0"
+          },
+          {
+            "id": "c",
+            "text": "uscire quando il contatore e' minore di 0"
+          },
+          {
+            "id": "d",
+            "text": "uscire sempre"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: uscire quando il contatore e' minore di 0.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0060",
+        "type": "closed",
+        "question": "Cosa fa `jal procedura`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "salta alla procedura senza modificare registri"
+          },
+          {
+            "id": "b",
+            "text": "salta alla procedura e salva in `$ra` l'indirizzo di ritorno"
+          },
+          {
+            "id": "c",
+            "text": "ritorna al chiamante"
+          },
+          {
+            "id": "d",
+            "text": "salva `$sp` nello stack"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: salta alla procedura e salva in `$ra` l'indirizzo di ritorno.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0061",
+        "type": "closed",
+        "question": "Cosa fa `jr $ra`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "chiama una procedura"
+          },
+          {
+            "id": "b",
+            "text": "salta all'indirizzo contenuto in `$ra`"
+          },
+          {
+            "id": "c",
+            "text": "salva `$ra` nello stack"
+          },
+          {
+            "id": "d",
+            "text": "carica un valore immediato"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: salta all'indirizzo contenuto in `$ra`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0062",
+        "type": "closed",
+        "question": "Perche' una procedura non foglia deve salvare `$ra` nello stack?",
+        "options": [
+          {
+            "id": "a",
+            "text": "perche' `$ra` contiene sempre 0"
+          },
+          {
+            "id": "b",
+            "text": "perche' `$ra` non puo' essere letto"
+          },
+          {
+            "id": "c",
+            "text": "perche' una nuova `jal` sovrascrive `$ra`"
+          },
+          {
+            "id": "d",
+            "text": "perche' `jr $ra` modifica `$sp`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: perche' una nuova `jal` sovrascrive `$ra`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/asm_filtri.md"
+      },
+      {
+        "id": "asm-fc-0395",
+        "type": "open",
+        "question": "Tracciare l'esecuzione di istruzioni aritmetiche",
+        "answer": "Data una sequenza di `add`/`sub` e valori iniziali nei registri, calcolare i valori finali.\n\nMetodo:\n\n- eseguire una istruzione alla volta;\n- aggiornare solo il registro destinazione;\n- usare valori gia' aggiornati nelle istruzioni successive.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0396",
+        "type": "open",
+        "question": "Spiegare differenza tra `lw` e `la`",
+        "answer": "Punti:\n\n- label = indirizzo;\n- `la` carica indirizzo;\n- `lw` carica contenuto in memoria;\n- offset in byte.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0397",
+        "type": "open",
+        "question": "Scrivere un ciclo su array di word",
+        "answer": "Punti:\n\n- inizializzare puntatore;\n- inizializzare contatore;\n- leggere con `lw`;\n- aggiornare valore;\n- salvare con `sw`;\n- avanzare puntatore di 4;\n- branch per ripetere.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0398",
+        "type": "open",
+        "question": "Tradurre un if-then-else in MIPS",
+        "answer": "Punti:\n\n- usare branch per casi positivi/negativi/zero;\n- usare label `then`, `else`, `fine`;\n- usare `j fine` per non eseguire piu' rami;\n- salvare risultato con `sw`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0399",
+        "type": "open",
+        "question": "Spiegare procedure foglia e non foglia",
+        "answer": "Punti:\n\n- `jal` salva return address in `$ra`;\n- `jr $ra` ritorna;\n- procedura foglia non chiama altre procedure;\n- procedura non foglia deve salvare `$ra`;\n- stack pointer cresce verso indirizzi piu' bassi;\n- usare `addi $sp, $sp, -4`, `sw`, `lw`, `addi $sp, $sp, 4`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0400",
+        "type": "open",
+        "question": "Spiega la catena programmativa",
+        "answer": "Punti da includere:\n\n- linguaggio alto livello;\n- compilatore;\n- assembly;\n- assembler;\n- file oggetto;\n- linker;\n- file eseguibile;\n- loader;\n- programma caricato in memoria.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0401",
+        "type": "open",
+        "question": "Spiega il ruolo dell'assembler",
+        "answer": "Punti:\n\n- traduce assembly in linguaggio macchina;\n- gestisce mnemonici;\n- gestisce registri simbolici;\n- gestisce label;\n- costruisce tabella dei simboli;\n- gestisce pseudoistruzioni;\n- lavora in due passi per risolvere riferimenti in avanti.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0402",
+        "type": "open",
+        "question": "Spiega il ruolo del linker",
+        "answer": "Punti:\n\n- unisce file oggetto e librerie;\n- risolve riferimenti interni ed esterni;\n- corregge riferimenti in sospeso;\n- genera il file eseguibile.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0403",
+        "type": "open",
+        "question": "Spiega il ruolo del loader",
+        "answer": "Punti:\n\n- legge intestazione dell'eseguibile;\n- crea spazio di indirizzamento;\n- copia testo e dati in memoria;\n- inizializza registri e stack pointer;\n- chiama startup;\n- startup chiama main;\n- alla fine termina il programma.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0404",
+        "type": "open",
+        "question": "Spiega le direttive dell'assemblatore",
+        "answer": "Punti:\n\n- non sono istruzioni macchina;\n- danno indicazioni all'assembler;\n- `.data`;\n- `.text`;\n- `.word`;\n- `.byte`;\n- `.globl`;\n- servono per segmenti, dati e simboli.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0405",
+        "type": "open",
+        "question": "Spiega pseudoistruzioni e fai esempi",
+        "answer": "Punti:\n\n- pseudoistruzione = assembly senza istruzione macchina corrispondente diretta;\n- tradotta dall'assembler in una sequenza;\n- `li $s0, 4000000` -> `lui` + `ori`;\n- `move $t0, $t1` -> `add $t0, $zero, $t1`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0406",
+        "type": "open",
+        "question": "Come si carica una costante di 32 bit in MIPS?",
+        "answer": "Punti:\n\n- immediato da 16 bit;\n- dividere costante in parte alta e bassa;\n- `lui` carica parte alta;\n- `ori` completa parte bassa;\n- esempio `4000000 = 0x003D0900`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0407",
+        "type": "open",
+        "question": "Spiega `jal` e `jr`",
+        "answer": "Punti:\n\n- `jal` significa jump and link;\n- salta alla procedura;\n- salva in `$ra` l'indirizzo dell'istruzione successiva;\n- `$ra` e' registro 31;\n- `jr registro` salta all'indirizzo contenuto nel registro;\n- `jr $ra` torna al chiamante.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0408",
+        "type": "open",
+        "question": "Spiega il passaggio parametri in MIPS",
+        "answer": "Punti:\n\n- `$a0-$a3` per parametri;\n- `$v0-$v1` per risultati;\n- e' una convenzione software;\n- dal punto di vista hardware sono registri normali;\n- parametri possono essere dati o indirizzi;\n- collegamento con `lw` e `la`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0409",
+        "type": "open",
+        "question": "Spiega i sei passi di una procedura",
+        "answer": "Punti:\n\n1. impostare parametri;\n2. trasferire controllo;\n3. acquisire risorse;\n4. eseguire compito;\n5. mettere risultato in luogo accessibile al chiamante;\n6. restituire controllo.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0410",
+        "type": "open",
+        "question": "Spiega syscall MIPS",
+        "answer": "Punti:\n\n- simula chiamate al sistema operativo;\n- analoga a chiamata a procedura;\n- codice syscall in `$v0`;\n- parametri in `$a0-$a3`;\n- eseguire `syscall`;\n- esempio `print_int` codice 1 per valore;\n- esempio `print_string` codice 4 per indirizzo.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0411",
+        "type": "open",
+        "question": "Scrivere una procedura che somma due interi",
+        "answer": "Punti:\n\n- parametri in `$a0`, `$a1`;\n- risultato in `$v0`;\n- `add $v0, $a0, $a1`;\n- ritorno con `jr $ra`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0412",
+        "type": "open",
+        "question": "Calcolare lunghezza di una stringa",
+        "answer": "Punti:\n\n- stringa termina con `\\0`;\n- passare indirizzo in `$a0`;\n- usare `lb`;\n- incrementare puntatore di 1;\n- contare caratteri fino al terminatore;\n- restituire risultato in `$v0`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0413",
+        "type": "open",
+        "question": "Spiega la differenza tra registri `$t` e `$s`",
+        "answer": "Punti:\n\n- `$t` sono temporary;\n- procedura chiamata puo' modificarli;\n- se il chiamante vuole conservarli, li salva prima della chiamata;\n- `$s` sono saved temporaries;\n- la procedura chiamata deve preservarli se li usa;\n- si salvano sullo stack.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0414",
+        "type": "open",
+        "question": "Spiega procedure foglia e non foglia",
+        "answer": "Punti:\n\n- foglia = non chiama altre procedure;\n- non foglia = chiama altre procedure;\n- ogni `jal` sovrascrive `$ra`;\n- procedura non foglia deve salvare `$ra`;\n- salvare e ripristinare avviene sullo stack.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0415",
+        "type": "open",
+        "question": "Spiega uso dello stack nelle procedure",
+        "answer": "Punti:\n\n- parametri oltre i primi 4;\n- registri salvati;\n- return address;\n- frame pointer;\n- variabili locali;\n- dati con lifetime limitato alla procedura;\n- stack cresce verso indirizzi piu' bassi;\n- `$sp` decrementato all'inizio e incrementato alla fine.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0416",
+        "type": "open",
+        "question": "Spiega stack frame, `$sp` e `$fp`",
+        "answer": "Punti:\n\n- stack frame = blocco di memoria associato a una procedura;\n- `$sp` punta alla prima parola del frame;\n- `$fp` punta all'ultima parola del frame;\n- frame spesso multiplo di 8 byte;\n- esempio frame da 32 byte:\n- `addi $sp, $sp, -32`;\n- `addi $fp, $sp, 28`;\n- `sw $ra, 0($fp)`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0417",
+        "type": "open",
+        "question": "Descrivi prologo ed epilogo di procedura",
+        "answer": "Punti:\n\n- prologo:\n- allocare frame;\n- salvare registri da preservare;\n- impostare `$fp`;\n- epilogo:\n- mettere risultato in `$v0/$v1`;\n- ripristinare registri;\n- liberare frame;\n- `jr $ra`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      },
+      {
+        "id": "asm-fc-0418",
+        "type": "open",
+        "question": "Spiega l'esercizio `min_array`",
+        "answer": "Punti:\n\n- `main` passa indirizzo array in `$a0`;\n- passa dimensione in `$a1`;\n- chiama `min_array`;\n- `min_array` e' non foglia perche' chiama `min2numeri`;\n- salva `$ra` e registri necessari sullo stack;\n- `min2numeri` confronta due numeri con `slt`;\n- il minimo finale rimane in `$v0`;\n- `main` stampa `$v0` tramite syscall `print_int`.",
+        "tags": [
+          "asm",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/asm_open_questions.md"
+      }
+    ]
+  }
+}

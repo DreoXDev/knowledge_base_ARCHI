@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-domande-aperte-pdf",
+    "name": "Architettura - Domande Aperte PDF",
+    "description": "Deck generato dalle domande aperte testuali del PDF Domande Aperte.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "domande-aperte",
+      "pdf"
+    ],
+    "cards": [
+      {
+        "id": "domande-aperte-pdf-spiega-funzionamento-di-componenti-001",
+        "type": "open",
+        "question": "Spiega: Funzionamento di componenti",
+        "answer": "Si descriva il funzionamento del componente **X** della catena programmativa, chiarendo quali siano gli ingressi di questo componente e quali le uscite prodotte. Si richiede anche di specificare da chi vengano predisposti gli ingressi ed in quale momento questa predisposizione abbia luogo.\n\n**X = \"compilatore/assemblatore/linker/loader/debugger\":**\n\n| Componente       | Ingresso principale            | Uscita                             | Chi predispone ingressi          | Momento                 |\n| ---------------- | ------------------------------ | ---------------------------------- | -------------------------------- | ----------------------- |\n| **Compilatore**  | Codice sorgente                | File oggetto                       | Programmatore                    | Prima dell’assemblaggio |\n| **Assemblatore** | Codice assembly                | File oggetto                       | Compilatore / Programmatore      | Dopo la compilazione    |\n| **Linker**       | File oggetto + librerie        | File eseguibile                    | Sistema di build / Programmatore | Dopo l’assemblaggio     |\n| **Loader**       | File eseguibile                | Programma in memoria               | Sistema operativo                | All’esecuzione          |\n| **Debugger**     | Programma con simboli di debug | Stato e tracciamento del programma | Programmatore / Tester           | Durante l’esecuzione    |\n\n**Funzionamento:**\n\n- *Compilatore:* Il compilatore traduce un programma sorgente scritto in un linguaggio ad alto livello (es. C, Java) in linguaggio assembly o in codice oggetto (macchina).\n- *Assemblatore:* L’assemblatore traduce il codice assembly (testuale e mnemonico) in linguaggio macchina binario, cioè in un formato eseguibile dal processore.\n- *Linker:* Il linker collega tra loro diversi file oggetto e librerie, risolvendo i riferimenti simbolici (funzioni o variabili definite in altri moduli) e producendo un unico programma eseguibile.\n- *Loader:* Il loader si occupa di caricare il programma eseguibile in memoria principale, predisponendo lo spazio per il codice, i dati, lo stack, e risolvendo eventuali collegamenti dinamici (librerie condivise).  Infine, trasferisce il controllo al punto d’ingresso del programma (es. `main`).\n- *Debugger:* Il debugger consente di controllare e analizzare l’esecuzione di un programma passo passo, permettendo di individuare errori logici o di esecuzione. Può inserire breakpoints, ispezionare variabili, visualizzare registri e tracciare il flusso di esecuzione.",
+        "tags": [
+          "pdf-domande-aperte",
+          "catena-programmativa"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-catena-programmativa-002",
+        "type": "open",
+        "question": "Spiega: Catena Programmativa",
+        "answer": "La **catena programmativa** è l’insieme dei componenti software che permettono di trasformare un programma scritto in un **linguaggio ad alto livello** in un **programma eseguibile** dalla macchina.\n\nI principali componenti della catena programmativa sono:\n\n- **Editor**:\n  - È lo strumento con cui il programmatore scrive il codice sorgente. Non esegue controlli semantici o sintattici approfonditi, ma consente la creazione e modifica dei file di testo contenenti il programma.\n- **Compilatore**:\n  - Traduce il programma sorgente in un linguaggio di livello più basso (tipicamente **assembly** o **codice oggetto**). Durante questa fase vengono effettuati controlli sintattici e semantici e possono essere applicate ottimizzazioni.\n- **Assembler**:\n  - Converte il codice assembly in **codice macchina**, producendo file oggetto che contengono istruzioni direttamente eseguibili dal processore, ma non ancora collegate tra loro.\n- **Linker**:\n  - Collega uno o più file oggetto e le eventuali librerie, risolvendo i riferimenti esterni e generando il **programma eseguibile** finale.\n- **Loader**:\n  - Carica il programma eseguibile in memoria principale, inizializza le strutture necessarie all’esecuzione e avvia il programma trasferendo il controllo alla CPU.",
+        "tags": [
+          "pdf-domande-aperte",
+          "catena-programmativa"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-register-file-e-lettura-simultanea-003",
+        "type": "open",
+        "question": "Spiega: Register file e lettura simultanea",
+        "answer": "Il **register file** è progettato per fornire in uscita il contenuto di **due registri contemporaneamente** perché l’unità di elaborazione deve poter eseguire, nella maggior parte delle istruzioni, **operazioni tra due operandi** nello stesso ciclo di clock.\nIn particolare, molte istruzioni aritmetico-logiche richiedono la lettura simultanea di **due registri sorgente** (ad esempio per somma, confronto o operazioni logiche). Per evitare di introdurre cicli di clock aggiuntivi, il register file dispone di **due porte di lettura indipendenti**, che permettono di accedere in parallelo ai valori dei registri richiesti.\nQuesta scelta architetturale aumenta le **prestazioni del processore**, riducendo il numero di cicli necessari per l’esecuzione delle istruzioni e consentendo un flusso di dati efficiente verso l’ALU.",
+        "tags": [
+          "pdf-domande-aperte",
+          "registri"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-full-adder-ingressi-e-uscite-004",
+        "type": "open",
+        "question": "Spiega: Full-adder: ingressi e uscite",
+        "answer": "Il **full-adder** è un circuito combinatorio utilizzato per sommare **tre bit** e produrre come risultato un bit di somma e un bit di riporto.\nGli **ingressi** del full-adder sono:\n\n- due bit operando, indicati solitamente come **A** e **B**.\n- un bit di **riporto in ingresso** (*carry-in*, **Cin**), proveniente dalla somma della cifra meno significativa.\n\nLe **uscite** del full-adder sono:\n\n- il bit di **somma** (**S**), che rappresenta il risultato della somma dei tre ingressi.\n- il bit di **riporto in uscita** (*carry-out*, **Cout**), che viene propagato al full-adder successivo.\n\nIl full-adder è quindi il blocco fondamentale per la realizzazione di **sommatori multi-bit**, ottenuti concatenando più full-adder in cascata.",
+        "tags": [
+          "pdf-domande-aperte",
+          "circuiti",
+          "catena-programmativa"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-macchine-combinatorie-e-sequenziali-005",
+        "type": "open",
+        "question": "Spiega: Macchine combinatorie e sequenziali",
+        "answer": "Una **macchina combinatoria** è un circuito logico in cui le **uscite dipendono esclusivamente dagli ingressi correnti**. Non è presente memoria dello stato precedente e, fissati gli ingressi, le uscite sono determinate in modo univoco e immediato.\nUna **macchina sequenziale**, invece, è un circuito logico in cui le **uscite dipendono sia dagli ingressi correnti sia dallo stato interno** della macchina, che rappresenta l’informazione memorizzata sul passato. Lo stato viene mantenuto tramite elementi di memoria, come **latch** o **flip-flop**, ed è in genere aggiornato in corrispondenza del **clock**.\nLa differenza fondamentale è quindi la **presenza della memoria**: assente nelle macchine combinatorie, indispensabile nelle macchine sequenziali, che permettono di realizzare sistemi dipendenti dall’evoluzione temporale degli ingressi.",
+        "tags": [
+          "pdf-domande-aperte",
+          "circuiti"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-archi-nel-formalismo-grafico-delle-macchine-a-st-006",
+        "type": "open",
+        "question": "Spiega: Archi nel formalismo grafico delle macchine a stati finiti",
+        "answer": "Nel formalismo grafico delle **macchine a stati finiti**, gli **archi del grafo** rappresentano le **transizioni di stato** della macchina.\nOgni arco collega uno **stato sorgente** a uno **stato di destinazione** e indica il passaggio da uno stato all’altro al verificarsi di una determinata **condizione sugli ingressi**. Sugli archi sono in genere riportate le **etichette** che specificano il valore degli ingressi che attivano la transizione e, a seconda del modello adottato (Moore o Mealy), anche il valore delle **uscite** associate alla transizione.\nGli archi descrivono quindi il **comportamento dinamico** della macchina, ossia come essa evolve nel tempo in funzione degli ingressi.",
+        "tags": [
+          "pdf-domande-aperte",
+          "circuiti"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-program-counter-pc-007",
+        "type": "open",
+        "question": "Spiega: Program Counter (PC)",
+        "answer": "Il **Program Counter (PC)** è un registro della CPU che contiene l’**indirizzo della prossima istruzione** da prelevare ed eseguire dalla memoria.\nDurante il normale flusso di esecuzione, il contenuto del PC viene **incrementato automaticamente** dopo il prelievo di un’istruzione, così da puntare all’istruzione successiva. In presenza di istruzioni di **salto**, **branch** o **chiamata di funzione**, il PC viene invece caricato con un nuovo valore, che modifica la sequenza di esecuzione del programma.\nIl Program Counter svolge quindi un ruolo fondamentale nel **controllo del flusso di esecuzione** delle istruzioni all’interno del processore.",
+        "tags": [
+          "pdf-domande-aperte",
+          "pipeline",
+          "registri"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-instruction-register-ir-008",
+        "type": "open",
+        "question": "Spiega: Instruction Register (IR)",
+        "answer": "L’**Instruction Register (IR)** è un registro della CPU che contiene l’**istruzione attualmente prelevata dalla memoria** e in fase di esecuzione.\nDopo la fase di **fetch**, l’istruzione letta dalla memoria viene caricata nell’IR, dove rimane per tutta la durata delle fasi successive di **decodifica** ed **esecuzione**. In questo modo, i campi dell’istruzione (opcode, registri, indirizzi) possono essere analizzati dall’unità di controllo e utilizzati per generare i segnali di controllo necessari.\nLa funzione dell’Instruction Register è quindi quella di **mantenere stabile l’istruzione corrente** durante il suo processamento all’interno della CPU.",
+        "tags": [
+          "pdf-domande-aperte",
+          "registri"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-codice-operativo-opcode-009",
+        "type": "open",
+        "question": "Spiega: Codice operativo (opcode)",
+        "answer": "Il **codice operativo** (*opcode*) è il sottoinsieme dei bit di un’istruzione macchina che **identifica l’operazione da eseguire** da parte della CPU.\nIn base al valore dell’opcode, l’**unità di controllo** riconosce il tipo di istruzione (ad esempio aritmetica, logica, di salto, di accesso alla memoria) e genera i **segnali di controllo** necessari per attivare correttamente i vari componenti del datapath, come ALU, registri e memoria.\nIl codice operativo determina quindi **il comportamento dell’istruzione**, mentre gli altri campi dell’istruzione specificano gli **operandi** o le modalità di indirizzamento.",
+        "tags": [
+          "pdf-domande-aperte",
+          "datapath"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-relazioni-tra-formati-r-e-j-delle-istruzioni-mip-010",
+        "type": "open",
+        "question": "Spiega: Relazioni tra formati R e J delle istruzioni MIPS e aspetti chiave dell’architettura",
+        "answer": "Nell’architettura **MIPS**, i formati delle istruzioni riflettono precise scelte architetturali.\nIl **formato R** è utilizzato per le istruzioni che operano sui registri. In questo formato sono presenti campi dedicati all’indicazione dei registri sorgente e di destinazione (rs, rt, rd), ciascuno codificato su **5 bit**. Questo implica che l’architettura MIPS mette a disposizione **32 registri generali** accessibili al programmatore, poiché con 5 bit è possibile rappresentare \\(2^5 = 32\\) registri distinti.\nIl **formato J**, invece, è utilizzato per le istruzioni di salto incondizionato. Esso contiene un campo indirizzo di **26 bit**, che non rappresenta direttamente un indirizzo completo, ma viene combinato con i bit più significativi del **Program Counter** per formare l’indirizzo di destinazione. Questa codifica consente di raggiungere una **finestra di salto di 2²⁸ byte** (pari a 256 MB), grazie all’allineamento a parola delle istruzioni.\nIn sintesi, il formato R determina il **numero di registri accessibili**, mentre il formato J determina la **dimensione della finestra di indirizzi** raggiungibile con un salto incondizionato.",
+        "tags": [
+          "pdf-domande-aperte",
+          "mips"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-lunghezza-delle-istruzioni-e-dimensione-dei-regi-011",
+        "type": "open",
+        "question": "Spiega: Lunghezza delle istruzioni e dimensione dei registri in MIPS",
+        "answer": "Nell’architettura **MIPS** la lunghezza delle istruzioni (32 bit) coincide con la dimensione dei **registri general purpose** (32 bit), ma questa condizione **non è strettamente necessaria** dal punto di vista teorico.\nIl principale **vantaggio** di questa scelta è la **semplicità del datapath e dell’unità di controllo**: istruzioni di lunghezza fissa facilitano il fetch, la decodifica e l’allineamento in memoria, mentre registri della stessa dimensione delle istruzioni semplificano il trasferimento dei dati all’interno della CPU. Inoltre, la corrispondenza tra dimensioni rende l’architettura più regolare e facilmente pipelineizzabile.\nModificare questa condizione può avere sia vantaggi sia svantaggi. Utilizzare istruzioni più corte ridurrebbe lo spazio occupato in memoria e potrebbe migliorare l’efficienza della cache, ma limiterebbe il numero di campi disponibili per opcode, registri e indirizzi. Istruzioni più lunghe, invece, permetterebbero una maggiore espressività, a costo di un hardware più complesso e tempi di fetch potenzialmente maggiori. Analogamente, registri più grandi consentono di gestire dati più ampi, ma aumentano il costo e la complessità dell’hardware.\nIn conclusione, l’uguaglianza tra lunghezza delle istruzioni e dimensione dei registri in MIPS è una **scelta progettuale di compromesso**, orientata a semplicità ed efficienza, ma non un vincolo architetturale indispensabile.",
+        "tags": [
+          "pdf-domande-aperte",
+          "cache",
+          "mips",
+          "datapath",
+          "pipeline"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-stack-del-kernel-vantaggi-e-svantaggi-012",
+        "type": "open",
+        "question": "Spiega: Stack del kernel: vantaggi e svantaggi",
+        "answer": "Uno **stack separato dedicato al kernel** è uno stack utilizzato esclusivamente durante l’esecuzione in **modalità kernel**, distinto dallo stack dei programmi utente.\nUn primo **vantaggio** è l’aumento della **sicurezza e dell’affidabilità** del sistema: il kernel non utilizza lo stack dell’utente, che potrebbe essere corrotto o contenere dati non affidabili. In questo modo si evitano interferenze tra codice utente e codice di sistema. Inoltre, uno stack separato garantisce che il kernel disponga sempre di **spazio sufficiente** per gestire interrupt, eccezioni e chiamate di sistema, indipendentemente dallo stato dello stack utente.\nTra gli **svantaggi** vi è un aumento della **complessità del sistema**, poiché è necessario gestire il cambio di stack durante il passaggio da modalità utente a modalità kernel. Questo comporta anche un lieve **overhead** in termini di tempo e risorse hardware. Inoltre, è richiesto un maggiore **consumo di memoria**, dato che ogni processo o thread deve disporre di uno stack kernel dedicato.\nIn sintesi, lo stack separato del kernel migliora sicurezza e robustezza, ma al costo di una maggiore complessità e di un utilizzo più elevato delle risorse.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io",
+          "kernel",
+          "eccezioni"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-registri-generali-dedicati-al-kernel-vantaggi-e-013",
+        "type": "open",
+        "question": "Spiega: Registri generali dedicati al kernel: vantaggi e svantaggi",
+        "answer": "Avere **più di due registri di uso generale dedicati al kernel** significa riservare alcuni registri della CPU esclusivamente all’esecuzione in **modalità kernel**, rendendoli non accessibili ai programmi utente.\nIl principale **vantaggio** è l’aumento dell’**efficienza e della semplicità del codice del kernel**: il kernel può utilizzare registri già disponibili per gestire strutture dati, indirizzi e valori temporanei senza doverli salvare e ripristinare continuamente dallo stack. Questo riduce l’overhead durante la gestione di **interrupt**, **eccezioni** e **system call**, migliorando le prestazioni.\nUn altro vantaggio è una maggiore **sicurezza**, poiché i registri dedicati non sono visibili né modificabili dal codice utente, evitando interferenze o corruzioni dello stato del kernel.\nLo **svantaggio** principale è la riduzione del **numero di registri disponibili ai programmi utente**, che può peggiorare le prestazioni del codice applicativo a causa di un maggiore utilizzo della memoria (spill su stack). Inoltre, riservare molti registri al kernel rende l’architettura **meno flessibile** e più vincolata a specifiche scelte di sistema operativo.\nIn conclusione, dedicare più registri al kernel migliora efficienza e sicurezza del sistema, ma comporta un compromesso in termini di flessibilità e prestazioni per il codice utente.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io",
+          "kernel",
+          "eccezioni"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-controllo-di-programma-e-interruzioni-correttezz-014",
+        "type": "open",
+        "question": "Spiega: Controllo di programma e interruzioni: correttezza dell’affermazione",
+        "answer": "L’affermazione secondo cui *la gestione delle periferiche a controllo di programma consente di gestire periferiche più critiche in termini di latenza e banda passante rispetto alle interruzioni* **non è corretta in generale**.\nNel **controllo di programma** (polling), la CPU interroga ripetutamente la periferica per verificarne lo stato. Questo può garantire una **bassa latenza** solo se la CPU dedica continuamente tempo alla periferica, ma ciò avviene a costo di un **uso inefficiente delle risorse** e limita fortemente la banda complessiva disponibile per altre attività.\nLa gestione tramite **interruzioni di programma**, invece, consente alla CPU di eseguire altre istruzioni e di intervenire solo quando la periferica segnala la necessità di servizio. Questo approccio è generalmente **più efficiente** e permette di gestire periferiche con **maggiore banda passante**, soprattutto se abbinate a meccanismi come buffer e DMA.\nIl controllo di programma può risultare vantaggioso solo in casi particolari, ad esempio per periferiche molto semplici o quando il tempo di risposta deve essere estremamente prevedibile. In generale, tuttavia, le **interruzioni** rappresentano una soluzione più adatta alla gestione di periferiche critiche sia in termini di latenza sia di capacità di trasferimento dati.\nPertanto, l’affermazione è **fuorviante**: il controllo di programma non consente, in generale, di gestire periferiche più critiche rispetto alla tecnica a interruzione.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-architettura-di-i-o-basata-esclusivamente-su-dma-015",
+        "type": "open",
+        "question": "Spiega: Architettura di I/O basata esclusivamente su DMA",
+        "answer": "Ipotizzare un’architettura di I/O che utilizzi **esclusivamente il DMA** e non preveda l’uso delle **interruzioni** ha **senso solo in contesti molto limitati**, ma **non è una soluzione generale**.\nIl DMA è estremamente efficiente per il trasferimento di **grandi quantità di dati**, poiché riduce il coinvolgimento della CPU. Tuttavia, senza interruzioni, la CPU non avrebbe un meccanismo efficiente per essere **notificata** del completamento di un trasferimento, della presenza di errori o di eventi asincroni. Sarebbe quindi necessario ricorrere nuovamente al **controllo di programma**, vanificando in parte i vantaggi del DMA.\nLe interruzioni sono fondamentali per gestire:\n\n- il **completamento** delle operazioni di I/O.\n- le **condizioni di errore**.\n- eventi asincroni non prevedibili.\n\nSenza di esse, il sistema perderebbe **reattività** ed efficienza, soprattutto in ambienti multitasking o con molte periferiche.\nIn conclusione, un’architettura di I/O basata solo su DMA è teoricamente possibile, ma poco pratica: **DMA e interruzioni sono tecniche complementari**, e la loro combinazione consente di ottenere le migliori prestazioni e flessibilità.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-gestione-dei-registri-della-cpu-in-caso-di-inter-016",
+        "type": "open",
+        "question": "Spiega: Gestione dei registri della CPU in caso di interrupt",
+        "answer": "In caso di **interrupt**, è necessario preservare lo **stato di esecuzione** del programma interrotto affinché possa riprendere correttamente dopo la gestione dell’interruzione.\nA questo scopo, i **registri della CPU** (in particolare Program Counter, registri generali e registri di stato) devono essere **salvati** prima di eseguire la routine di servizio dell’interrupt (*Interrupt Service Routine*, ISR). Il salvataggio può essere effettuato automaticamente dall’hardware per alcuni registri fondamentali, mentre i restanti vengono salvati dal software su uno **stack** (tipicamente lo stack del kernel).\nAl termine della ISR, i registri precedentemente salvati vengono **ripristinati**, permettendo alla CPU di riprendere l’esecuzione del programma interrotto come se l’interrupt non fosse mai avvenuto.\nQuesta gestione garantisce la **trasparenza dell’interruzione** e la correttezza dell’esecuzione dei programmi.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io",
+          "kernel"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-attivazione-di-un-gestore-di-eccezioni-operazion-017",
+        "type": "open",
+        "question": "Spiega: Attivazione di un gestore di eccezioni: operazioni dell’hardware",
+        "answer": "Quando si verifica un’**eccezione**, l’hardware della CPU esegue automaticamente una serie di operazioni per trasferire il controllo al **gestore di eccezioni** in modo corretto e sicuro.\nIn primo luogo, la CPU **salva il contesto minimo di esecuzione**, tipicamente l’indirizzo della prossima istruzione (Program Counter) e le informazioni di stato del processore, così da poter riprendere l’esecuzione in seguito. Questi valori vengono memorizzati in registri dedicati o sullo **stack del kernel**.\nSuccessivamente, la CPU **identifica il tipo di eccezione** verificatasi e utilizza tale informazione per determinare l’indirizzo del corrispondente gestore, spesso tramite una **tabella dei vettori delle eccezioni**. Il Program Counter viene quindi caricato con l’indirizzo del gestore.\nInfine, l’hardware **commuta il livello di privilegio** (passando alla modalità kernel, se necessario) e inibisce o modifica temporaneamente la gestione di ulteriori eccezioni o interrupt, garantendo che il gestore possa operare in modo controllato.\nQueste operazioni permettono di avviare il gestore di eccezioni preservando lo stato del programma interrotto e assicurando la corretta gestione dell’evento anomalo.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io",
+          "kernel",
+          "eccezioni"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-commento-sull-affermazione-relativa-al-pipelinin-018",
+        "type": "open",
+        "question": "Spiega: Commento sull’affermazione relativa al pipelining",
+        "answer": "L’affermazione è **corretta**.\nIl **pipelining** aumenta il **throughput** del processore, cioè il numero di istruzioni che vengono completate per unità di tempo, grazie alla sovrapposizione delle diverse fasi di esecuzione di istruzioni differenti. Una volta riempita la pipeline, è possibile completare idealmente **un’istruzione per ciclo di clock**.\nTuttavia, il pipelining **non riduce la latenza** di una singola istruzione: il tempo necessario affinché una specifica istruzione attraversi tutte le fasi della pipeline e venga completata rimane sostanzialmente invariato, e in alcuni casi può persino aumentare a causa dell’introduzione dei registri di pipeline.\nIn sintesi, il pipelining migliora la **capacità di elaborazione complessiva** del processore, ma non accelera il completamento della singola istruzione.",
+        "tags": [
+          "pdf-domande-aperte",
+          "pipeline"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-effetto-di-una-sequenza-senza-salti-su-una-cpu-p-019",
+        "type": "open",
+        "question": "Spiega: Effetto di una sequenza senza salti su una CPU pipeline",
+        "answer": "Una **lunga sequenza di istruzioni priva di salti condizionati** dà luogo a una **migliore performance** in una CPU dotata di **pipelining**.\nIn assenza di salti condizionati, la pipeline può procedere senza **interruzioni o svuotamenti** (*pipeline flush*), mantenendo un flusso continuo di istruzioni. Questo consente di sfruttare al massimo la sovrapposizione delle fasi di esecuzione e di avvicinarsi alle **prestazioni ideali**, con il completamento di una istruzione per ciclo di clock.\nAl contrario, i salti condizionati introducono **incertezza sul flusso di controllo**, che può causare stalli o svuotamenti della pipeline in caso di predizione errata, peggiorando le prestazioni.\nPertanto, una sequenza lineare e priva di salti condizionati è particolarmente favorevole all’efficienza di una CPU pipeline.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io",
+          "pipeline"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-data-hazards-esempi-e-contromisure-hardware-020",
+        "type": "open",
+        "question": "Spiega: Data hazards: esempi e contromisure hardware",
+        "answer": "I **data hazards** sono conflitti che si verificano in una CPU con **pipelining** quando un’istruzione dipende dai risultati di un’istruzione precedente non ancora completata.\nUn esempio tipico è il **Read After Write (RAW)**, in cui un’istruzione tenta di leggere un operando che deve essere scritto da un’istruzione precedente:\n\n```text\nADD R1, R2, R3\nSUB R4, R1, R5\n\n```\nLa seconda istruzione necessita del valore di `R1` prima che questo sia stato scritto.\nEsistono anche:\n\n- **Write After Read (WAR)**, quando una scrittura anticipa una lettura.\n- **Write After Write (WAW)**, quando due istruzioni scrivono sullo stesso registro in ordine errato.\n\nPer affrontare i data hazards intervenendo sull’**hardware**, si possono adottare diverse tecniche:\n\n- **Forwarding (o bypassing)**: il risultato di un’istruzione viene inoltrato direttamente allo stadio successivo della pipeline senza attendere la scrittura nel registro.\n- **Stall della pipeline**: l’hardware introduce cicli di attesa per ritardare l’istruzione dipendente.\n- **Rinomina dei registri**: elimina i conflitti WAR e WAW utilizzando registri fisici differenti.\n- **Esecuzione fuori ordine** (_out-of-order execution_): consente di eseguire istruzioni indipendenti anticipatamente.\n\nQueste soluzioni permettono di ridurre o eliminare l’impatto dei data hazards sulle prestazioni del processore.",
+        "tags": [
+          "pdf-domande-aperte",
+          "pipeline",
+          "registri"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-segnali-tra-datapath-e-unita-di-controllo-021",
+        "type": "open",
+        "question": "Spiega: Segnali tra datapath e unità di controllo",
+        "answer": "Il **datapath** e l’**unità di controllo** si scambiano principalmente due tipi di segnali, che consentono il corretto funzionamento della CPU.\nIl primo tipo è costituito dai **segnali di controllo**, generati dall’unità di controllo e diretti verso il datapath. Essi servono a **pilotare il comportamento dei componenti del datapath**, ad esempio selezionando le operazioni dell’ALU, abilitando la scrittura nei registri, scegliendo le sorgenti degli ingressi tramite i multiplexer e controllando l’accesso alla memoria.\nIl secondo tipo è costituito dai **segnali di stato**, inviati dal datapath all’unità di controllo. Questi segnali forniscono informazioni sullo stato dell’esecuzione, come l’esito di un confronto, il valore di flag (zero, negativo, overflow) o il completamento di determinate operazioni, permettendo all’unità di controllo di **decidere la sequenza corretta delle azioni successive**.\nIn sintesi, i segnali di controllo comandano il *cosa fare*, mentre i segnali di stato informano l’unità di controllo su *ciò che è avvenuto* nel datapath.",
+        "tags": [
+          "pdf-domande-aperte",
+          "datapath",
+          "numeri-codifica"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-impatto-di-64-registri-general-purpose-sul-forma-022",
+        "type": "open",
+        "question": "Spiega: Impatto di 64 registri general purpose sul formato delle istruzioni MIPS",
+        "answer": "Nell’architettura **MIPS** attuale i registri general purpose sono **32**, e ciascun registro è identificato tramite un campo di **5 bit** all’interno delle istruzioni (\\(2^5 = 32\\)).\nSe si volessero implementare **64 registri general purpose**, sarebbe necessario utilizzare **6 bit** per identificare ciascun registro (\\(2^6 = 64\\)). Di conseguenza, i campi delle istruzioni che specificano i registri (ad esempio **rs**, **rt**, **rd** nel formato R) dovrebbero essere **allargati di 1 bit** ciascuno.\nQuesto avrebbe come principale conseguenza una **modifica del formato delle istruzioni**: a parità di lunghezza dell’istruzione (32 bit), rimarrebbero **meno bit disponibili** per gli altri campi, come l’opcode o i campi funzionali, oppure sarebbe necessario **aumentare la lunghezza complessiva dell’istruzione**.\nIn sintesi, introdurre 64 registri migliorerebbe la disponibilità di operandi in registro, ma comporterebbe un **compromesso progettuale** tra lunghezza dell’istruzione, complessità del decoding e spazio per opcode e altri campi.",
+        "tags": [
+          "pdf-domande-aperte",
+          "mips",
+          "registri"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-page-table-sempre-residenti-in-memoria-vantaggi-023",
+        "type": "open",
+        "question": "Spiega: Page table sempre residenti in memoria: vantaggi e svantaggi",
+        "answer": "Mantenere le **page table** dei processi più utilizzati sempre in memoria, in una regione **non paginabile**, è una scelta progettuale che presenta sia benefici sia criticità.\nIl principale **vantaggio** è il miglioramento delle **prestazioni**: evitando il page fault delle page table, la traduzione degli indirizzi virtuali in fisici risulta più rapida e prevedibile. Questo riduce la latenza degli accessi in memoria, migliora l’efficacia della **TLB** e rende più efficiente il **context switch** tra processi frequentemente utilizzati.\nDal punto di vista dell’affidabilità, mantenere le page table residenti evita situazioni di **page fault annidati**, semplificando la gestione della memoria da parte del sistema operativo.\nLo **svantaggio** principale è l’aumento della **pressione sulla memoria fisica**: le page table occupano spazio che non può essere utilizzato per altri scopi e non può essere recuperato tramite paging. Questo riduce la flessibilità del sistema e può peggiorare le prestazioni globali in presenza di molti processi attivi o di memoria limitata. Inoltre, la scelta di quali page table mantenere residenti introduce una maggiore **complessità gestionale** per il sistema operativo.\nIn conclusione, mantenere sempre in memoria le page table dei processi più usati migliora prestazioni e prevedibilità, ma al costo di un maggiore consumo di memoria e di una minore flessibilità del sistema.",
+        "tags": [
+          "pdf-domande-aperte"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-write-through-e-write-back-nella-gestione-delle-024",
+        "type": "open",
+        "question": "Spiega: Write-through e write-back nella gestione delle scritture in cache",
+        "answer": "Nella gestione delle scritture in memoria cache si distinguono principalmente due approcci: **write-through** e **write-back**.\nNel **write-through**, ogni operazione di scrittura aggiorna **sia la cache sia la memoria principale**. Questo garantisce una **coerenza immediata** tra cache e memoria, semplificando il progetto del sistema e la gestione della coerenza, soprattutto in sistemi multiprocessore. Inoltre, in caso di rimpiazzo di una linea di cache, non è necessario effettuare scritture aggiuntive in memoria. Lo svantaggio principale è l’aumento del **traffico verso la memoria**, che può penalizzare le prestazioni.\nNel **write-back**, la scrittura aggiorna **solo la cache**, mentre la memoria principale viene aggiornata **solo quando la linea di cache viene rimpiazzata**. Questo riduce significativamente il traffico verso la memoria e migliora le **prestazioni**, soprattutto quando una stessa linea viene scritta più volte. Tuttavia, richiede una gestione più complessa, poiché è necessario mantenere un **bit di dirty** per sapere se una linea è stata modificata, e complica la coerenza della memoria.\nIn sintesi, il write-through privilegia **semplicità e coerenza immediata**, mentre il write-back privilegia **efficienza e prestazioni**, al costo di una maggiore complessità.",
+        "tags": [
+          "pdf-domande-aperte",
+          "cache"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-sostituzione-casuale-dei-blocchi-di-cache-motiva-025",
+        "type": "open",
+        "question": "Spiega: Sostituzione casuale dei blocchi di cache: motivazioni",
+        "answer": "La scelta di utilizzare una **politica di sostituzione casuale** (*random replacement*) per selezionare il blocco di cache da rimpiazzare è comune in molti processori per ragioni di **semplicità ed efficienza**.\nDal punto di vista **hardware**, una politica casuale è molto semplice da implementare e richiede una logica minima, evitando strutture complesse come quelle necessarie per politiche più sofisticate (ad esempio **LRU** o sue approssimazioni). Questo consente di ridurre **costi, area e consumo energetico**, aspetti particolarmente critici per cache di primo livello.\nDal punto di vista **prestazionale**, la sostituzione casuale offre risultati medi spesso **comparabili** a politiche più complesse, soprattutto per cache con elevato grado di associatività. Inoltre, evita alcuni **casi patologici** in cui politiche deterministiche possono portare a rimpiazzi sistematicamente sfavorevoli.\nIn sintesi, la sostituzione casuale rappresenta un buon **compromesso progettuale**: prestazioni adeguate nella maggior parte dei casi, con una complessità hardware molto contenuta.",
+        "tags": [
+          "pdf-domande-aperte",
+          "cache"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-modi-user-e-kernel-e-coesistenza-di-spazi-di-ind-026",
+        "type": "open",
+        "question": "Spiega: Modi user e kernel e coesistenza di spazi di indirizzamento",
+        "answer": "La presenza di **due modi di funzionamento del processore**, comunemente detti **user** e **kernel**, è necessaria per garantire la **coabitazione sicura di più spazi di indirizzamento** e la protezione del sistema.\nIn **modo user**, i programmi applicativi possono accedere solo al **proprio spazio di indirizzamento** e non possono eseguire istruzioni privilegiate né accedere direttamente alle risorse di sistema. Questo impedisce che un processo interferisca con la memoria o con i dati di altri processi.\nIn **modo kernel**, il sistema operativo dispone di **privilegi completi**: può accedere a tutti gli spazi di indirizzamento, gestire la memoria, aggiornare le page table e controllare l’hardware. Il passaggio dal modo user al modo kernel avviene in modo controllato tramite **system call**, interrupt o eccezioni.\nQuesta separazione garantisce che ogni processo operi nel proprio spazio di indirizzamento in modo isolato, mentre il kernel può **coordinare e proteggere** l’uso della memoria e delle risorse, assicurando sicurezza, stabilità e corretto funzionamento del sistema.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io",
+          "kernel",
+          "eccezioni"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-page-table-come-parte-dello-stato-di-un-processo-027",
+        "type": "open",
+        "question": "Spiega: Page table come parte dello stato di un processo",
+        "answer": "La **page table** è parte integrante dello **stato di un processo** perché descrive la **mappatura tra indirizzi virtuali e indirizzi fisici** valida esclusivamente per quel processo.\nOgni processo dispone di un **proprio spazio di indirizzamento virtuale**, e la page table contiene le informazioni necessarie affinché la CPU possa tradurre correttamente gli indirizzi generati dal processo durante la sua esecuzione. Senza la page table corretta, lo stesso indirizzo virtuale potrebbe riferirsi a dati errati o a memoria appartenente a un altro processo.\nDurante un **context switch**, oltre ai registri della CPU, è quindi necessario aggiornare anche il riferimento alla page table del nuovo processo attivo, poiché essa rappresenta una parte fondamentale del suo contesto di esecuzione.\nIn sintesi, la page table è parte dello stato del processo perché **determina il suo spazio di memoria visibile** e garantisce isolamento e correttezza nell’esecuzione.",
+        "tags": [
+          "pdf-domande-aperte"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-gerarchia-di-memoria-con-piu-livelli-di-cache-028",
+        "type": "open",
+        "question": "Spiega: Gerarchia di memoria con più livelli di cache",
+        "answer": "Una **gerarchia di memoria** con più livelli di **cache** è organizzata in modo da bilanciare **prestazioni, costo e capacità**, sfruttando il principio di **località** dei programmi.\nIl livello più vicino alla CPU è la **cache di primo livello (L1)**, caratterizzata da dimensioni ridotte e tempi di accesso molto bassi. In caso di **cache hit**, il dato viene fornito immediatamente alla CPU. In caso di **cache miss**, la richiesta viene inoltrata al livello successivo.\nLa **cache di secondo livello (L2)** e, se presente, la **cache di terzo livello (L3)** hanno dimensioni progressivamente maggiori e tempi di accesso più elevati. Ogni livello funge da **filtro** per quello successivo: un miss in L1 non implica necessariamente un accesso alla memoria principale se il dato è presente in L2 o L3.\nQuando un dato viene trovato in un livello inferiore, esso viene **copiato nei livelli superiori** secondo politiche di gestione prestabilite. Se il dato non è presente in nessuna cache, viene recuperato dalla **memoria principale**, con un costo temporale molto più elevato.\nIn questo modo, la gerarchia di cache consente di avvicinare alla CPU i dati più frequentemente utilizzati, riducendo il **tempo medio di accesso alla memoria** e migliorando le prestazioni complessive del sistema.",
+        "tags": [
+          "pdf-domande-aperte",
+          "cache"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-perche-il-write-through-non-e-adatto-ai-sistemi-029",
+        "type": "open",
+        "question": "Spiega: Perché il write-through non è adatto ai sistemi di memoria virtuale",
+        "answer": "Nei sistemi di **memoria virtuale**, l’approccio **write-through** non è ragionevole perché comporterebbe un **numero eccessivo di scritture** verso livelli di memoria molto più lenti, come la **memoria secondaria** (disco o SSD).\nCon il write-through, ogni operazione di scrittura aggiorna immediatamente il livello sottostante. Applicato alla memoria virtuale, ciò significherebbe propagare ogni scrittura dalla memoria principale fino al supporto di massa, introducendo una **latenza enorme** e un drastico peggioramento delle prestazioni. Inoltre, i dispositivi di memoria secondaria hanno **banda passante e tempi di accesso** molto inferiori rispetto alla RAM, rendendo questo approccio impraticabile.\nL’approccio tipicamente adottato nei sistemi di memoria virtuale è invece assimilabile al **write-back**: le modifiche vengono mantenute in memoria principale e una pagina viene scritta su disco **solo se necessario**, ad esempio quando viene rimpiazzata. Questo consente di ridurre il numero di accessi al disco e di sfruttare la **località temporale delle scritture**.\nIn sintesi, il write-through è inefficiente nei sistemi di memoria virtuale perché causerebbe un eccessivo traffico verso la memoria secondaria, mentre il write-back garantisce prestazioni e scalabilità molto migliori.",
+        "tags": [
+          "pdf-domande-aperte"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-write-through-e-write-back-nella-gestione-delle-030",
+        "type": "open",
+        "question": "Spiega: Write-through e write-back nella gestione delle scritture",
+        "answer": "Nella gestione delle scritture in una gerarchia di memoria si utilizzano principalmente due approcci: **write-through** e **write-back**.\nNel **write-through**, ogni operazione di scrittura aggiorna **simultaneamente la cache e la memoria di livello inferiore**. Il vantaggio principale è la **semplicità** e la **coerenza immediata** dei dati tra cache e memoria, che facilita la gestione del sistema (in particolare nei sistemi multiprocessore). Lo svantaggio è l’aumento del **traffico di scrittura** verso la memoria, con possibili penalizzazioni delle prestazioni.\nNel **write-back**, le scritture aggiornano **solo la cache**; la memoria di livello inferiore viene aggiornata **solo quando una linea modificata viene sostituita**. Questo approccio riduce il traffico verso la memoria e migliora le **prestazioni**, soprattutto quando una stessa linea viene scritta più volte. Di contro, richiede una gestione più complessa, tramite un **dirty bit**, e rende più articolata la coerenza dei dati.\nIn sintesi, il write-through privilegia **semplicità e coerenza**, mentre il write-back privilegia **efficienza e prestazioni**, al costo di una maggiore complessità.",
+        "tags": [
+          "pdf-domande-aperte",
+          "cache"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-bit-di-abilitazione-alla-scrittura-nelle-pagine-031",
+        "type": "open",
+        "question": "Spiega: Bit di abilitazione alla scrittura nelle pagine di memoria",
+        "answer": "L’uso di un **bit di abilitazione/disabilitazione alla scrittura** per ogni pagina di memoria è necessario per garantire **protezione, sicurezza e corretto funzionamento** del sistema.\nQuesto bit consente di distinguere le pagine **sola lettura** da quelle **scrivibili**. In questo modo è possibile proteggere aree di memoria che non devono essere modificate, come il **codice dei programmi**, le **librerie condivise** o le **strutture del sistema operativo**, evitando scritture accidentali o malevole.\nDal punto di vista del sistema operativo, il bit di scrittura permette inoltre di implementare meccanismi avanzati come il **copy-on-write**, in cui più processi condividono inizialmente una stessa pagina in sola lettura, che viene duplicata solo al primo tentativo di scrittura. Inoltre, una violazione del bit di scrittura genera una **eccezione**, consentendo al kernel di intercettare errori o accessi non autorizzati.\nIn sintesi, il bit di abilitazione alla scrittura per pagina è fondamentale per **isolamento dei processi**, protezione del codice e gestione efficiente della memoria virtuale.",
+        "tags": [
+          "pdf-domande-aperte",
+          "kernel",
+          "eccezioni"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-salti-condizionati-e-incondizionati-032",
+        "type": "open",
+        "question": "Spiega: Salti condizionati e incondizionati",
+        "answer": "I **salti** sono istruzioni che modificano il normale flusso sequenziale di esecuzione di un programma.\nUn **salto incondizionato** provoca sempre il trasferimento del controllo verso un nuovo indirizzo, indipendentemente da qualsiasi condizione. L’istruzione di salto viene quindi sempre eseguita e il **Program Counter** viene caricato con l’indirizzo di destinazione.\nUn **salto condizionato**, invece, provoca il trasferimento del controllo solo se una **condizione logica** risulta vera, tipicamente valutata in base a **flag** o al risultato di un confronto. Se la condizione non è soddisfatta, l’esecuzione prosegue con l’istruzione successiva.\nIn sintesi, i salti incondizionati modificano sempre il flusso di esecuzione, mentre quelli condizionati lo modificano solo in presenza di una specifica condizione.",
+        "tags": [
+          "pdf-domande-aperte"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-salti-assoluti-e-salti-relativi-033",
+        "type": "open",
+        "question": "Spiega: Salti assoluti e salti relativi",
+        "answer": "I **salti** sono istruzioni che modificano il flusso di esecuzione di un programma trasferendo il controllo a un’altra istruzione.\nUn **salto assoluto** specifica direttamente l’**indirizzo di destinazione** a cui il Program Counter deve essere impostato. L’indirizzo indicato nell’istruzione non dipende dalla posizione corrente del programma ed è quindi valido indipendentemente da dove l’istruzione si trovi in memoria.\nUn **salto relativo**, invece, specifica la destinazione come uno **spostamento (offset)** rispetto al valore corrente del Program Counter. L’indirizzo finale viene calcolato sommando tale offset al Program Counter, rendendo il salto **dipendente dalla posizione** dell’istruzione.\nIn sintesi, i salti assoluti utilizzano un indirizzo esplicito, mentre i salti relativi utilizzano uno spostamento rispetto alla posizione corrente, risultando più flessibili e adatti alla rilocazione del codice.",
+        "tags": [
+          "pdf-domande-aperte"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-differenza-tra-i-salti-mips32-j-e-jr-034",
+        "type": "open",
+        "question": "Spiega: Differenza tra i salti MIPS32 `j` e `jr`",
+        "answer": "Nell’architettura **MIPS32** esistono due principali istruzioni di **salto incondizionato**: `j` e `jr`, che differiscono per il modo in cui viene determinato l’indirizzo di destinazione.\nL’istruzione **`j`** utilizza il **formato J** e specifica la destinazione tramite un **campo indirizzo di 26 bit** contenuto nell’istruzione. L’indirizzo di salto viene ricostruito combinando i bit più significativi del **Program Counter** con il campo indirizzo e tenendo conto dell’allineamento a parola. Questo tipo di salto è quindi un **salto pseudo-assoluto**, limitato a una finestra di indirizzi.\nL’istruzione **`jr`** (*jump register*), invece, utilizza il **formato R** e preleva l’indirizzo di destinazione direttamente da un **registro**. In questo caso il Program Counter viene caricato con il contenuto del registro specificato, consentendo un salto verso **qualsiasi indirizzo** contenuto nel registro.\nIn sintesi, `j` è un salto incondizionato con indirizzo codificato nell’istruzione e limitato nella portata, mentre `jr` realizza un salto incondizionato **indiretto**, più flessibile, tipicamente usato per il **ritorno da una funzione**.",
+        "tags": [
+          "pdf-domande-aperte",
+          "mips",
+          "registri"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-campo-immediato-di-beq-e-ampiezza-del-salto-in-m-035",
+        "type": "open",
+        "question": "Spiega: Campo immediato di `beq` e ampiezza del salto in MIPS32",
+        "answer": "Nell’architettura **MIPS32**, l’istruzione **`beq`** utilizza un campo **immediato di 16 bit** per specificare la destinazione del salto, ma tale campo **non rappresenta direttamente un indirizzo di memoria**.\nIl valore immediato viene infatti interpretato come un **offset relativo** rispetto al **Program Counter** e viene prima **esteso di segno** a 32 bit, poi **moltiplicato per 4** (equivalentemente, shift a sinistra di 2 bit). Questo è possibile perché le istruzioni MIPS sono **allineate a parola**, quindi gli ultimi due bit dell’indirizzo sono sempre zero.\nDi conseguenza, i 16 bit dell’immediato permettono di rappresentare **2¹⁶ possibili valori di offset in parole**, che corrispondono a **2¹⁸ possibili indirizzi di byte**. Il salto condizionato può quindi raggiungere una finestra di **2¹⁸ locazioni di memoria** attorno all’istruzione corrente.\nIn sintesi, grazie all’allineamento a parola e allo shift di 2 bit, un campo immediato di 16 bit consente di indirizzare una regione di memoria più ampia di quanto suggerisca la sua dimensione apparente.",
+        "tags": [
+          "pdf-domande-aperte",
+          "mips"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-campo-address-dell-istruzione-j-e-ampiezza-del-s-036",
+        "type": "open",
+        "question": "Spiega: Campo address dell’istruzione `j` e ampiezza del salto in MIPS32",
+        "answer": "Nell’architettura **MIPS32**, l’istruzione di salto incondizionato **`j`** contiene un campo **address di 26 bit**, che **non rappresenta direttamente un indirizzo di byte**.\nPoiché le istruzioni MIPS sono **allineate a parola**, gli indirizzi delle istruzioni hanno sempre i **2 bit meno significativi uguali a zero**. Per questo motivo, il campo address viene **shiftato a sinistra di 2 bit**, ottenendo un valore effettivo di **28 bit**.\nL’indirizzo di salto finale viene poi costruito concatenando:\n\n- i **4 bit più significativi** del **Program Counter** dell’istruzione successiva.\n- i **28 bit** ottenuti dallo shift del campo address.\n\nIn questo modo, i 26 bit dell’istruzione consentono di identificare **una tra 2²⁸ locazioni di memoria** all’interno di una stessa regione di indirizzamento.\nIn sintesi, grazie all’allineamento a parola e allo shift di 2 bit, un campo di 26 bit permette di indirizzare una finestra di **2²⁸ byte**.",
+        "tags": [
+          "pdf-domande-aperte",
+          "mips",
+          "catena-programmativa"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-istruzioni-macchina-e-pseudoistruzioni-037",
+        "type": "open",
+        "question": "Spiega: Istruzioni macchina e pseudoistruzioni",
+        "answer": "Le **istruzioni macchina** sono istruzioni **effettivamente supportate dall’hardware** della CPU e fanno parte dell’insieme di istruzioni dell’architettura. Ogni istruzione macchina ha una codifica binaria precisa ed è direttamente eseguita dal processore.\nLe **pseudoistruzioni**, invece, sono istruzioni di **livello assembly** che **non corrispondono a una singola istruzione macchina**. Esse vengono riconosciute dall’**assembler**, che le traduce in una o più istruzioni macchina equivalenti.\nLe pseudoistruzioni hanno lo scopo di **semplificare la scrittura e la leggibilità** dei programmi assembly, rendendo il codice più chiaro e compatto dal punto di vista del programmatore, senza introdurre nuove funzionalità hardware.\nIn sintesi, le istruzioni macchina sono eseguite direttamente dalla CPU, mentre le pseudoistruzioni sono una **convenzione software** gestita dall’assembler.",
+        "tags": [
+          "pdf-domande-aperte"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-pipeline-stall-e-bubble-038",
+        "type": "open",
+        "question": "Spiega: Pipeline stall e “bubble”",
+        "answer": "Un **pipeline stall** si verifica in una CPU pipeline quando l’avanzamento delle istruzioni lungo la pipeline viene **temporaneamente arrestato** perché non sono soddisfatte le condizioni per proseguire l’esecuzione corretta (ad esempio per **hazard** di dati, di controllo o di struttura).\nDurante uno stall, uno o più stadi della pipeline restano inattivi per uno o più cicli di clock, mentre le istruzioni precedenti o successive attendono che la condizione di conflitto venga risolta. Dal punto di vista logico, in pipeline viene inserita una **istruzione fittizia** che non esegue alcuna operazione utile.\nPer questo motivo lo stall è comunemente chiamato **“bubble”**: come una bolla d’aria in un fluido, occupa uno stadio della pipeline senza produrre lavoro, avanzando lungo la pipeline e riducendo temporaneamente il throughput del processore.\nIn sintesi, una pipeline stall rappresenta un **vuoto operativo** introdotto per preservare la correttezza dell’esecuzione delle istruzioni.",
+        "tags": [
+          "pdf-domande-aperte",
+          "pipeline"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-branch-prediction-e-miglioramento-delle-prestazi-039",
+        "type": "open",
+        "question": "Spiega: Branch prediction e miglioramento delle prestazioni",
+        "answer": "La **branch prediction** è una tecnica utilizzata nelle CPU pipeline per **prevedere l’esito dei salti condizionati** (preso o non preso) prima che la condizione sia effettivamente valutata.\nIn presenza di un salto condizionato, senza predizione la CPU dovrebbe **attendere** la risoluzione della condizione, causando **stall o svuotamento della pipeline**. Con la branch prediction, invece, il processore **assume un esito probabile** del salto e continua a prelevare ed eseguire istruzioni lungo il percorso previsto.\nSe la previsione è **corretta**, la pipeline rimane piena e il throughput aumenta, migliorando significativamente la **performance**. Se la previsione è **errata**, le istruzioni speculative vengono scartate e la pipeline viene svuotata, introducendo una penalità temporale.\nIn sintesi, la branch prediction migliora le prestazioni perché **riduce l’impatto dei salti condizionati** sul flusso della pipeline, aumentando il numero di istruzioni completate per unità di tempo.",
+        "tags": [
+          "pdf-domande-aperte",
+          "pipeline"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-problema-dell-overflow-040",
+        "type": "open",
+        "question": "Spiega: Problema dell’overflow",
+        "answer": "L’**overflow** si verifica quando il risultato di un’operazione aritmetica **eccede l’intervallo di valori rappresentabili** con il numero di bit disponibili per un dato tipo di dato o registro.\nIn una CPU, l’overflow è tipicamente associato alle **operazioni aritmetiche su interi** con rappresentazione in **complemento a due**. Ad esempio, sommando due numeri positivi si può ottenere un risultato che, per mancanza di bit, viene interpretato come negativo. In questo caso il risultato memorizzato non rappresenta il valore matematicamente corretto.\nDal punto di vista hardware, l’overflow viene rilevato confrontando il **segno degli operandi** con il **segno del risultato** e può generare un **flag di overflow** o un’**eccezione**, a seconda dell’architettura e dell’istruzione utilizzata.\nIn sintesi, l’overflow indica una **perdita di correttezza del risultato** dovuta ai limiti di rappresentazione dei dati e deve essere gestito esplicitamente dal software o dall’hardware per evitare errori di calcolo.",
+        "tags": [
+          "pdf-domande-aperte",
+          "registri",
+          "eccezioni",
+          "numeri-codifica"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-codifiche-per-la-rappresentazione-di-numeri-inte-041",
+        "type": "open",
+        "question": "Spiega: Codifiche per la rappresentazione di numeri interi positivi e negativi",
+        "answer": "Per rappresentare numeri interi **positivi e negativi** in un calcolatore sono state introdotte diverse **codifiche binarie**, ciascuna con caratteristiche e implicazioni diverse.\nLa **rappresentazione modulo e segno** utilizza un bit (il più significativo) per indicare il **segno** del numero, mentre i restanti bit rappresentano il **valore assoluto**. È una codifica concettualmente semplice, ma presenta svantaggi pratici, come l’esistenza di due rappresentazioni dello zero (+0 e −0) e una gestione più complessa delle operazioni aritmetiche.\nLa **rappresentazione in complemento a uno** ottiene i numeri negativi invertendo tutti i bit della rappresentazione positiva. Anche in questo caso esistono due zeri distinti e le operazioni aritmetiche richiedono trattamenti particolari del riporto finale.\nLa **rappresentazione in complemento a due** è la più utilizzata nelle architetture moderne. Un numero negativo si ottiene invertendo i bit del numero positivo e aggiungendo uno. Questa codifica elimina il problema del doppio zero e consente di utilizzare gli **stessi circuiti aritmetici** per numeri positivi e negativi, semplificando l’hardware.\nIn sintesi, sebbene esistano più codifiche possibili, il **complemento a due** è preferito perché garantisce **semplicità, efficienza e correttezza** nelle operazioni aritmetiche.",
+        "tags": [
+          "pdf-domande-aperte",
+          "numeri-codifica"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-ottenere-il-complemento-a-due-di-x-042",
+        "type": "open",
+        "question": "Spiega: Ottenere il complemento a due di −x",
+        "answer": "Dato un codice binario di **n bit** che rappresenta un numero **x**, con valore assoluto compreso tra.\n\\(0\\) e \\(2^{\\,n-1}-1\\), il **codice in complemento a due** che rappresenta il numero **−x** si ottiene con la seguente procedura:\n\n1. **Invertire tutti i bit** del codice che rappresenta \\(x\\) (operazione di complemento a uno).\n2. **Aggiungere 1** al risultato ottenuto, considerando l’aritmetica su \\(n\\) bit.\nIl codice risultante rappresenta il valore **−x** in complemento a due.\nQuesta procedura è valida perché, nel complemento a due, il numero negativo è definito come l’opposto additivo del numero positivo modulo \\(2^n\\), e consente di utilizzare gli stessi circuiti aritmetici per la somma di numeri positivi e negativi.",
+        "tags": [
+          "pdf-domande-aperte",
+          "numeri-codifica"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-spiega-prezzo-da-pagare-per-l-ampio-intervallo-dei-nume-043",
+        "type": "open",
+        "question": "Spiega: Prezzo da pagare per l’ampio intervallo dei numeri in virgola mobile",
+        "answer": "I numeri in **virgola mobile** consentono di rappresentare valori in un **intervallo molto più ampio** rispetto alla virgola fissa, ma questo avviene a un preciso **prezzo**.\nIl principale costo è la **perdita di precisione**: a differenza della virgola fissa, non tutti i numeri reali possono essere rappresentati esattamente e la precisione varia a seconda dell’ordine di grandezza del numero. Le operazioni aritmetiche introducono quindi **errori di approssimazione e arrotondamento**.\nUn ulteriore svantaggio è la maggiore **complessità hardware e software**: la gestione della virgola mobile richiede circuiti più complessi e operazioni più costose in termini di tempo rispetto all’aritmetica in virgola fissa.\nInoltre, i calcoli in virgola mobile non sono sempre **associativi o distributivi**, rendendo i risultati dipendenti dall’ordine delle operazioni.\nIn sintesi, l’ampio intervallo di rappresentazione della virgola mobile si ottiene sacrificando **precisione, semplicità e prevedibilità** dei calcoli.",
+        "tags": [
+          "pdf-domande-aperte",
+          "numeri-codifica"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-descrivano-i-vantaggi-e-gli-svantaggi-di-avere-cache-044",
+        "type": "open",
+        "question": "Si descrivano i vantaggi e gli svantaggi di avere cache di primo livello separate per istruzioni e dati in una architettura di CPU con pipelining.",
+        "answer": "Avere cache di primo livello separate per **istruzioni** e **dati** (architettura tipo Harvard) permette di effettuare **fetch dell’istruzione** e **accesso ai dati** in parallelo, riducendo i conflitti e migliorando il throughput della pipeline.\n\n**Vantaggi:**\n\n- permette accesso simultaneo a istruzioni e dati nello stesso ciclo.\n- riduce hazard strutturali (meno contese tra IF e MEM).\n- migliora prestazioni soprattutto in architetture pipeline.\n\n**Svantaggi:**\n\n- maggiore complessità hardware.\n- maggiore consumo di area e potenza.\n- minore flessibilità: se una cache è poco usata, la capacità non può essere sfruttata dall’altra.",
+        "tags": [
+          "pdf-domande-aperte",
+          "cache",
+          "pipeline"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-spieghi-per-quali-aspetti-la-tecnica-di-ingresso-usc-045",
+        "type": "open",
+        "question": "Si spieghi per quali aspetti la tecnica di ingresso/uscita chiamata accesso diretto alla memoria (DMA) è migliorativa rispetto alle tecniche di controllo di programma ed interruzione di programma.",
+        "answer": "Il **DMA** permette di trasferire dati tra periferica e memoria principale **senza coinvolgere la CPU** per ogni singolo byte/parola.\nRispetto al **controllo di programma (polling)**, il DMA evita che la CPU rimanga occupata a controllare continuamente lo stato della periferica.\nRispetto alle **interruzioni**, il DMA evita che la CPU debba gestire una grande quantità di interrupt (uno per ogni dato trasferito).\n\n**Vantaggi principali del DMA:**\n\n- riduce drasticamente l’overhead della CPU.\n- aumenta la banda passante disponibile per trasferimenti massivi.\n- permette alla CPU di eseguire altre istruzioni mentre avviene l’I/O.\n- migliora efficienza e prestazioni complessive del sistema.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-descrivano-i-vantaggi-e-gli-svantaggi-di-avere-piu-g-046",
+        "type": "open",
+        "question": "Si descrivano i vantaggi e gli svantaggi di avere più gestori delle eccezioni, a indirizzi predeterminati, dedicati a specifiche classi di eccezioni o interrupt.",
+        "answer": "Avere più gestori di eccezioni dedicati significa avere una **tabella vettori** in cui ogni tipo di eccezione/interrupt porta direttamente al proprio handler.\n\n**Vantaggi:**\n\n- gestione più veloce (salto diretto al gestore corretto).\n- codice più modulare e separato per tipologia di evento.\n- migliore efficienza in caso di eventi frequenti.\n\n**Svantaggi:**\n\n- maggiore complessità hardware e software.\n- spazio dedicato per tabella vettori e handler.\n- più logica di gestione e mantenimento nel sistema operativo.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io",
+          "eccezioni"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-descrivano-i-vantaggi-e-gli-svantaggi-di-avere-una-c-047",
+        "type": "open",
+        "question": "Si descrivano i vantaggi e gli svantaggi di avere una cache di primo livello molto grande, ad esempio di alcuni megabyte.",
+        "answer": "Una cache L1 molto grande riduce il numero di cache miss, ma peggiora la velocità di accesso.\n\n**Vantaggi:**\n\n- riduzione dei miss rate.\n- meno accessi a livelli inferiori (L2/L3/RAM).\n- miglioramento delle prestazioni per programmi con working set ampio.\n\n**Svantaggi:**\n\n- aumento della latenza di accesso (cache più grande = più lenta).\n- maggiore consumo energetico.\n- maggiore costo e area di silicio.\n- maggiore complessità della logica di gestione.",
+        "tags": [
+          "pdf-domande-aperte",
+          "cache"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-descrivano-gli-approcci-chiamati-write-through-e-wri-048",
+        "type": "open",
+        "question": "Si descrivano gli approcci chiamati write-through e write-back per la gestione delle scritture in memoria, chiarendo i vantaggi che ciascun approccio fornisce.",
+        "answer": "Nella gestione delle scritture in cache esistono due politiche principali: **write-through** e **write-back**.\n### Write-through.\nOgni scrittura aggiorna **sia la cache sia la memoria principale**.\n\n**Vantaggi:**\n\n- semplicità di implementazione.\n- memoria sempre aggiornata (coerenza immediata).\n- non serve dirty bit.\n\n**Svantaggi:**\n\n- molto traffico di scrittura verso la memoria.\n- peggioramento prestazioni per molte scritture.\n\n### Write-back.\nLa scrittura aggiorna **solo la cache**; la memoria viene aggiornata solo quando la linea viene sostituita.\n\n**Vantaggi:**\n\n- meno traffico verso la memoria.\n- prestazioni migliori (specialmente con molte scritture sulla stessa linea).\n\n**Svantaggi:**\n\n- maggiore complessità.\n- serve un dirty bit.\n- gestione della coerenza più difficile.",
+        "tags": [
+          "pdf-domande-aperte",
+          "cache"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-motivi-la-scelta-comune-in-molti-processori-di-selez-049",
+        "type": "open",
+        "question": "Si motivi la scelta, comune in molti processori, di selezionare il blocco di cache da sostituire in modo casuale.",
+        "answer": "La sostituzione casuale viene usata perché è semplice da implementare e richiede poca logica hardware.\n\n**Motivi principali:**\n\n- implementazione economica (non serve LRU).\n- prestazioni medie spesso buone.\n- evita casi patologici di politiche deterministiche.",
+        "tags": [
+          "pdf-domande-aperte",
+          "cache"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-descriva-il-funzionamento-di-una-gerarchia-di-memori-050",
+        "type": "open",
+        "question": "Si descriva il funzionamento di una gerarchia di memoria che preveda più livelli di cache.",
+        "answer": "In una gerarchia di cache, la CPU accede prima alla cache più vicina (**L1**). Se il dato non è presente (miss), la richiesta passa a **L2**, poi eventualmente a **L3**, e infine alla memoria principale.\n\n**Caratteristiche:**\n\n- L1: molto veloce ma piccola.\n- L2: più grande ma più lenta.\n- L3: ancora più grande e più lenta (spesso condivisa).\n\nQuesta gerarchia riduce il tempo medio di accesso alla memoria perché la maggior parte degli accessi trova i dati nei livelli superiori.",
+        "tags": [
+          "pdf-domande-aperte",
+          "cache"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-perche-write-through-non-e-adatto-alla-memoria-virtuale-051",
+        "type": "open",
+        "question": "Perché write-through non è adatto alla memoria virtuale?",
+        "answer": "Nei sistemi con memoria virtuale, il write-through non è adatto perché propagherebbe ogni scrittura verso livelli molto più lenti (fino alla memoria secondaria).\nQuesto genererebbe un enorme traffico di scrittura e prestazioni pessime.\nPer questo motivo nei sistemi di memoria virtuale si preferisce un comportamento simile al **write-back**, dove le pagine vengono scritte su disco solo quando necessario.",
+        "tags": [
+          "pdf-domande-aperte"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-motivi-l-importanza-pratica-di-una-rete-combinatoria-052",
+        "type": "open",
+        "question": "Si motivi l'importanza pratica di una rete combinatoria a 2 livelli.",
+        "answer": "Una rete combinatoria a **2 livelli** (tipicamente una forma **SOP**: somma di prodotti, oppure **POS**: prodotto di somme) è molto importante perché consente di implementare una funzione booleana in modo **semplice, standard e sistematico**.\nIn pratica è rilevante perché:\n\n- permette una **realizzazione diretta** con porte logiche elementari (AND/OR/NOT).\n- è una forma adatta alla **minimizzazione** tramite mappe di Karnaugh o algebra di Boole.\n- è la base per la sintesi automatica (EDA) e per la progettazione di circuiti digitali.\n- riduce la complessità di progettazione rispetto a reti multi-livello non strutturate.\n\nIn generale, una rete a 2 livelli permette di ottenere circuiti più prevedibili e più facili da analizzare e ottimizzare.",
+        "tags": [
+          "pdf-domande-aperte",
+          "circuiti"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-in-quale-fase-del-ciclo-di-esecuzione-di-un-istruzione-053",
+        "type": "open",
+        "question": "In quale fase del ciclo di esecuzione di un'istruzione MIPS è rilevata un'eccezione di tipo \"istruzione non valida\"? Quali azioni hardware sono realizzate da MIPS per la sua gestione?",
+        "answer": "Un’eccezione di tipo **istruzione non valida** (illegal instruction) viene rilevata durante la fase di **decodifica** dell’istruzione, cioè quando l’unità di controllo analizza l’opcode e riconosce che non appartiene all’ISA.\nQuando viene rilevata, l’hardware MIPS esegue tipicamente queste operazioni:\n\n- salva il valore del **PC** in un registro dedicato (es. EPC) per poter riprendere l’esecuzione.\n- salva nel registro Cause (o equivalente) il **tipo di eccezione**.\n- passa alla **modalità kernel** (privilegiata).\n- carica nel PC l’indirizzo del **gestore di eccezioni** (exception handler) tramite la tabella vettori.\n- disabilita temporaneamente o maschera altri interrupt se necessario.\n\nIn questo modo il sistema operativo può gestire l’evento (terminare il programma, segnalare errore, ecc.).",
+        "tags": [
+          "pdf-domande-aperte",
+          "io",
+          "mips",
+          "registri",
+          "kernel",
+          "eccezioni"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-descrivano-gli-ingressi-della-rete-control-unit-nel-054",
+        "type": "open",
+        "question": "Si descrivano gli ingressi della rete Control Unit nel datapath multi-ciclo MIPS32.",
+        "answer": "Nel datapath **multi-ciclo** MIPS32, la **Control Unit** genera segnali di controllo in base a informazioni che riceve dal datapath.\nI principali ingressi della Control Unit sono:\n\n- l’**opcode** dell’istruzione (campo [31..26]).\n- il campo **funct** (per istruzioni R-type, campo [5..0]).\n- eventuali segnali di stato provenienti dall’ALU (es. **Zero** per branch).\n- lo stato interno del controllo (dato che il multi-ciclo lavora a **stati sequenziali**: fetch, decode, execute, mem, write-back).\n\nQuesti ingressi servono per determinare:\n\n- quale operazione deve svolgere l’ALU.\n- quali registri/mux abilitare.\n- se leggere/scrivere memoria.\n- se aggiornare PC e con quale valore.",
+        "tags": [
+          "pdf-domande-aperte",
+          "mips",
+          "datapath",
+          "pipeline"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-descriva-il-ruolo-della-tabella-dei-simboli-nell-att-055",
+        "type": "open",
+        "question": "Si descriva il ruolo della tabella dei simboli nell'attività svolta dalle componenti della catena programmativa che porta da un programma sorgente ad un eseguibile caricato in memoria.",
+        "answer": "La **tabella dei simboli** contiene associazioni tra **nomi simbolici** (variabili, funzioni, label) e le loro informazioni utili (indirizzi, sezioni, tipo, dimensione, visibilità).\nIl suo ruolo è fondamentale in più fasi:\n\n- **Compilatore**: registra simboli di variabili e funzioni e genera riferimenti simbolici nel codice intermedio/assembly.\n- **Assemblatore**: associa le **etichette** (label) agli indirizzi effettivi e produce una symbol table nel file oggetto.\n- **Linker**: usa le tabelle dei simboli per risolvere **simboli esterni** (funzioni/variabili definite in altri moduli o librerie) e per rilocare correttamente il codice.\n- **Loader**: carica in memoria le sezioni dell’eseguibile; in caso di linking dinamico può risolvere ulteriori simboli.\n\nSenza la tabella dei simboli non sarebbe possibile collegare correttamente moduli separati e librerie.",
+        "tags": [
+          "pdf-domande-aperte",
+          "catena-programmativa"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-descriva-come-svolgere-la-somma-tra-i-due-numeri-esa-056",
+        "type": "open",
+        "question": "Si descriva come svolgere la somma tra i due numeri esadecimali seguenti: 0x003A e 0x06F8.",
+        "answer": "Per sommare due numeri esadecimali si effettua una somma colonna per colonna in base 16.\nScrivo:\n\n- 0x003A.\n- 0x06F8.\n\nSommo:\n\n- A + 8 = 0x12 → scrivo 2 e porto 1.\n- 3 + F + 1 = 3 + 15 + 1 = 19 = 0x13 → scrivo 3 e porto 1.\n- 0 + 6 + 1 = 7 → scrivo 7.\n- 0 + 0 = 0.\n\nQuindi:\n\n$$\n0x003A + 0x06F8 = 0x0732\n\n$$",
+        "tags": [
+          "pdf-domande-aperte"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-spieghi-il-significato-della-frase-al-termine-di-un-057",
+        "type": "open",
+        "question": "Si spieghi il significato della frase \"al termine di un trasferimento ad interruzione di programma viene ripristinato lo stato della computazione interrotta\".",
+        "answer": "Questa frase significa che, quando arriva un **interrupt**, la CPU interrompe temporaneamente il programma in esecuzione e passa alla routine di servizio (ISR).\nPer poter riprendere correttamente il programma dopo l’interrupt, è necessario:\n\n- salvare il **Program Counter** (indirizzo dell’istruzione successiva).\n- salvare i registri e lo stato necessari (contesto).\n\nTerminata la ISR, il sistema:\n\n- ripristina i registri salvati.\n- ripristina il PC.\n- torna al programma interrotto.\n\nQuindi l’esecuzione riprende esattamente dal punto in cui era stata sospesa, come se l’interrupt non fosse mai avvenuto.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-in-isa-mips32-esistono-e-se-si-quali-registri-che-conte-058",
+        "type": "open",
+        "question": "In ISA MIPS32 esistono, e se sì quali, registri che contengono un valore non modificabile?",
+        "answer": "Sì. In MIPS32 esiste un registro general purpose con valore non modificabile:\n\n- **$0 (zero register)**: contiene sempre il valore **0**.\n\nOgni scrittura su $0 viene ignorata dall’hardware.\nQuesto registro è utile perché:\n\n- permette di ottenere costanti 0 senza usare memoria.\n- semplifica istruzioni (es. addi, move, confronto con 0).\n- rende più semplice l’hardware e l’assembly.",
+        "tags": [
+          "pdf-domande-aperte",
+          "mips",
+          "registri"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-descrivano-i-problemi-collegati-con-la-scrittura-di-059",
+        "type": "open",
+        "question": "Si descrivano i problemi collegati con la scrittura di un risultato in una variabile in memoria quando l’architettura hardware preveda almeno un livello di cache e le più frequenti soluzioni.",
+        "answer": "Quando la CPU scrive un valore in memoria e c’è una cache, possono nascere problemi di **coerenza** e **allineamento tra cache e memoria principale**.\nI principali problemi sono:\n\n- la memoria principale può non essere aggiornata subito (write-back).\n- altri dispositivi o CPU potrebbero leggere un valore vecchio.\n- in sistemi multiprocessore possono esistere copie diverse dello stesso dato in cache diverse.\n\nLe soluzioni più frequenti sono:\n\n- **Write-through**: la scrittura aggiorna subito anche la memoria → più coerenza ma più traffico.\n- **Write-back**: aggiorna solo cache e scrive in memoria al rimpiazzo → più performance ma serve dirty bit.\n- **Protocolli di coerenza** (es. MESI): mantengono coerenti cache diverse in multiprocessore.\n- **Flush / Invalidate**: invalidazione o scrittura forzata di linee per sincronizzare.\n\nQueste tecniche garantiscono che il valore scritto sia coerente e correttamente visibile a chi accede alla memoria.",
+        "tags": [
+          "pdf-domande-aperte",
+          "cache"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      },
+      {
+        "id": "domande-aperte-pdf-si-descriva-brevemente-quali-bit-del-registro-di-stato-060",
+        "type": "open",
+        "question": "Si descriva brevemente quali bit del registro di stato di una periferica siano usati in un trasferimento con accesso diretto alla memoria (DMA) e si indichi la loro funzione.",
+        "answer": "In un trasferimento DMA, nel registro di stato di una periferica sono tipicamente usati bit che indicano:\n\n- **Ready / Busy**: indica se la periferica è pronta o se sta trasferendo dati.\n- **DMA Enable**: abilita la modalità DMA (permette alla periferica di usare il controller DMA).\n- **Interrupt Enable**: abilita la generazione di un interrupt a fine trasferimento.\n- **Transfer Complete**: segnala che il trasferimento DMA è terminato.\n- **Error Flag**: segnala errori di trasferimento (timeout, overflow, periferica non disponibile).\n\nQuesti bit permettono alla CPU e/o al controller DMA di coordinare l’avvio, l’esecuzione e la fine del trasferimento.",
+        "tags": [
+          "pdf-domande-aperte",
+          "io",
+          "registri",
+          "numeri-codifica"
+        ],
+        "source": "C:/Users/User/Desktop/Domande Aperte.pdf"
+      }
+    ]
+  }
+}

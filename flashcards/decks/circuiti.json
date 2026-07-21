@@ -1,0 +1,1338 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-circuiti",
+    "name": "Architettura - Circuiti digitali",
+    "description": "Flashcard ARCHI generate dalla KB per Circuiti digitali.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "circuiti"
+    ],
+    "cards": [
+      {
+        "id": "circuiti-fc-0107",
+        "type": "closed",
+        "question": "Una rete combinatoria e' una rete in cui le uscite dipendono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "solo dagli ingressi attuali"
+          },
+          {
+            "id": "b",
+            "text": "dagli ingressi attuali e dallo stato precedente"
+          },
+          {
+            "id": "c",
+            "text": "solo dalla memoria"
+          },
+          {
+            "id": "d",
+            "text": "dal clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: solo dagli ingressi attuali.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0108",
+        "type": "closed",
+        "question": "Una rete sequenziale dipende anche da:",
+        "options": [
+          {
+            "id": "a",
+            "text": "solo ingressi attuali"
+          },
+          {
+            "id": "b",
+            "text": "valori pregressi memorizzati"
+          },
+          {
+            "id": "c",
+            "text": "solo porte AND"
+          },
+          {
+            "id": "d",
+            "text": "solo segnali alti"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: valori pregressi memorizzati.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0109",
+        "type": "closed",
+        "question": "Quali sono le porte fondamentali?",
+        "options": [
+          {
+            "id": "a",
+            "text": "AND, OR, NOT"
+          },
+          {
+            "id": "b",
+            "text": "NAND, NOR, XOR"
+          },
+          {
+            "id": "c",
+            "text": "Decoder, mux, PLA"
+          },
+          {
+            "id": "d",
+            "text": "ALU, registri, memoria"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: AND, OR, NOT.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0110",
+        "type": "closed",
+        "question": "La porta XOR produce 1 quando:",
+        "options": [
+          {
+            "id": "a",
+            "text": "gli ingressi sono uguali"
+          },
+          {
+            "id": "b",
+            "text": "gli ingressi sono diversi"
+          },
+          {
+            "id": "c",
+            "text": "entrambi sono 0"
+          },
+          {
+            "id": "d",
+            "text": "entrambi sono 1"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: gli ingressi sono diversi.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0111",
+        "type": "closed",
+        "question": "Le porte universali indicate nella lezione sono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "AND e OR"
+          },
+          {
+            "id": "b",
+            "text": "NAND e NOR"
+          },
+          {
+            "id": "c",
+            "text": "XOR e NOT"
+          },
+          {
+            "id": "d",
+            "text": "decoder e mux"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: NAND e NOR.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0112",
+        "type": "closed",
+        "question": "Un decoder con `n` ingressi ha:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`n` uscite"
+          },
+          {
+            "id": "b",
+            "text": "`2^n` uscite"
+          },
+          {
+            "id": "c",
+            "text": "`log2(n)` uscite"
+          },
+          {
+            "id": "d",
+            "text": "1 uscita"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `2^n` uscite.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0113",
+        "type": "closed",
+        "question": "Un decoder 3-to-8 con input `101` attiva:",
+        "options": [
+          {
+            "id": "a",
+            "text": "Out_1"
+          },
+          {
+            "id": "b",
+            "text": "Out_3"
+          },
+          {
+            "id": "c",
+            "text": "Out_5"
+          },
+          {
+            "id": "d",
+            "text": "Out_7"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: Out_5.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0114",
+        "type": "closed",
+        "question": "Un multiplexer con `2^n` ingressi principali ha:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`n` selettori"
+          },
+          {
+            "id": "b",
+            "text": "`2^n` selettori"
+          },
+          {
+            "id": "c",
+            "text": "nessun selettore"
+          },
+          {
+            "id": "d",
+            "text": "una uscita per ingresso"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `n` selettori.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0115",
+        "type": "closed",
+        "question": "Un multiplexer e' anche detto:",
+        "options": [
+          {
+            "id": "a",
+            "text": "decoder"
+          },
+          {
+            "id": "b",
+            "text": "selettore"
+          },
+          {
+            "id": "c",
+            "text": "registro"
+          },
+          {
+            "id": "d",
+            "text": "inverter"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: selettore.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0116",
+        "type": "closed",
+        "question": "In un mux 2-to-1 con `C = A*S' + B*S`, se `S=0` allora:",
+        "options": [
+          {
+            "id": "a",
+            "text": "C = A"
+          },
+          {
+            "id": "b",
+            "text": "C = B"
+          },
+          {
+            "id": "c",
+            "text": "C = 0"
+          },
+          {
+            "id": "d",
+            "text": "C = 1"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: C = A.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0117",
+        "type": "closed",
+        "question": "Una somma di prodotti e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "OR di termini AND"
+          },
+          {
+            "id": "b",
+            "text": "AND di termini OR"
+          },
+          {
+            "id": "c",
+            "text": "XOR di decoder"
+          },
+          {
+            "id": "d",
+            "text": "NOT di un mux"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: OR di termini AND.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0118",
+        "type": "closed",
+        "question": "Nella somma di prodotti, quali righe della tabella di verita si considerano?",
+        "options": [
+          {
+            "id": "a",
+            "text": "righe con uscita 0"
+          },
+          {
+            "id": "b",
+            "text": "righe con uscita 1"
+          },
+          {
+            "id": "c",
+            "text": "solo la prima riga"
+          },
+          {
+            "id": "d",
+            "text": "solo le righe con tutti gli input a 1"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: righe con uscita 1.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0119",
+        "type": "closed",
+        "question": "Un register file che legge due valori e ne scrive uno ha quante uscite dati?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1"
+          },
+          {
+            "id": "b",
+            "text": "2"
+          },
+          {
+            "id": "c",
+            "text": "3"
+          },
+          {
+            "id": "d",
+            "text": "5"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 2.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0120",
+        "type": "closed",
+        "question": "Nel register file dell'esercitazione, se `Write = 0`:",
+        "options": [
+          {
+            "id": "a",
+            "text": "non viene scritto alcun registro"
+          },
+          {
+            "id": "b",
+            "text": "viene sempre scritto `$0`"
+          },
+          {
+            "id": "c",
+            "text": "viene scritto il registro indicato da `Write Register`"
+          },
+          {
+            "id": "d",
+            "text": "vengono cancellati i registri letti"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: non viene scritto alcun registro.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0121",
+        "type": "closed",
+        "question": "Nel register file, il segnale `Write` serve a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "abilitare/disabilitare la scrittura"
+          },
+          {
+            "id": "b",
+            "text": "scegliere l'ALU operation"
+          },
+          {
+            "id": "c",
+            "text": "indicare il registro da leggere 1"
+          },
+          {
+            "id": "d",
+            "text": "indicare la frequenza del clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: abilitare/disabilitare la scrittura.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0122",
+        "type": "closed",
+        "question": "Un segnale di clock e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "onda sinusoidale con periodo costante"
+          },
+          {
+            "id": "b",
+            "text": "onda quadra con periodo non costante"
+          },
+          {
+            "id": "c",
+            "text": "onda sinusoidale con periodo non costante"
+          },
+          {
+            "id": "d",
+            "text": "onda quadra con periodo predeterminato e costante"
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": "Risposta corretta: onda quadra con periodo predeterminato e costante.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0123",
+        "type": "closed",
+        "question": "Cosa viene misurato in Hertz?",
+        "options": [
+          {
+            "id": "a",
+            "text": "periodo del clock"
+          },
+          {
+            "id": "b",
+            "text": "tempo tra due picchi"
+          },
+          {
+            "id": "c",
+            "text": "valore massimo del segnale"
+          },
+          {
+            "id": "d",
+            "text": "frequenza del clock"
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": "Risposta corretta: frequenza del clock.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0124",
+        "type": "closed",
+        "question": "Un clock con periodo `0,02 microsecondi` ha frequenza:",
+        "options": [
+          {
+            "id": "a",
+            "text": "5 MHz"
+          },
+          {
+            "id": "b",
+            "text": "50 MHz"
+          },
+          {
+            "id": "c",
+            "text": "100 MHz"
+          },
+          {
+            "id": "d",
+            "text": "500 MHz"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 50 MHz.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0125",
+        "type": "closed",
+        "question": "Un clock con periodo `10 ns` ha frequenza:",
+        "options": [
+          {
+            "id": "a",
+            "text": "10 MHz"
+          },
+          {
+            "id": "b",
+            "text": "50 MHz"
+          },
+          {
+            "id": "c",
+            "text": "100 MHz"
+          },
+          {
+            "id": "d",
+            "text": "1000 MHz"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 100 MHz.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0126",
+        "type": "closed",
+        "question": "Nel coin locker, se lo stato e' `Locked` e l'input e' `Coin`, lo stato successivo e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "Locked"
+          },
+          {
+            "id": "b",
+            "text": "Unlocked"
+          },
+          {
+            "id": "c",
+            "text": "Reset"
+          },
+          {
+            "id": "d",
+            "text": "Coin"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: Unlocked.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0127",
+        "type": "closed",
+        "question": "Nel coin locker, se lo stato e' `Unlocked` e l'input e' `Push`, lo stato successivo e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "Locked"
+          },
+          {
+            "id": "b",
+            "text": "Unlocked"
+          },
+          {
+            "id": "c",
+            "text": "Push"
+          },
+          {
+            "id": "d",
+            "text": "Coin"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Locked.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0128",
+        "type": "closed",
+        "question": "Nel controllo motore dell'esercizio 14, se `A=1` e `S=1`:",
+        "options": [
+          {
+            "id": "a",
+            "text": "prevale A e il motore si accende"
+          },
+          {
+            "id": "b",
+            "text": "prevale S e il motore si spegne/resta spento"
+          },
+          {
+            "id": "c",
+            "text": "lo stato e' indefinito"
+          },
+          {
+            "id": "d",
+            "text": "il clock si ferma"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: prevale S e il motore si spegne/resta spento.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0129",
+        "type": "closed",
+        "question": "Nella cassaforte dell'esercizio 15, la combinazione corretta e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`2 -> 5 -> 6`"
+          },
+          {
+            "id": "b",
+            "text": "`2 -> 6 -> 5`"
+          },
+          {
+            "id": "c",
+            "text": "`6 -> 2 -> 5`"
+          },
+          {
+            "id": "d",
+            "text": "`5 -> 6 -> 2`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `2 -> 6 -> 5`.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0130",
+        "type": "closed",
+        "question": "In un minterm, se una variabile vale 0 nella tabella, nella funzione si scrive:",
+        "options": [
+          {
+            "id": "a",
+            "text": "negata"
+          },
+          {
+            "id": "b",
+            "text": "diretta"
+          },
+          {
+            "id": "c",
+            "text": "sempre esclusa"
+          },
+          {
+            "id": "d",
+            "text": "sempre uguale a 1"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: negata.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0131",
+        "type": "closed",
+        "question": "La porta NOT puo' essere realizzata con sole NAND come:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`NAND(x,x)`"
+          },
+          {
+            "id": "b",
+            "text": "`NAND(x,0)`"
+          },
+          {
+            "id": "c",
+            "text": "`NAND(0,0)`"
+          },
+          {
+            "id": "d",
+            "text": "`NAND(x,y)`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `NAND(x,x)`.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0132",
+        "type": "closed",
+        "question": "La porta AND puo' essere realizzata con sole NAND come:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`NAND(NAND(x,y), NAND(x,y))`"
+          },
+          {
+            "id": "b",
+            "text": "`NAND(x,x)`"
+          },
+          {
+            "id": "c",
+            "text": "`NAND(NAND(x,x), NAND(y,y))`"
+          },
+          {
+            "id": "d",
+            "text": "`NAND(x,0)`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `NAND(NAND(x,y), NAND(x,y))`.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0133",
+        "type": "closed",
+        "question": "La porta OR puo' essere realizzata con sole NAND come:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`NAND(NAND(x,x), NAND(y,y))`"
+          },
+          {
+            "id": "b",
+            "text": "`NAND(x,y)`"
+          },
+          {
+            "id": "c",
+            "text": "`NAND(NAND(x,y), NAND(x,y))`"
+          },
+          {
+            "id": "d",
+            "text": "`NAND(0,0)`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `NAND(NAND(x,x), NAND(y,y))`.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0134",
+        "type": "closed",
+        "question": "Nell'esercizio del display a 7 segmenti, se `input = 0` si accendono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "i segmenti orizzontali"
+          },
+          {
+            "id": "b",
+            "text": "i segmenti verticali"
+          },
+          {
+            "id": "c",
+            "text": "tutti i segmenti"
+          },
+          {
+            "id": "d",
+            "text": "solo il punto `h`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: i segmenti orizzontali.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0135",
+        "type": "closed",
+        "question": "Nell'esercizio del display a 7 segmenti, il punto `h` e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "sempre spento"
+          },
+          {
+            "id": "b",
+            "text": "sempre acceso"
+          },
+          {
+            "id": "c",
+            "text": "uguale a input"
+          },
+          {
+            "id": "d",
+            "text": "uguale a not(input)"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: sempre spento.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0136",
+        "type": "closed",
+        "question": "La sequenza di uscita dell'esercizio 3 e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`[0,0,0,1]`"
+          },
+          {
+            "id": "b",
+            "text": "`[0,1,1,1]`"
+          },
+          {
+            "id": "c",
+            "text": "`[1,0,0,0]`"
+          },
+          {
+            "id": "d",
+            "text": "`[1,1,1,0]`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `[0,1,1,1]`.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0137",
+        "type": "closed",
+        "question": "La sequenza di uscita dell'esercizio 4 e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`[0,0,0,1,0,1,1,1]`"
+          },
+          {
+            "id": "b",
+            "text": "`[0,1,1,1,0,0,0,1]`"
+          },
+          {
+            "id": "c",
+            "text": "`[1,0,0,0,1,0,0,0]`"
+          },
+          {
+            "id": "d",
+            "text": "`[0,0,1,0,1,0,1,0]`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `[0,0,0,1,0,1,1,1]`.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/circuiti_filtri.md"
+      },
+      {
+        "id": "circuiti-fc-0436",
+        "type": "open",
+        "question": "Spiega la differenza tra rete combinatoria e sequenziale",
+        "answer": "Punti:\n\n- combinatoria: output dipende solo dagli input correnti;\n- non ha memoria;\n- esempi: porte, decoder, mux;\n- sequenziale: dipende anche da stato/valori precedenti;\n- ha memoria.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0437",
+        "type": "open",
+        "question": "Spiega le porte logiche fondamentali e derivate",
+        "answer": "Punti:\n\n- AND prodotto logico;\n- OR somma logica;\n- NOT negazione;\n- NAND = NOT(AND);\n- NOR = NOT(OR);\n- XOR = disgiunzione esclusiva.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0438",
+        "type": "open",
+        "question": "Perche NAND e NOR sono universali?",
+        "answer": "Punti:\n\n- qualunque funzione puo' essere costruita con AND/OR/NOT;\n- NAND e NOR permettono di ottenere NOT e le altre operazioni;\n- esempio `A NAND 1 = NOT(A)`.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0439",
+        "type": "open",
+        "question": "Spiega il decoder",
+        "answer": "Punti:\n\n- n ingressi;\n- `2^n` uscite;\n- input unsigned;\n- una sola uscita attiva;\n- uscita attiva corrisponde al valore decimale dell'input.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0440",
+        "type": "open",
+        "question": "Spiega il multiplexer",
+        "answer": "Punti:\n\n- detto selettore;\n- `2^n` ingressi;\n- `n` selettori;\n- 1 uscita;\n- formula 2-to-1;\n- struttura con decoder, AND, OR.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0441",
+        "type": "open",
+        "question": "Spiega somma di prodotti e PLA",
+        "answer": "Punti:\n\n- selezionare righe con uscita 1;\n- costruire minterm;\n- OR dei minterm;\n- PLA implementa funzioni come somma di prodotti.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0442",
+        "type": "open",
+        "question": "Spiega bus e array di elementi logici",
+        "answer": "Punti:\n\n- bus = insieme di linee trattate come segnale unico;\n- operazioni a 32 bit richiedono array;\n- mux 32 bit = 32 mux a 1 bit.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0443",
+        "type": "open",
+        "question": "Come si ricava una funzione logica da un circuito?",
+        "answer": "Punti:\n\n- partire dagli ingressi;\n- calcolare output intermedi;\n- associare ogni porta alla relativa operazione;\n- comporre la formula finale;\n- semplificare solo se richiesto.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0444",
+        "type": "open",
+        "question": "Come si calcola la sequenza di output di un circuito?",
+        "answer": "Punti:\n\n- usare l'ordine delle righe della tabella di input;\n- per ogni riga calcolare le porte intermedie;\n- valutare la porta finale;\n- scrivere la sequenza nello stesso ordine.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0445",
+        "type": "open",
+        "question": "Come si ricava una somma di prodotti da una tabella?",
+        "answer": "Punti:\n\n- prendere righe con uscita 1;\n- per ogni riga costruire un prodotto;\n- variabile negata se input 0;\n- variabile diretta se input 1;\n- fare OR di tutti i prodotti;\n- esempio esercizio 5 o 6.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0446",
+        "type": "open",
+        "question": "Spiega l'universalita della porta NAND",
+        "answer": "Punti:\n\n- `NAND(x,y)=NOT(x AND y)`;\n- `NOT(x)=NAND(x,x)`;\n- `AND(x,y)=NAND(NAND(x,y),NAND(x,y))`;\n- `OR(x,y)=NAND(NAND(x,x),NAND(y,y))`;\n- quindi NAND permette di costruire NOT, AND e OR.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0447",
+        "type": "open",
+        "question": "Spiega l'esercizio del display a 7 segmenti",
+        "answer": "Punti:\n\n- costruire tabella di verita;\n- input 0 accende orizzontali `a,d,g`;\n- input 1 accende verticali `b,c,e,f`;\n- punto `h` sempre spento;\n- `a=d=g=not(input)`;\n- `b=c=e=f=input`;\n- `h=0`.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0448",
+        "type": "open",
+        "question": "Spiega il register file MIPS32",
+        "answer": "Punti:\n\n- legge due registri e puo' scriverne uno;\n- ingressi: due registri da leggere, registro da scrivere, dato da scrivere, segnale Write;\n- uscite: Read Data 1, Read Data 2;\n- se Write=0 non scrive;\n- se Write=1 scrive al fronte attivo del clock;\n- leggere `$8` e `$9` restituisce i valori contenuti in quei registri.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0449",
+        "type": "open",
+        "question": "Spiega cos'e' il clock e come si calcola la frequenza",
+        "answer": "Punti:\n\n- onda quadra periodica;\n- periodo predeterminato e costante;\n- frequenza misurata in Hertz;\n- `f=1/T`;\n- esempi: `0,02 us -> 50 MHz`, `10 ns -> 100 MHz`.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0450",
+        "type": "open",
+        "question": "Spiega come costruire una FSM da una descrizione",
+        "answer": "Punti:\n\n- identificare stati;\n- identificare input;\n- identificare output;\n- disegnare transizioni;\n- costruire tabella stato/input/next;\n- ricavare next-state function;\n- per FSM Moore, output dipende dallo stato.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0451",
+        "type": "open",
+        "question": "Spiega la FSM del coin locker",
+        "answer": "Punti:\n\n- stati: Locked, Unlocked;\n- input: Coin, Push;\n- da Locked con Coin passa a Unlocked;\n- da Locked con Push resta Locked;\n- da Unlocked con Coin resta Unlocked;\n- da Unlocked con Push passa a Locked.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0452",
+        "type": "open",
+        "question": "Spiega la FSM dell'ascensore a 2 piani",
+        "answer": "Punti:\n\n- stati: piano 0, piano 1;\n- input: chiamata piano 0, chiamata piano 1;\n- se chiamato all'altro piano, si sposta;\n- se chiamato a entrambi i piani, prevale la chiamata al piano dove non si trova;\n- funzione semplificata: `Next_state(p,ch0,ch1)=p*not(ch0)+not(p)*ch1`.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0453",
+        "type": "open",
+        "question": "Spiega la FSM del motore con A/S",
+        "answer": "Punti:\n\n- stati: spento/acceso;\n- input A=accendi, S=spegni;\n- S prevale su A;\n- se spento si accende solo con A=1 e S=0;\n- se acceso si spegne con S=1;\n- funzione semplificata `next = not(S)*(A+state)`.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0454",
+        "type": "open",
+        "question": "Spiega la FSM della cassaforte",
+        "answer": "Punti:\n\n- sequenza corretta `2 -> 6 -> 5`;\n- stati: q0, q1, q2, q3;\n- q0 iniziale;\n- q1 dopo 2;\n- q2 dopo `2 -> 6`;\n- q3 dopo `2 -> 6 -> 5`;\n- input sbagliato riporta a q0.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0455",
+        "type": "open",
+        "question": "Spiega la FSM delle lampadine",
+        "answer": "Punti:\n\n- output SCD;\n- input I;\n- se I=0 sequenza `100 -> 010 -> 001 -> 100`;\n- se I=1 sequenza `110 -> 011 -> 101 -> 110`;\n- 6 stati ammissibili;\n- output dello stato coincide con configurazione lampadine.",
+        "tags": [
+          "circuiti",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/circuiti_open_questions.md"
+      },
+      {
+        "id": "circuiti-fc-0576",
+        "type": "open",
+        "question": "Ingressi e uscite di un full-adder.",
+        "answer": "Ingressi: A, B, CarryIn. Uscite: Sum e CarryOut. Somma tre bit e produce bit risultato piu riporto.",
+        "tags": [
+          "circuiti",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "circuiti-fc-0577",
+        "type": "open",
+        "question": "Differenza tra macchina combinatoria e sequenziale.",
+        "answer": "Combinatoria: uscita dipende solo dagli ingressi correnti. Sequenziale: uscita/stato futuro dipende da ingressi e stato precedente, quindi ha memoria.",
+        "tags": [
+          "circuiti",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "circuiti-fc-0592",
+        "type": "open",
+        "question": "A cosa serve un decoder?",
+        "answer": "Attiva una sola uscita tra 2^n in base agli n bit di ingresso, spesso per selezione one-hot.",
+        "tags": [
+          "circuiti",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "circuiti-fc-0593",
+        "type": "open",
+        "question": "A cosa serve un multiplexer?",
+        "answer": "Seleziona uno tra piu ingressi dati in base alle linee di selezione.",
+        "tags": [
+          "circuiti",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "circuiti-fc-0594",
+        "type": "open",
+        "question": "Che cos e un latch SR con NOR?",
+        "answer": "Elemento di memoria bistabile con ingressi Set e Reset; mantiene stato quando S=R=0, setta/resetta con un ingresso attivo, S=R=1 e proibito/instabile.",
+        "tags": [
+          "circuiti",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      }
+    ]
+  }
+}

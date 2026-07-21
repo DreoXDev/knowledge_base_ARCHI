@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-cache-memoria",
+    "name": "Architettura - Cache e memoria",
+    "description": "Flashcard ARCHI generate dalla KB per Cache e memoria.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "cache-memoria"
+    ],
+    "cards": [
+      {
+        "id": "cache-memoria-fc-0556",
+        "type": "open",
+        "question": "Si descrivano write-through e write-back, con vantaggi e svantaggi.",
+        "answer": "Write-through: ogni scrittura in cache aggiorna subito anche il livello inferiore; semplice e coerente, ma genera piu traffico e spesso richiede write buffer. Write-back: aggiorna solo la cache e marca la linea dirty; scrive in memoria al rimpiazzo; riduce traffico ma complica coerenza e gestione.",
+        "tags": [
+          "cache-memoria",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "cache-memoria-fc-0557",
+        "type": "open",
+        "question": "Perche una cache L1 molto grande non e sempre migliore?",
+        "answer": "Riduce capacity miss, ma aumenta hit time, area, consumo e complessita. Poiche L1 e nel cammino critico della CPU, spesso conviene piccola e veloce, con L2/L3 piu grandi.",
+        "tags": [
+          "cache-memoria",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "cache-memoria-fc-0558",
+        "type": "open",
+        "question": "Perche molti processori usano replacement random in cache?",
+        "answer": "Random e semplice, veloce ed economico in hardware. Evita contatori/timestamp di LRU; il guadagno di politiche piu precise spesso non giustifica costo e latenza.",
+        "tags": [
+          "cache-memoria",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "cache-memoria-fc-0603",
+        "type": "open",
+        "question": "Come si calcolano tag, index, offset in cache direct mapped?",
+        "answer": "Offset seleziona byte/word nel blocco, index seleziona linea/set, tag identifica quale blocco di memoria e presente.",
+        "tags": [
+          "cache-memoria",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "cache-memoria-fc-0604",
+        "type": "open",
+        "question": "Differenza hit e miss.",
+        "answer": "Hit: dato richiesto presente in cache. Miss: assente, serve caricare dal livello inferiore con penalita.",
+        "tags": [
+          "cache-memoria",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "cache-memoria-fc-0605",
+        "type": "open",
+        "question": "Differenza write allocate e no-write allocate.",
+        "answer": "Write allocate carica il blocco in cache su write miss; no-write allocate scrive direttamente al livello inferiore senza caricare.",
+        "tags": [
+          "cache-memoria",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      }
+    ]
+  }
+}

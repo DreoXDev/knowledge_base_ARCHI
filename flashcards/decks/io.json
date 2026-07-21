@@ -1,0 +1,4395 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-io",
+    "name": "Architettura - I/O, interrupt e DMA",
+    "description": "Flashcard ARCHI generate dalla KB per I/O, interrupt e DMA.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "io"
+    ],
+    "cards": [
+      {
+        "id": "io-fc-0204",
+        "type": "closed",
+        "question": "Nel contesto dei sistemi informatici, l'Input/Output riguarda:",
+        "options": [
+          {
+            "id": "a",
+            "text": "l'interazione tra CPU e periferiche esterne"
+          },
+          {
+            "id": "b",
+            "text": "solo la comunicazione tra registri"
+          },
+          {
+            "id": "c",
+            "text": "solo l'esecuzione di istruzioni aritmetiche"
+          },
+          {
+            "id": "d",
+            "text": "solo la cache"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: l'interazione tra CPU e periferiche esterne.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0205",
+        "type": "closed",
+        "question": "Il common bus collega:",
+        "options": [
+          {
+            "id": "a",
+            "text": "processore, memoria e periferiche"
+          },
+          {
+            "id": "b",
+            "text": "solo ALU e registri"
+          },
+          {
+            "id": "c",
+            "text": "solo CPU e clock"
+          },
+          {
+            "id": "d",
+            "text": "solo memoria e cache"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: processore, memoria e periferiche.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0206",
+        "type": "closed",
+        "question": "Quale bus trasporta gli indirizzi?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Data Bus"
+          },
+          {
+            "id": "b",
+            "text": "Address Bus"
+          },
+          {
+            "id": "c",
+            "text": "Control Bus"
+          },
+          {
+            "id": "d",
+            "text": "Status Bus"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: Address Bus.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0207",
+        "type": "closed",
+        "question": "Quale bus trasporta segnali di controllo e sincronizzazione?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Data Bus"
+          },
+          {
+            "id": "b",
+            "text": "Address Bus"
+          },
+          {
+            "id": "c",
+            "text": "Control Bus"
+          },
+          {
+            "id": "d",
+            "text": "Register Bus"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: Control Bus.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0208",
+        "type": "closed",
+        "question": "Il principale svantaggio del common bus e' che:",
+        "options": [
+          {
+            "id": "a",
+            "text": "e' condiviso e puo' diventare collo di bottiglia"
+          },
+          {
+            "id": "b",
+            "text": "non permette periferiche diverse"
+          },
+          {
+            "id": "c",
+            "text": "non trasporta dati"
+          },
+          {
+            "id": "d",
+            "text": "non richiede protocolli"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: e' condiviso e puo' diventare collo di bottiglia.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0209",
+        "type": "closed",
+        "question": "Nel Memory Mapped I/O alcuni indirizzi rappresentano:",
+        "options": [
+          {
+            "id": "a",
+            "text": "registri di periferiche"
+          },
+          {
+            "id": "b",
+            "text": "sempre celle RAM"
+          },
+          {
+            "id": "c",
+            "text": "solo istruzioni"
+          },
+          {
+            "id": "d",
+            "text": "solo immediati"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: registri di periferiche.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0210",
+        "type": "closed",
+        "question": "Nel Memory Mapped I/O la CPU puo' usare:",
+        "options": [
+          {
+            "id": "a",
+            "text": "istruzioni load/store"
+          },
+          {
+            "id": "b",
+            "text": "solo jump"
+          },
+          {
+            "id": "c",
+            "text": "solo add/sub"
+          },
+          {
+            "id": "d",
+            "text": "nessuna istruzione"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: istruzioni load/store.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0211",
+        "type": "closed",
+        "question": "Il registro di stato indica tipicamente:",
+        "options": [
+          {
+            "id": "a",
+            "text": "busy/ready della periferica"
+          },
+          {
+            "id": "b",
+            "text": "il Program Counter"
+          },
+          {
+            "id": "c",
+            "text": "la frequenza del clock"
+          },
+          {
+            "id": "d",
+            "text": "il risultato della ALU"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: busy/ready della periferica.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0212",
+        "type": "closed",
+        "question": "In QTSPIM, la separazione tra indirizzi accessibili solo al sistema operativo e programmi utente:",
+        "options": [
+          {
+            "id": "a",
+            "text": "e' implementata completamente"
+          },
+          {
+            "id": "b",
+            "text": "non e' implementata"
+          },
+          {
+            "id": "c",
+            "text": "vale solo per la ALU"
+          },
+          {
+            "id": "d",
+            "text": "riguarda solo il registro `$zero`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: non e' implementata.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0213",
+        "type": "closed",
+        "question": "Nel Programmed I/O, chi controlla il trasferimento?",
+        "options": [
+          {
+            "id": "a",
+            "text": "la CPU"
+          },
+          {
+            "id": "b",
+            "text": "la periferica autonomamente"
+          },
+          {
+            "id": "c",
+            "text": "il DMA"
+          },
+          {
+            "id": "d",
+            "text": "il linker"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: la CPU.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0214",
+        "type": "closed",
+        "question": "Il polling e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "interrogazione ripetuta del registro di stato"
+          },
+          {
+            "id": "b",
+            "text": "salvataggio del contesto"
+          },
+          {
+            "id": "c",
+            "text": "trasferimento diretto memoria-periferica"
+          },
+          {
+            "id": "d",
+            "text": "una tecnica di cache"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: interrogazione ripetuta del registro di stato.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0215",
+        "type": "closed",
+        "question": "Il principale svantaggio del busy waiting e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "la CPU resta occupata e non puo' fare altro"
+          },
+          {
+            "id": "b",
+            "text": "la periferica comunica troppo velocemente"
+          },
+          {
+            "id": "c",
+            "text": "richiede DMA"
+          },
+          {
+            "id": "d",
+            "text": "impedisce l'uso del bus"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: la CPU resta occupata e non puo' fare altro.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0216",
+        "type": "closed",
+        "question": "Un interrupt e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "un evento asincrono che interrompe il normale flusso della CPU"
+          },
+          {
+            "id": "b",
+            "text": "una istruzione aritmetica"
+          },
+          {
+            "id": "c",
+            "text": "un registro dati"
+          },
+          {
+            "id": "d",
+            "text": "un tipo di bus"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: un evento asincrono che interrompe il normale flusso della CPU.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0217",
+        "type": "closed",
+        "question": "Nell'I/O ad interrupt, la periferica:",
+        "options": [
+          {
+            "id": "a",
+            "text": "invia un interrupt alla CPU"
+          },
+          {
+            "id": "b",
+            "text": "aspetta polling continuo"
+          },
+          {
+            "id": "c",
+            "text": "scrive sempre direttamente in RAM"
+          },
+          {
+            "id": "d",
+            "text": "modifica il clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: invia un interrupt alla CPU.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0218",
+        "type": "closed",
+        "question": "Prima di gestire un interrupt, il sistema deve:",
+        "options": [
+          {
+            "id": "a",
+            "text": "salvare il contesto del programma corrente"
+          },
+          {
+            "id": "b",
+            "text": "cancellare tutti i registri"
+          },
+          {
+            "id": "c",
+            "text": "spegnere la periferica"
+          },
+          {
+            "id": "d",
+            "text": "azzerare il bus dati"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: salvare il contesto del programma corrente.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0219",
+        "type": "closed",
+        "question": "Secondo la dispensa, rispetto al Programmed I/O la risposta a interrupt puo' avere:",
+        "options": [
+          {
+            "id": "a",
+            "text": "latenza sempre nulla"
+          },
+          {
+            "id": "b",
+            "text": "latenza maggiore perche' la gestione e' piu' complessa"
+          },
+          {
+            "id": "c",
+            "text": "nessun overhead"
+          },
+          {
+            "id": "d",
+            "text": "assenza di handler"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: latenza maggiore perche' la gestione e' piu' complessa.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0220",
+        "type": "closed",
+        "question": "DMA significa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "Direct Memory Access"
+          },
+          {
+            "id": "b",
+            "text": "Direct MIPS Addressing"
+          },
+          {
+            "id": "c",
+            "text": "Data Memory Arithmetic"
+          },
+          {
+            "id": "d",
+            "text": "Device Manual Access"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Direct Memory Access.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0221",
+        "type": "closed",
+        "question": "Con DMA il trasferimento effettivo e' gestito:",
+        "options": [
+          {
+            "id": "a",
+            "text": "dalla periferica/controller DMA"
+          },
+          {
+            "id": "b",
+            "text": "sempre dalla CPU istruzione per istruzione"
+          },
+          {
+            "id": "c",
+            "text": "dal compilatore"
+          },
+          {
+            "id": "d",
+            "text": "dal Program Counter"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: dalla periferica/controller DMA.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0222",
+        "type": "closed",
+        "question": "Alla fine di un trasferimento DMA, la periferica segnala il completamento tramite:",
+        "options": [
+          {
+            "id": "a",
+            "text": "interrupt"
+          },
+          {
+            "id": "b",
+            "text": "polling"
+          },
+          {
+            "id": "c",
+            "text": "istruzione add"
+          },
+          {
+            "id": "d",
+            "text": "reset obbligatorio"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: interrupt.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0223",
+        "type": "closed",
+        "question": "QTSPIM supporta DMA?",
+        "options": [
+          {
+            "id": "a",
+            "text": "si'"
+          },
+          {
+            "id": "b",
+            "text": "no, perche' non simula l'hardware necessario"
+          },
+          {
+            "id": "c",
+            "text": "solo per tastiera"
+          },
+          {
+            "id": "d",
+            "text": "solo per cache"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: no, perche' non simula l'hardware necessario.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0224",
+        "type": "closed",
+        "question": "La banda passante misura:",
+        "options": [
+          {
+            "id": "a",
+            "text": "dati trasferiti per unita di tempo"
+          },
+          {
+            "id": "b",
+            "text": "tempo tra periferica pronta e trasferimento"
+          },
+          {
+            "id": "c",
+            "text": "numero di registri"
+          },
+          {
+            "id": "d",
+            "text": "durata del clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: dati trasferiti per unita di tempo.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0225",
+        "type": "closed",
+        "question": "La latenza misura:",
+        "options": [
+          {
+            "id": "a",
+            "text": "dati per unita di tempo"
+          },
+          {
+            "id": "b",
+            "text": "tempo tra periferica pronta e trasferimento"
+          },
+          {
+            "id": "c",
+            "text": "numero di bit del bus"
+          },
+          {
+            "id": "d",
+            "text": "dimensione registro dati"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: tempo tra periferica pronta e trasferimento.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0226",
+        "type": "closed",
+        "question": "Secondo la dispensa, quale tecnica ha latenza minima ma spreca CPU?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Programmed I/O"
+          },
+          {
+            "id": "b",
+            "text": "Interrupt I/O"
+          },
+          {
+            "id": "c",
+            "text": "DMA"
+          },
+          {
+            "id": "d",
+            "text": "Cache I/O"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Programmed I/O.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0227",
+        "type": "closed",
+        "question": "Secondo la dispensa, quale tecnica ha banda passante massima?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Programmed I/O"
+          },
+          {
+            "id": "b",
+            "text": "Interrupt I/O"
+          },
+          {
+            "id": "c",
+            "text": "DMA"
+          },
+          {
+            "id": "d",
+            "text": "Polling"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: DMA.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0228",
+        "type": "closed",
+        "question": "Quali tecniche di gestione I/O sono realizzabili in SPIM secondo l'esercitazione?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Busy wait e interrupt"
+          },
+          {
+            "id": "b",
+            "text": "Busy wait, interrupt e DMA"
+          },
+          {
+            "id": "c",
+            "text": "Solo DMA"
+          },
+          {
+            "id": "d",
+            "text": "Solo interrupt"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Busy wait e interrupt.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0229",
+        "type": "closed",
+        "question": "Per usare il terminal device SPIM bisogna abilitare:",
+        "options": [
+          {
+            "id": "a",
+            "text": "Enable Mapped I/O"
+          },
+          {
+            "id": "b",
+            "text": "Bare Machine"
+          },
+          {
+            "id": "c",
+            "text": "Delayed Branches"
+          },
+          {
+            "id": "d",
+            "text": "Floating Point Mode"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Enable Mapped I/O.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0230",
+        "type": "closed",
+        "question": "Il Receiver del terminal device SPIM:",
+        "options": [
+          {
+            "id": "a",
+            "text": "legge caratteri ASCII dalla tastiera"
+          },
+          {
+            "id": "b",
+            "text": "stampa caratteri sulla console"
+          },
+          {
+            "id": "c",
+            "text": "esegue DMA"
+          },
+          {
+            "id": "d",
+            "text": "gestisce la ALU"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: legge caratteri ASCII dalla tastiera.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0231",
+        "type": "closed",
+        "question": "Il Transmitter del terminal device SPIM:",
+        "options": [
+          {
+            "id": "a",
+            "text": "legge caratteri dalla tastiera"
+          },
+          {
+            "id": "b",
+            "text": "visualizza caratteri ASCII sulla console"
+          },
+          {
+            "id": "c",
+            "text": "calcola indirizzi"
+          },
+          {
+            "id": "d",
+            "text": "abilita il clock"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: visualizza caratteri ASCII sulla console.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0232",
+        "type": "closed",
+        "question": "Qual e' l'indirizzo del Receiver Control register?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0xffff0000`"
+          },
+          {
+            "id": "b",
+            "text": "`0xffff0004`"
+          },
+          {
+            "id": "c",
+            "text": "`0xffff0008`"
+          },
+          {
+            "id": "d",
+            "text": "`0xffff000c`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `0xffff0000`.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0233",
+        "type": "closed",
+        "question": "Qual e' l'indirizzo del Receiver Data register?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0xffff0000`"
+          },
+          {
+            "id": "b",
+            "text": "`0xffff0004`"
+          },
+          {
+            "id": "c",
+            "text": "`0xffff0008`"
+          },
+          {
+            "id": "d",
+            "text": "`0xffff000c`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `0xffff0004`.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0234",
+        "type": "closed",
+        "question": "Qual e' l'indirizzo del Transmitter Control register?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0xffff0000`"
+          },
+          {
+            "id": "b",
+            "text": "`0xffff0004`"
+          },
+          {
+            "id": "c",
+            "text": "`0xffff0008`"
+          },
+          {
+            "id": "d",
+            "text": "`0xffff000c`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `0xffff0008`.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0235",
+        "type": "closed",
+        "question": "Qual e' l'indirizzo del Transmitter Data register?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0xffff0000`"
+          },
+          {
+            "id": "b",
+            "text": "`0xffff0004`"
+          },
+          {
+            "id": "c",
+            "text": "`0xffff0008`"
+          },
+          {
+            "id": "d",
+            "text": "`0xffff000c`"
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": "Risposta corretta: `0xffff000c`.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0236",
+        "type": "closed",
+        "question": "Nel Receiver Control, il bit 0 indica:",
+        "options": [
+          {
+            "id": "a",
+            "text": "keyboard ready bit"
+          },
+          {
+            "id": "b",
+            "text": "interrupt enable bit"
+          },
+          {
+            "id": "c",
+            "text": "codice ASCII"
+          },
+          {
+            "id": "d",
+            "text": "exception level"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: keyboard ready bit.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0237",
+        "type": "closed",
+        "question": "Nel Receiver Control, il bit 1 indica:",
+        "options": [
+          {
+            "id": "a",
+            "text": "ready bit"
+          },
+          {
+            "id": "b",
+            "text": "keyboard interrupt enable bit"
+          },
+          {
+            "id": "c",
+            "text": "byte ricevuto"
+          },
+          {
+            "id": "d",
+            "text": "Program Counter"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: keyboard interrupt enable bit.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0238",
+        "type": "closed",
+        "question": "La lettura del Receiver Data register:",
+        "options": [
+          {
+            "id": "a",
+            "text": "riporta a 0 il ready bit del Receiver Control"
+          },
+          {
+            "id": "b",
+            "text": "abilita automaticamente DMA"
+          },
+          {
+            "id": "c",
+            "text": "scrive sulla console"
+          },
+          {
+            "id": "d",
+            "text": "imposta il ready bit del Transmitter a 0"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: riporta a 0 il ready bit del Receiver Control.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0239",
+        "type": "closed",
+        "question": "Se il ready bit del Transmitter Control e' 0 e si scrive nel Transmitter Data:",
+        "options": [
+          {
+            "id": "a",
+            "text": "i dati scritti vengono ignorati"
+          },
+          {
+            "id": "b",
+            "text": "il carattere viene comunque stampato"
+          },
+          {
+            "id": "c",
+            "text": "viene generato DMA"
+          },
+          {
+            "id": "d",
+            "text": "viene azzerato il Cause register"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: i dati scritti vengono ignorati.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0240",
+        "type": "closed",
+        "question": "Quale registro del Coprocessore 0 contiene interrupt mask e interrupt enable?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Status"
+          },
+          {
+            "id": "b",
+            "text": "Cause"
+          },
+          {
+            "id": "c",
+            "text": "EPC"
+          },
+          {
+            "id": "d",
+            "text": "Config"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Status.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0241",
+        "type": "closed",
+        "question": "Quale registro del Coprocessore 0 contiene exception type e pending interrupt bits?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Status"
+          },
+          {
+            "id": "b",
+            "text": "Cause"
+          },
+          {
+            "id": "c",
+            "text": "EPC"
+          },
+          {
+            "id": "d",
+            "text": "Count"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: Cause.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0242",
+        "type": "closed",
+        "question": "Nel Status register, il bit 0 indica:",
+        "options": [
+          {
+            "id": "a",
+            "text": "interrupt enable globale"
+          },
+          {
+            "id": "b",
+            "text": "receiver ready"
+          },
+          {
+            "id": "c",
+            "text": "codice ASCII"
+          },
+          {
+            "id": "d",
+            "text": "indirizzo Transmitter Data"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: interrupt enable globale.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0243",
+        "type": "closed",
+        "question": "Nel caso di interrupt, i bit dell'exception code nel Cause register sono impostati a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "0"
+          },
+          {
+            "id": "b",
+            "text": "1"
+          },
+          {
+            "id": "c",
+            "text": "8"
+          },
+          {
+            "id": "d",
+            "text": "`0xffff0000`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: 0.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0245",
+        "type": "closed",
+        "question": "Il DMA permette principalmente di:",
+        "options": [
+          {
+            "id": "a",
+            "text": "rendere la periferica autonoma nell'accesso alla memoria"
+          },
+          {
+            "id": "b",
+            "text": "eliminare completamente la memoria"
+          },
+          {
+            "id": "c",
+            "text": "eseguire solo busy wait"
+          },
+          {
+            "id": "d",
+            "text": "sostituire il clock della CPU"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: rendere la periferica autonoma nell'accesso alla memoria.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0246",
+        "type": "closed",
+        "question": "Il DMA e' particolarmente utile quando bisogna:",
+        "options": [
+          {
+            "id": "a",
+            "text": "trasferire velocemente grosse quantita di dati"
+          },
+          {
+            "id": "b",
+            "text": "trasferire un solo bit ogni tanto"
+          },
+          {
+            "id": "c",
+            "text": "evitare qualunque accesso alla memoria"
+          },
+          {
+            "id": "d",
+            "text": "eseguire istruzioni aritmetiche"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: trasferire velocemente grosse quantita di dati.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0247",
+        "type": "closed",
+        "question": "Per usare DMA, oltre ai registri stato e dati, servono registri per:",
+        "options": [
+          {
+            "id": "a",
+            "text": "indirizzo di memoria e quantita dati"
+          },
+          {
+            "id": "b",
+            "text": "opcode e funct"
+          },
+          {
+            "id": "c",
+            "text": "PC e IR"
+          },
+          {
+            "id": "d",
+            "text": "solo ready e interrupt enable"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: indirizzo di memoria e quantita dati.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0248",
+        "type": "closed",
+        "question": "Nel passo di predisposizione DMA, la CPU imposta:",
+        "options": [
+          {
+            "id": "a",
+            "text": "luogo in memoria e quantita di dati"
+          },
+          {
+            "id": "b",
+            "text": "solo il registro ALU"
+          },
+          {
+            "id": "c",
+            "text": "solo il Program Counter"
+          },
+          {
+            "id": "d",
+            "text": "solo il ready bit del clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: luogo in memoria e quantita di dati.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0249",
+        "type": "closed",
+        "question": "Nel passo di attivazione DMA, la CPU:",
+        "options": [
+          {
+            "id": "a",
+            "text": "fa partire il trasferimento con un bit nel registro di stato/controllo"
+          },
+          {
+            "id": "b",
+            "text": "trasferisce tutti i dati manualmente"
+          },
+          {
+            "id": "c",
+            "text": "resta obbligatoriamente in busy wait"
+          },
+          {
+            "id": "d",
+            "text": "cancella il registro dati"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: fa partire il trasferimento con un bit nel registro di stato/controllo.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0250",
+        "type": "closed",
+        "question": "Durante un trasferimento elementare DMA, la periferica:",
+        "options": [
+          {
+            "id": "a",
+            "text": "accede alla memoria e aggiorna puntatore/contatore"
+          },
+          {
+            "id": "b",
+            "text": "chiede alla CPU di eseguire ogni istruzione"
+          },
+          {
+            "id": "c",
+            "text": "ignora il contatore"
+          },
+          {
+            "id": "d",
+            "text": "usa solo il registro PC"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: accede alla memoria e aggiorna puntatore/contatore.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0251",
+        "type": "closed",
+        "question": "Nel DMA, quando `Cont = 0`:",
+        "options": [
+          {
+            "id": "a",
+            "text": "il trasferimento e' finito"
+          },
+          {
+            "id": "b",
+            "text": "parte sempre un nuovo trasferimento elementare"
+          },
+          {
+            "id": "c",
+            "text": "la CPU entra in busy wait"
+          },
+          {
+            "id": "d",
+            "text": "il registro dati viene ignorato"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: il trasferimento e' finito.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0252",
+        "type": "closed",
+        "question": "Il modo piu' efficace per notificare alla CPU la fine di un trasferimento DMA e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "generare un interrupt finale"
+          },
+          {
+            "id": "b",
+            "text": "busy wait continuo"
+          },
+          {
+            "id": "c",
+            "text": "cancellare la memoria"
+          },
+          {
+            "id": "d",
+            "text": "disabilitare il bus dati"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: generare un interrupt finale.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0253",
+        "type": "closed",
+        "question": "Con DMA, secondo il materiale, la banda passante e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "massima"
+          },
+          {
+            "id": "b",
+            "text": "minima"
+          },
+          {
+            "id": "c",
+            "text": "nulla"
+          },
+          {
+            "id": "d",
+            "text": "indipendente dal bus"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: massima.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0254",
+        "type": "closed",
+        "question": "Con DMA, la latenza residua e' dovuta principalmente:",
+        "options": [
+          {
+            "id": "a",
+            "text": "al tempo per ottenere accesso al bus"
+          },
+          {
+            "id": "b",
+            "text": "all'esecuzione di una istruzione CPU per ogni dato"
+          },
+          {
+            "id": "c",
+            "text": "al busy wait"
+          },
+          {
+            "id": "d",
+            "text": "alla mancanza del registro dati"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: al tempo per ottenere accesso al bus.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0255",
+        "type": "closed",
+        "question": "Nel corso vengono trattati nel dettaglio i meccanismi di arbitraggio bus del DMA?",
+        "options": [
+          {
+            "id": "a",
+            "text": "si', completamente"
+          },
+          {
+            "id": "b",
+            "text": "no, viene solo indicato che richiedono controllo e complessita aggiuntiva"
+          },
+          {
+            "id": "c",
+            "text": "si', ma solo in MIPS assembly"
+          },
+          {
+            "id": "d",
+            "text": "no, perche' non servono mai"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: no, viene solo indicato che richiedono controllo e complessita aggiuntiva.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0256",
+        "type": "closed",
+        "question": "Gli interrupt servono principalmente a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "liberare la CPU dal busy wait"
+          },
+          {
+            "id": "b",
+            "text": "obbligare la CPU a interrogare sempre la periferica"
+          },
+          {
+            "id": "c",
+            "text": "eliminare il bus"
+          },
+          {
+            "id": "d",
+            "text": "sostituire la memoria"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: liberare la CPU dal busy wait.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0257",
+        "type": "closed",
+        "question": "La linea di richiesta interrupt serve a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "trasmettere alla CPU l'informazione di pronto/richiesta della periferica"
+          },
+          {
+            "id": "b",
+            "text": "trasferire direttamente istruzioni MIPS"
+          },
+          {
+            "id": "c",
+            "text": "contenere il dato ASCII"
+          },
+          {
+            "id": "d",
+            "text": "sostituire il registro dati"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: trasmettere alla CPU l'informazione di pronto/richiesta della periferica.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0258",
+        "type": "closed",
+        "question": "Quando una periferica genera interrupt, la CPU esegue una routine situata:",
+        "options": [
+          {
+            "id": "a",
+            "text": "in una locazione nota nello spazio riservato al kernel"
+          },
+          {
+            "id": "b",
+            "text": "in un registro ALU"
+          },
+          {
+            "id": "c",
+            "text": "sempre nello stack utente"
+          },
+          {
+            "id": "d",
+            "text": "nel registro dati della periferica"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: in una locazione nota nello spazio riservato al kernel.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0259",
+        "type": "closed",
+        "question": "Quale operazione avviene all'inizio della gestione interrupt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "salvataggio dello stato della computazione"
+          },
+          {
+            "id": "b",
+            "text": "cancellazione della memoria"
+          },
+          {
+            "id": "c",
+            "text": "reset obbligatorio della CPU"
+          },
+          {
+            "id": "d",
+            "text": "esecuzione di una somma"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: salvataggio dello stato della computazione.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0260",
+        "type": "closed",
+        "question": "Dopo la gestione dell'interrupt, il programma riprende:",
+        "options": [
+          {
+            "id": "a",
+            "text": "dall'istruzione immediatamente successiva all'ultima eseguita prima dell'interrupt"
+          },
+          {
+            "id": "b",
+            "text": "sempre dall'inizio del programma"
+          },
+          {
+            "id": "c",
+            "text": "da un indirizzo casuale"
+          },
+          {
+            "id": "d",
+            "text": "dal registro dati della periferica"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: dall'istruzione immediatamente successiva all'ultima eseguita prima dell'interrupt.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0261",
+        "type": "closed",
+        "question": "In un sistema con una sola linea di interrupt, il primo problema e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "identificare quale periferica ha generato l'interrupt"
+          },
+          {
+            "id": "b",
+            "text": "calcolare la somma dei registri"
+          },
+          {
+            "id": "c",
+            "text": "modificare il clock"
+          },
+          {
+            "id": "d",
+            "text": "disabilitare la memoria"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: identificare quale periferica ha generato l'interrupt.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0262",
+        "type": "closed",
+        "question": "Con una sola linea di interrupt condivisa, per identificare la periferica la CPU deve:",
+        "options": [
+          {
+            "id": "a",
+            "text": "controllare i bit di stato nei registri di stato delle periferiche"
+          },
+          {
+            "id": "b",
+            "text": "usare sempre DMA"
+          },
+          {
+            "id": "c",
+            "text": "leggere il Program Counter"
+          },
+          {
+            "id": "d",
+            "text": "ignorare tutte le periferiche"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: controllare i bit di stato nei registri di stato delle periferiche.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0263",
+        "type": "closed",
+        "question": "La vettorizzazione serve a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "accelerare l'identificazione della periferica che ha generato l'interrupt"
+          },
+          {
+            "id": "b",
+            "text": "rallentare la gestione interrupt"
+          },
+          {
+            "id": "c",
+            "text": "eliminare il Cause register"
+          },
+          {
+            "id": "d",
+            "text": "impedire l'uso del kernel"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: accelerare l'identificazione della periferica che ha generato l'interrupt.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0264",
+        "type": "closed",
+        "question": "Nel meccanismo vettorizzato, la periferica invia:",
+        "options": [
+          {
+            "id": "a",
+            "text": "un codice identificativo"
+          },
+          {
+            "id": "b",
+            "text": "il Program Counter"
+          },
+          {
+            "id": "c",
+            "text": "sempre il dato 0"
+          },
+          {
+            "id": "d",
+            "text": "il clock della CPU"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: un codice identificativo.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0265",
+        "type": "closed",
+        "question": "Il vettore delle interruzioni contiene:",
+        "options": [
+          {
+            "id": "a",
+            "text": "gli indirizzi di inizio dei diversi gestori"
+          },
+          {
+            "id": "b",
+            "text": "solo dati utente"
+          },
+          {
+            "id": "c",
+            "text": "le istruzioni aritmetiche della ALU"
+          },
+          {
+            "id": "d",
+            "text": "il registro dati della periferica"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: gli indirizzi di inizio dei diversi gestori.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0266",
+        "type": "closed",
+        "question": "Secondo le slide, MIPS32 ha:",
+        "options": [
+          {
+            "id": "a",
+            "text": "un unico gestore e usa i bit del Cause register"
+          },
+          {
+            "id": "b",
+            "text": "un gestore separato per ogni periferica tramite vettore"
+          },
+          {
+            "id": "c",
+            "text": "nessun Cause register"
+          },
+          {
+            "id": "d",
+            "text": "solo interrupt non mascherabili"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: un unico gestore e usa i bit del Cause register.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0267",
+        "type": "closed",
+        "question": "Il mascheramento permette di:",
+        "options": [
+          {
+            "id": "a",
+            "text": "disabilitare temporaneamente gli interrupt"
+          },
+          {
+            "id": "b",
+            "text": "generare sempre interrupt"
+          },
+          {
+            "id": "c",
+            "text": "eliminare il Cause register"
+          },
+          {
+            "id": "d",
+            "text": "aumentare il clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: disabilitare temporaneamente gli interrupt.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0268",
+        "type": "closed",
+        "question": "Senza mascheramento, i bit del Cause register vengono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "messi in OR"
+          },
+          {
+            "id": "b",
+            "text": "sempre ignorati"
+          },
+          {
+            "id": "c",
+            "text": "messi in XOR con il PC"
+          },
+          {
+            "id": "d",
+            "text": "cancellati"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: messi in OR.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0269",
+        "type": "closed",
+        "question": "Nel mascheramento globale, se il bit globale vale 0:",
+        "options": [
+          {
+            "id": "a",
+            "text": "l'interrupt non viene generato"
+          },
+          {
+            "id": "b",
+            "text": "l'interrupt viene sempre generato"
+          },
+          {
+            "id": "c",
+            "text": "il Cause register viene cancellato"
+          },
+          {
+            "id": "d",
+            "text": "il bus viene disabilitato"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: l'interrupt non viene generato.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0270",
+        "type": "closed",
+        "question": "Nel MIPS, secondo le slide, per il mascheramento vengono usati:",
+        "options": [
+          {
+            "id": "a",
+            "text": "i bit dall'8 al 15 dello Status register"
+          },
+          {
+            "id": "b",
+            "text": "il registro ALU"
+          },
+          {
+            "id": "c",
+            "text": "il registro dati della periferica"
+          },
+          {
+            "id": "d",
+            "text": "il Program Counter"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: i bit dall'8 al 15 dello Status register.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0271",
+        "type": "closed",
+        "question": "Le interruzioni non mascherabili servono per:",
+        "options": [
+          {
+            "id": "a",
+            "text": "situazioni di emergenza"
+          },
+          {
+            "id": "b",
+            "text": "trasferimenti aritmetici"
+          },
+          {
+            "id": "c",
+            "text": "evitare sempre il kernel"
+          },
+          {
+            "id": "d",
+            "text": "sostituire il bus dati"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: situazioni di emergenza.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0272",
+        "type": "closed",
+        "question": "Rispetto al controllo di programma, la gestione ad interrupt ha generalmente:",
+        "options": [
+          {
+            "id": "a",
+            "text": "minore banda passante e maggiore latenza"
+          },
+          {
+            "id": "b",
+            "text": "maggiore banda passante e minore latenza"
+          },
+          {
+            "id": "c",
+            "text": "banda infinita"
+          },
+          {
+            "id": "d",
+            "text": "latenza nulla"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: minore banda passante e maggiore latenza.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0273",
+        "type": "closed",
+        "question": "Nel modello didattico del corso, il bus unico viene usato per:",
+        "options": [
+          {
+            "id": "a",
+            "text": "memoria e periferiche"
+          },
+          {
+            "id": "b",
+            "text": "solo ALU"
+          },
+          {
+            "id": "c",
+            "text": "solo clock"
+          },
+          {
+            "id": "d",
+            "text": "solo registri floating point"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: memoria e periferiche.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0274",
+        "type": "closed",
+        "question": "L'I/O e' definito come:",
+        "options": [
+          {
+            "id": "a",
+            "text": "insieme di architetture e dispositivi per il trasferimento di informazioni da e verso l'elaboratore"
+          },
+          {
+            "id": "b",
+            "text": "solo trasferimento tra ALU e registri"
+          },
+          {
+            "id": "c",
+            "text": "solo accesso alla cache"
+          },
+          {
+            "id": "d",
+            "text": "solo gestione del clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: insieme di architetture e dispositivi per il trasferimento di informazioni da e verso l'elaboratore.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0275",
+        "type": "closed",
+        "question": "I dispositivi di I/O sono eterogenei per:",
+        "options": [
+          {
+            "id": "a",
+            "text": "velocita, latenze, sincronizzazione e modalita di interazione"
+          },
+          {
+            "id": "b",
+            "text": "solo opcode"
+          },
+          {
+            "id": "c",
+            "text": "solo numero di registri CPU"
+          },
+          {
+            "id": "d",
+            "text": "solo dimensione della ALU"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: velocita, latenze, sincronizzazione e modalita di interazione.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0276",
+        "type": "closed",
+        "question": "Nel corso si considera un bus comune che collega:",
+        "options": [
+          {
+            "id": "a",
+            "text": "CPU, memoria e periferiche"
+          },
+          {
+            "id": "b",
+            "text": "solo ALU e register file"
+          },
+          {
+            "id": "c",
+            "text": "solo cache e ALU"
+          },
+          {
+            "id": "d",
+            "text": "solo PC e IR"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: CPU, memoria e periferiche.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0277",
+        "type": "closed",
+        "question": "Il bus dati serve a trasferire:",
+        "options": [
+          {
+            "id": "a",
+            "text": "dati e istruzioni da e verso dispositivi"
+          },
+          {
+            "id": "b",
+            "text": "solo segnali di controllo"
+          },
+          {
+            "id": "c",
+            "text": "solo indirizzi"
+          },
+          {
+            "id": "d",
+            "text": "solo clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: dati e istruzioni da e verso dispositivi.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0278",
+        "type": "closed",
+        "question": "Il bus di controllo trasporta:",
+        "options": [
+          {
+            "id": "a",
+            "text": "informazioni sulle operazioni e sincronizzazione tra dispositivi"
+          },
+          {
+            "id": "b",
+            "text": "solo dati"
+          },
+          {
+            "id": "c",
+            "text": "solo indirizzi"
+          },
+          {
+            "id": "d",
+            "text": "solo codice ASCII"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: informazioni sulle operazioni e sincronizzazione tra dispositivi.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0279",
+        "type": "closed",
+        "question": "Il bus degli indirizzi trasporta:",
+        "options": [
+          {
+            "id": "a",
+            "text": "indirizzi di memoria o di periferica"
+          },
+          {
+            "id": "b",
+            "text": "solo dati"
+          },
+          {
+            "id": "c",
+            "text": "solo segnali ready"
+          },
+          {
+            "id": "d",
+            "text": "solo interrupt acknowledge"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: indirizzi di memoria o di periferica.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0280",
+        "type": "closed",
+        "question": "Un vantaggio del bus di sistema comune e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "elevata flessibilita"
+          },
+          {
+            "id": "b",
+            "text": "gestione sempre banale del canale condiviso"
+          },
+          {
+            "id": "c",
+            "text": "assenza di periferiche"
+          },
+          {
+            "id": "d",
+            "text": "eliminazione della memoria"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: elevata flessibilita.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0281",
+        "type": "closed",
+        "question": "Uno svantaggio del bus comune e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "gestione complessa del canale condiviso"
+          },
+          {
+            "id": "b",
+            "text": "impossibilita di trasferire dati"
+          },
+          {
+            "id": "c",
+            "text": "assenza del bus indirizzi"
+          },
+          {
+            "id": "d",
+            "text": "assenza di bus controllo"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: gestione complessa del canale condiviso.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0282",
+        "type": "closed",
+        "question": "Le interfacce delle periferiche hanno:",
+        "options": [
+          {
+            "id": "a",
+            "text": "componente hardware e componente software"
+          },
+          {
+            "id": "b",
+            "text": "solo ALU"
+          },
+          {
+            "id": "c",
+            "text": "solo Program Counter"
+          },
+          {
+            "id": "d",
+            "text": "solo clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: componente hardware e componente software.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0283",
+        "type": "closed",
+        "question": "Una interfaccia di periferica contiene:",
+        "options": [
+          {
+            "id": "a",
+            "text": "registri dati/buffer e registri di stato"
+          },
+          {
+            "id": "b",
+            "text": "solo registri floating point"
+          },
+          {
+            "id": "c",
+            "text": "solo istruzioni jump"
+          },
+          {
+            "id": "d",
+            "text": "solo cache lines"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: registri dati/buffer e registri di stato.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0284",
+        "type": "closed",
+        "question": "Nel memory-mapped I/O, i registri della periferica:",
+        "options": [
+          {
+            "id": "a",
+            "text": "sono mappati in memoria"
+          },
+          {
+            "id": "b",
+            "text": "sono sempre dentro la ALU"
+          },
+          {
+            "id": "c",
+            "text": "non hanno indirizzo"
+          },
+          {
+            "id": "d",
+            "text": "sono accessibili solo con istruzioni branch"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: sono mappati in memoria.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0285",
+        "type": "closed",
+        "question": "I registri memory-mapped delle periferiche sono accessibili direttamente da un programma utente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "si', sempre"
+          },
+          {
+            "id": "b",
+            "text": "no, il programma utente deve passare dal sistema operativo"
+          },
+          {
+            "id": "c",
+            "text": "solo se usa add"
+          },
+          {
+            "id": "d",
+            "text": "solo se usa sub"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: no, il programma utente deve passare dal sistema operativo.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0286",
+        "type": "closed",
+        "question": "Dal punto di vista della CPU, l'accesso a una periferica memory-mapped e' simile a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "accesso alla memoria, per esempio con lw/sw"
+          },
+          {
+            "id": "b",
+            "text": "esecuzione di una somma"
+          },
+          {
+            "id": "c",
+            "text": "fetch del clock"
+          },
+          {
+            "id": "d",
+            "text": "incremento automatico del PC"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: accesso alla memoria, per esempio con lw/sw.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0287",
+        "type": "closed",
+        "question": "Nel Programmed I/O la periferica ha ruolo:",
+        "options": [
+          {
+            "id": "a",
+            "text": "passivo"
+          },
+          {
+            "id": "b",
+            "text": "autonomo come nel DMA"
+          },
+          {
+            "id": "c",
+            "text": "identico alla CPU"
+          },
+          {
+            "id": "d",
+            "text": "di interrupt controller"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: passivo.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0288",
+        "type": "closed",
+        "question": "Nel Programmed I/O la CPU:",
+        "options": [
+          {
+            "id": "a",
+            "text": "si occupa sia del controllo sia del trasferimento dati"
+          },
+          {
+            "id": "b",
+            "text": "non interviene mai"
+          },
+          {
+            "id": "c",
+            "text": "usa sempre DMA"
+          },
+          {
+            "id": "d",
+            "text": "non legge mai il registro stato"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: si occupa sia del controllo sia del trasferimento dati.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0289",
+        "type": "closed",
+        "question": "Lo svantaggio principale del Programmed I/O e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "CPU bloccata in busy waiting"
+          },
+          {
+            "id": "b",
+            "text": "impossibilita di trasferire dati"
+          },
+          {
+            "id": "c",
+            "text": "assenza di ready bit"
+          },
+          {
+            "id": "d",
+            "text": "assenza di bus dati"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: CPU bloccata in busy waiting.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0291",
+        "type": "closed",
+        "question": "La periferica avvisa la CPU attivando:",
+        "options": [
+          {
+            "id": "a",
+            "text": "interrupt request"
+          },
+          {
+            "id": "b",
+            "text": "Program Counter"
+          },
+          {
+            "id": "c",
+            "text": "ALUOp"
+          },
+          {
+            "id": "d",
+            "text": "Data segment"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: interrupt request.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0292",
+        "type": "closed",
+        "question": "La CPU informa la periferica di aver rilevato l'interrupt tramite:",
+        "options": [
+          {
+            "id": "a",
+            "text": "interrupt acknowledge"
+          },
+          {
+            "id": "b",
+            "text": "opcode"
+          },
+          {
+            "id": "c",
+            "text": "funct"
+          },
+          {
+            "id": "d",
+            "text": "Stack Pointer"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: interrupt acknowledge.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0293",
+        "type": "closed",
+        "question": "Un vantaggio dell'I/O ad interrupt rispetto al Programmed I/O e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "la CPU non fa piu' busy waiting"
+          },
+          {
+            "id": "b",
+            "text": "la CPU non gestisce mai il trasferimento"
+          },
+          {
+            "id": "c",
+            "text": "non serve contesto"
+          },
+          {
+            "id": "d",
+            "text": "non serve periferica"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: la CPU non fa piu' busy waiting.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0294",
+        "type": "closed",
+        "question": "Il DMA e' usato soprattutto quando:",
+        "options": [
+          {
+            "id": "a",
+            "text": "si trasferiscono velocemente grandi quantita di dati"
+          },
+          {
+            "id": "b",
+            "text": "si trasferisce un solo bit raramente"
+          },
+          {
+            "id": "c",
+            "text": "si vuole eliminare la memoria"
+          },
+          {
+            "id": "d",
+            "text": "si vuole bloccare la CPU in busy wait"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: si trasferiscono velocemente grandi quantita di dati.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0295",
+        "type": "closed",
+        "question": "Con DMA la periferica:",
+        "options": [
+          {
+            "id": "a",
+            "text": "diventa autonoma nell'accesso alla memoria"
+          },
+          {
+            "id": "b",
+            "text": "resta completamente passiva"
+          },
+          {
+            "id": "c",
+            "text": "non puo' accedere alla memoria"
+          },
+          {
+            "id": "d",
+            "text": "sostituisce il clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: diventa autonoma nell'accesso alla memoria.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0296",
+        "type": "closed",
+        "question": "Per DMA servono due registri aggiuntivi per:",
+        "options": [
+          {
+            "id": "a",
+            "text": "indirizzo di memoria e quantita di dati"
+          },
+          {
+            "id": "b",
+            "text": "opcode e funct"
+          },
+          {
+            "id": "c",
+            "text": "PC e IR"
+          },
+          {
+            "id": "d",
+            "text": "solo ready e busy"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: indirizzo di memoria e quantita di dati.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0297",
+        "type": "closed",
+        "question": "Alla fine del trasferimento DMA, la periferica:",
+        "options": [
+          {
+            "id": "a",
+            "text": "invia un interrupt alla CPU"
+          },
+          {
+            "id": "b",
+            "text": "entra in busy waiting"
+          },
+          {
+            "id": "c",
+            "text": "cancella il bus"
+          },
+          {
+            "id": "d",
+            "text": "aggiorna il Program Counter utente"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: invia un interrupt alla CPU.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0300",
+        "type": "closed",
+        "question": "Secondo la lezione, Programmed I/O ha:",
+        "options": [
+          {
+            "id": "a",
+            "text": "banda alta e latenza minima"
+          },
+          {
+            "id": "b",
+            "text": "banda minima e latenza massima"
+          },
+          {
+            "id": "c",
+            "text": "banda nulla"
+          },
+          {
+            "id": "d",
+            "text": "latenza infinita"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: banda alta e latenza minima.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0301",
+        "type": "closed",
+        "question": "Secondo la lezione, Interrupt I/O ha rispetto al Programmed I/O:",
+        "options": [
+          {
+            "id": "a",
+            "text": "minor banda passante e maggior latenza"
+          },
+          {
+            "id": "b",
+            "text": "maggior banda e minor latenza"
+          },
+          {
+            "id": "c",
+            "text": "nessuna operazione aggiuntiva"
+          },
+          {
+            "id": "d",
+            "text": "latenza sempre nulla"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: minor banda passante e maggior latenza.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0302",
+        "type": "closed",
+        "question": "Secondo la lezione, DMA ha:",
+        "options": [
+          {
+            "id": "a",
+            "text": "banda massima e latenza minima"
+          },
+          {
+            "id": "b",
+            "text": "banda minima e latenza massima"
+          },
+          {
+            "id": "c",
+            "text": "busy waiting obbligatorio"
+          },
+          {
+            "id": "d",
+            "text": "nessun accesso alla memoria"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: banda massima e latenza minima.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0303",
+        "type": "closed",
+        "question": "Il bus di sistema e' composto da:",
+        "options": [
+          {
+            "id": "a",
+            "text": "bus dati, bus controllo, bus indirizzi"
+          },
+          {
+            "id": "b",
+            "text": "solo Program Counter e ALU"
+          },
+          {
+            "id": "c",
+            "text": "solo cache e clock"
+          },
+          {
+            "id": "d",
+            "text": "solo registro dati e registro istruzioni"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: bus dati, bus controllo, bus indirizzi.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0304",
+        "type": "closed",
+        "question": "Nel modello del corso, la memoria utente arriva fino a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0x7FFFFFFC`"
+          },
+          {
+            "id": "b",
+            "text": "`0xFFFF0000`"
+          },
+          {
+            "id": "c",
+            "text": "`0x00000000`"
+          },
+          {
+            "id": "d",
+            "text": "`0x80000180`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `0x7FFFFFFC`.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0305",
+        "type": "closed",
+        "question": "Memory Mapped I/O significa che:",
+        "options": [
+          {
+            "id": "a",
+            "text": "i registri della periferica appaiono in memoria"
+          },
+          {
+            "id": "b",
+            "text": "la memoria viene eliminata"
+          },
+          {
+            "id": "c",
+            "text": "la CPU non usa indirizzi"
+          },
+          {
+            "id": "d",
+            "text": "tutte le periferiche usano DMA"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: i registri della periferica appaiono in memoria.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0306",
+        "type": "closed",
+        "question": "La selezione della periferica si attiva quando:",
+        "options": [
+          {
+            "id": "a",
+            "text": "sul bus indirizzi compare la combinazione corrispondente al suo indirizzo"
+          },
+          {
+            "id": "b",
+            "text": "il bus dati vale sempre zero"
+          },
+          {
+            "id": "c",
+            "text": "il clock e' spento"
+          },
+          {
+            "id": "d",
+            "text": "la CPU esegue sempre una syscall"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: sul bus indirizzi compare la combinazione corrispondente al suo indirizzo.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0307",
+        "type": "closed",
+        "question": "I due registri principali di interfaccia di una periferica sono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "registro di stato e registro dati"
+          },
+          {
+            "id": "b",
+            "text": "PC e IR"
+          },
+          {
+            "id": "c",
+            "text": "ALU e control unit"
+          },
+          {
+            "id": "d",
+            "text": "registro opcode e funct"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: registro di stato e registro dati.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0308",
+        "type": "closed",
+        "question": "Il registro di stato:",
+        "options": [
+          {
+            "id": "a",
+            "text": "rappresenta lo stato della periferica ed e' letto dalla CPU"
+          },
+          {
+            "id": "b",
+            "text": "contiene sempre il codice macchina"
+          },
+          {
+            "id": "c",
+            "text": "e' il Program Counter"
+          },
+          {
+            "id": "d",
+            "text": "contiene solo indirizzi di salto"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: rappresenta lo stato della periferica ed e' letto dalla CPU.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0309",
+        "type": "closed",
+        "question": "PCSPIM simula:",
+        "options": [
+          {
+            "id": "a",
+            "text": "console alfanumerica e tastiera utente"
+          },
+          {
+            "id": "b",
+            "text": "hard disk e scheda video reale"
+          },
+          {
+            "id": "c",
+            "text": "stampante fisica e scanner"
+          },
+          {
+            "id": "d",
+            "text": "solo DMA"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: console alfanumerica e tastiera utente.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0310",
+        "type": "closed",
+        "question": "In PCSPIM Receiver e Transmitter sono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "indipendenti"
+          },
+          {
+            "id": "b",
+            "text": "lo stesso dispositivo"
+          },
+          {
+            "id": "c",
+            "text": "sempre sincronizzati automaticamente"
+          },
+          {
+            "id": "d",
+            "text": "usati solo per DMA"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: indipendenti.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0311",
+        "type": "closed",
+        "question": "Un tasto premuto sulla tastiera in PCSPIM:",
+        "options": [
+          {
+            "id": "a",
+            "text": "non viene automaticamente mostrato sulla console"
+          },
+          {
+            "id": "b",
+            "text": "viene sempre stampato automaticamente"
+          },
+          {
+            "id": "c",
+            "text": "cancella il Transmitter"
+          },
+          {
+            "id": "d",
+            "text": "genera sempre DMA"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: non viene automaticamente mostrato sulla console.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0312",
+        "type": "closed",
+        "question": "L'indirizzo del Receiver Control e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0xFFFF0000`"
+          },
+          {
+            "id": "b",
+            "text": "`0xFFFF0004`"
+          },
+          {
+            "id": "c",
+            "text": "`0xFFFF0008`"
+          },
+          {
+            "id": "d",
+            "text": "`0xFFFF000C`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `0xFFFF0000`.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0313",
+        "type": "closed",
+        "question": "L'indirizzo del Receiver Data e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0xFFFF0000`"
+          },
+          {
+            "id": "b",
+            "text": "`0xFFFF0004`"
+          },
+          {
+            "id": "c",
+            "text": "`0xFFFF0008`"
+          },
+          {
+            "id": "d",
+            "text": "`0xFFFF000C`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `0xFFFF0004`.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0314",
+        "type": "closed",
+        "question": "L'indirizzo del Transmitter Control e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0xFFFF0000`"
+          },
+          {
+            "id": "b",
+            "text": "`0xFFFF0004`"
+          },
+          {
+            "id": "c",
+            "text": "`0xFFFF0008`"
+          },
+          {
+            "id": "d",
+            "text": "`0xFFFF000C`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `0xFFFF0008`.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0315",
+        "type": "closed",
+        "question": "L'indirizzo del Transmitter Data e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0xFFFF0000`"
+          },
+          {
+            "id": "b",
+            "text": "`0xFFFF0004`"
+          },
+          {
+            "id": "c",
+            "text": "`0xFFFF0008`"
+          },
+          {
+            "id": "d",
+            "text": "`0xFFFF000C`"
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": "Risposta corretta: `0xFFFF000C`.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0318",
+        "type": "closed",
+        "question": "Il Receiver Data usa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "i primi 8 bit per il codice ASCII del tasto premuto"
+          },
+          {
+            "id": "b",
+            "text": "tutti i 32 bit per il Program Counter"
+          },
+          {
+            "id": "c",
+            "text": "solo il bit 31"
+          },
+          {
+            "id": "d",
+            "text": "nessun bit"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: i primi 8 bit per il codice ASCII del tasto premuto.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0319",
+        "type": "closed",
+        "question": "Il codice in Receiver Data e' valido solo se:",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ready = 1"
+          },
+          {
+            "id": "b",
+            "text": "Ready = 0"
+          },
+          {
+            "id": "c",
+            "text": "Interrupt Enable = 0 sempre"
+          },
+          {
+            "id": "d",
+            "text": "il bus dati e' scollegato"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Ready = 1.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0320",
+        "type": "closed",
+        "question": "Nel Transmitter Control, Ready = 0 significa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "Transmitter occupato a scrivere il carattere precedente"
+          },
+          {
+            "id": "b",
+            "text": "Transmitter pronto a scrivere"
+          },
+          {
+            "id": "c",
+            "text": "Receiver ha ricevuto un carattere"
+          },
+          {
+            "id": "d",
+            "text": "interrupt sempre abilitati"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Transmitter occupato a scrivere il carattere precedente.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0321",
+        "type": "closed",
+        "question": "Se si scrive in Transmitter Data quando Ready = 0:",
+        "options": [
+          {
+            "id": "a",
+            "text": "il carattere non viene visualizzato e va perso"
+          },
+          {
+            "id": "b",
+            "text": "viene sempre stampato"
+          },
+          {
+            "id": "c",
+            "text": "viene salvato automaticamente in coda infinita"
+          },
+          {
+            "id": "d",
+            "text": "viene generato DMA"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: il carattere non viene visualizzato e va perso.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0322",
+        "type": "closed",
+        "question": "Nel controllo di programma, se la periferica non e' pronta, la CPU:",
+        "options": [
+          {
+            "id": "a",
+            "text": "continua a controllare lo stato della periferica"
+          },
+          {
+            "id": "b",
+            "text": "esegue DMA"
+          },
+          {
+            "id": "c",
+            "text": "ignora sempre la periferica"
+          },
+          {
+            "id": "d",
+            "text": "passa automaticamente a interrupt vettorizzato"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: continua a controllare lo stato della periferica.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0323",
+        "type": "closed",
+        "question": "Il ciclo in cui la CPU attende controllando continuamente lo stato della periferica e' detto:",
+        "options": [
+          {
+            "id": "a",
+            "text": "busy wait"
+          },
+          {
+            "id": "b",
+            "text": "DMA"
+          },
+          {
+            "id": "c",
+            "text": "vettorizzazione"
+          },
+          {
+            "id": "d",
+            "text": "cache miss"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: busy wait.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0324",
+        "type": "closed",
+        "question": "Nel controllo di programma, la latenza e' minima perche':",
+        "options": [
+          {
+            "id": "a",
+            "text": "la CPU controlla continuamente se la periferica e' pronta"
+          },
+          {
+            "id": "b",
+            "text": "la CPU non controlla mai la periferica"
+          },
+          {
+            "id": "c",
+            "text": "si usa sempre DMA"
+          },
+          {
+            "id": "d",
+            "text": "si usa un interrupt non mascherabile"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: la CPU controlla continuamente se la periferica e' pronta.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0325",
+        "type": "closed",
+        "question": "Nei trasferimenti multipli con controllo di programma servono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "un ciclo interno di busy wait e un ciclo esterno sui dati"
+          },
+          {
+            "id": "b",
+            "text": "solo un registro PC"
+          },
+          {
+            "id": "c",
+            "text": "solo DMA"
+          },
+          {
+            "id": "d",
+            "text": "nessun controllo di stato"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: un ciclo interno di busy wait e un ciclo esterno sui dati.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/io_filtri.md"
+      },
+      {
+        "id": "io-fc-0495",
+        "type": "open",
+        "question": "Spiega cos'e' l'Input/Output",
+        "answer": "Punti:\n\n- comunicazione tra CPU e periferiche;\n- serve un canale di comunicazione;\n- CPU e periferiche possono essere molto diverse;\n- servono interfacce standard hardware e software;\n- la soluzione migliore dipende dal contesto.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0496",
+        "type": "open",
+        "question": "Spiega il bus di sistema",
+        "answer": "Punti:\n\n- collega processore, memoria e periferiche;\n- Data Bus: dati e istruzioni;\n- Control Bus: tipo di operazione e sincronizzazione;\n- Address Bus: indirizzi;\n- vantaggi: costo, semplicita, flessibilita;\n- svantaggi: bus condiviso, collo di bottiglia, necessita di protocollo di accesso.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0497",
+        "type": "open",
+        "question": "Spiega il Memory Mapped I/O",
+        "answer": "Punti:\n\n- alcuni indirizzi rappresentano registri di periferica;\n- registro di stato;\n- registro dati;\n- CPU usa load/store;\n- QTSPIM usa questo modello;\n- normalmente accessibile solo al sistema operativo;\n- QTSPIM non implementa la separazione tra SO e programmi utente.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0498",
+        "type": "open",
+        "question": "Spiega il Programmed I/O",
+        "answer": "Punti:\n\n- tecnica software;\n- CPU controlla stato e trasferimento;\n- periferica passiva;\n- polling/busy waiting;\n- vantaggio: latenza minima;\n- svantaggio: CPU occupata e sprecata.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0499",
+        "type": "open",
+        "question": "Spiega l'I/O ad interrupt",
+        "answer": "Punti:\n\n- periferica invia interrupt;\n- interrupt = evento asincrono;\n- CPU invia acknowledge;\n- salvataggio contesto;\n- handler/gestore eccezioni;\n- trasferimento dati;\n- ritorno al programma;\n- niente busy waiting;\n- overhead e latenza maggiore rispetto al polling secondo la dispensa.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0500",
+        "type": "open",
+        "question": "Spiega il DMA",
+        "answer": "Punti:\n\n- Direct Memory Access;\n- hardware dedicato;\n- CPU configura trasferimento;\n- registri aggiuntivi: indirizzo e quantita;\n- periferica/controller trasferisce direttamente da o verso memoria;\n- CPU libera;\n- completamento tramite interrupt;\n- QTSPIM non supporta DMA.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0501",
+        "type": "open",
+        "question": "Confronta Programmed I/O, Interrupt I/O e DMA",
+        "answer": "Punti:\n\n- Programmed I/O: polling, latenza minima, CPU sprecata;\n- Interrupt I/O: periferica segnala, niente busy waiting, overhead interrupt, latenza maggiore;\n- DMA: trasferimento hardware diretto, CPU libera, banda massima, richiede hardware dedicato.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0502",
+        "type": "open",
+        "question": "Spiega banda passante e latenza nell'I/O",
+        "answer": "Punti:\n\n- banda passante = quantita di dati trasferiti per unita di tempo;\n- latenza = tempo tra periferica pronta e dato trasferito;\n- Programmed I/O: banda alta e latenza minima, ma CPU occupata;\n- Interrupt I/O: banda minore e latenza maggiore per overhead;\n- DMA: banda massima e latenza minima secondo la dispensa.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0503",
+        "type": "open",
+        "question": "Spiega il terminal device SPIM",
+        "answer": "Punti:\n\n- SPIM simula una periferica terminal device;\n- permette input da tastiera e output su console;\n- richiede `Enable Mapped I/O`;\n- e' diviso in Receiver e Transmitter;\n- Receiver legge caratteri ASCII;\n- Transmitter stampa caratteri ASCII;\n- sono indipendenti: serve eco esplicito.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0504",
+        "type": "open",
+        "question": "Spiega i quattro registri memory-mapped del terminal device",
+        "answer": "Punti:\n\n- Receiver Control `0xffff0000`;\n- Receiver Data `0xffff0004`;\n- Transmitter Control `0xffff0008`;\n- Transmitter Data `0xffff000c`;\n- registri di controllo: ready bit e interrupt enable bit;\n- registri dati: 8 bit ASCII;\n- Receiver Data valido solo se ready=1;\n- scrivere Transmitter Data e' valido solo se Transmitter ready=1.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0505",
+        "type": "open",
+        "question": "Spiega il busy wait su Receiver in SPIM",
+        "answer": "Punti:\n\n- CPU legge Receiver Control;\n- isola bit 0 con `andi`;\n- se bit 0 = 0, ripete il ciclo;\n- se bit 0 = 1, legge Receiver Data;\n- lettura di Receiver Data azzera il ready bit;\n- poi il programma puo' stampare o salvare il carattere.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0506",
+        "type": "open",
+        "question": "Spiega come abilitare interrupt da tastiera in SPIM",
+        "answer": "Punti:\n\n- abilitare interrupt globali nella CPU con Status bit 0;\n- abilitare interrupt mask del Receiver nello Status;\n- abilitare interrupt enable bit nel Receiver Control;\n- usare `mfc0` e `mtc0` per Status;\n- usare `lw/sw` su `0xffff0000` per Receiver Control;\n- interrupt effettivo richiede sia abilitazione periferica sia CPU.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0507",
+        "type": "open",
+        "question": "Spiega il ruolo dei registri Status e Cause",
+        "answer": "Punti:\n\n- Status contiene interrupt enable globale;\n- Status contiene interrupt mask;\n- Status contiene exception level;\n- Cause contiene exception type;\n- Cause contiene pending interrupt bits;\n- CPU viene interrotta solo se interrupt e' pending in Cause e abilitato in Status;\n- in interrupt l'exception code e' 0.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0508",
+        "type": "open",
+        "question": "Spiega l'esempio di interrupt handler per Receiver",
+        "answer": "Punti:\n\n- controlla Cause register copiato in `$k0`;\n- isola pending interrupt bits;\n- verifica se e' interrupt da Receiver;\n- disabilita temporaneamente interrupt da Receiver nella periferica;\n- disabilita interrupt da Receiver nella CPU;\n- legge il carattere da Receiver Data;\n- stampa/gestisce il carattere;\n- riabilita interrupt a fine handler.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0509",
+        "type": "open",
+        "question": "Spiega come si calcola l'uso CPU nei trasferimenti I/O",
+        "answer": "Punti:\n\n- Programmed I/O: cicli utili per byte/word, tempo periferica, cicli totali disponibili, percentuale;\n- Interrupt: interrupt al secondo, cicli per interrupt, rapporto con frequenza CPU;\n- DMA: costo setup + interrupt finale, DMA al secondo, cicli CPU usati, rapporto con frequenza CPU;\n- risultati tipici: `0,00008%`, `50%`, `0,3%`, `10^-11`, `2%`, `80%`.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0510",
+        "type": "open",
+        "question": "Spiega perche' si usa DMA",
+        "answer": "Punti:\n\n- DMA = Direct Memory Access;\n- supera limiti di banda e latenza dell'I/O a interrupt;\n- evita busy wait;\n- rende periferica autonoma nell'accesso alla memoria;\n- utile per trasferimenti veloci di grandi quantita di dati;\n- libera la CPU dal trasferimento elementare.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0511",
+        "type": "open",
+        "question": "Spiega i registri necessari per DMA",
+        "answer": "Punti:\n\n- registri base: controllo/stato e dati;\n- registri aggiuntivi: indirizzo di memoria e quantita dati;\n- sono mappati in memoria;\n- servono per sapere dove trasferire e quanti dati trasferire;\n- il contatore viene aggiornato durante il trasferimento.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0512",
+        "type": "open",
+        "question": "Spiega i quattro passi del DMA",
+        "answer": "Punti:\n\n- predisposizione: CPU imposta indirizzo e quantita;\n- attivazione: CPU avvia trasferimento con un bit di controllo e poi puo' fare altro;\n- trasferimento elementare: periferica accede alla memoria, trasferisce dato, aggiorna puntatore e contatore;\n- se `Cont > 0`, continua con un altro trasferimento elementare;\n- se `Cont = 0`, il trasferimento e' finito;\n- interruzione finale: periferica genera interrupt per notificare la fine.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0513",
+        "type": "open",
+        "question": "Spiega il problema dell'arbitraggio nel DMA",
+        "answer": "Punti:\n\n- periferica accede direttamente alla memoria;\n- anche la CPU puo' voler accedere alla memoria;\n- esempi CPU: fetch istruzione, `lw`, `sw`;\n- serve arbitraggio per decidere chi usa il bus;\n- nel corso i dettagli non vengono trattati;\n- richiede linee di controllo e interfacce piu' complesse.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0514",
+        "type": "open",
+        "question": "Spiega perche' il DMA ha banda massima e latenza minima",
+        "answer": "Punti:\n\n- CPU non esegue istruzioni per ogni trasferimento;\n- trasferimento diretto tra periferica e memoria;\n- la CPU configura e poi puo' fare altro;\n- banda massima perche' non c'e' passaggio continuo attraverso la CPU;\n- latenza minima perche' l'unico ritardo rilevante e' ottenere accesso al bus;\n- a fine trasferimento si usa interrupt finale.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0515",
+        "type": "open",
+        "question": "Spiega perche' si usano gli interrupt",
+        "answer": "Punti:\n\n- servono a liberare la CPU dal busy wait;\n- permettono alla CPU di fare altro mentre la periferica lavora;\n- la periferica segnala quando e' pronta;\n- richiedono una linea di richiesta interrupt;\n- richiedono una leggera complicazione hardware.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0516",
+        "type": "open",
+        "question": "Spiega il flusso di gestione di un interrupt",
+        "answer": "Punti:\n\n- periferica genera interrupt;\n- controllo passa automaticamente alla routine nel kernel;\n- save dello stato;\n- identificazione periferica;\n- gestione periferica / trasferimento dati;\n- restore dello stato;\n- ritorno dall'interrupt con `rfe`;\n- ripresa dall'istruzione successiva all'ultima eseguita.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0517",
+        "type": "open",
+        "question": "Spiega il problema dell'identificazione della periferica",
+        "answer": "Punti:\n\n- con una sola linea di interrupt la CPU sa solo che una periferica ha interrotto;\n- non sa quale;\n- deve controllare i bit di stato delle periferiche;\n- questa operazione e' onerosa se le periferiche sono molte;\n- la vettorizzazione serve a migliorare questo aspetto.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0518",
+        "type": "open",
+        "question": "Spiega la vettorizzazione degli interrupt",
+        "answer": "Punti:\n\n- la periferica invia un codice identificativo;\n- esiste una base del vettore delle interruzioni;\n- il codice viene usato come spiazzamento;\n- la CPU esegue il gestore a `base_vettore + codice_periferica`;\n- il vettore contiene gli indirizzi dei gestori;\n- MIPS32 ha un unico gestore e usa i bit del Cause register.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0519",
+        "type": "open",
+        "question": "Spiega il mascheramento degli interrupt",
+        "answer": "Punti:\n\n- serve a disabilitare temporaneamente gli interrupt;\n- utile quando non si vuole essere interrotti;\n- esempio: mentre si sta gia' gestendo un interrupt;\n- mascheramento globale: un bit abilita/disabilita tutti gli interrupt;\n- mascheramento per linea: AND tra Cause bit e mask bit;\n- in MIPS si usano i bit 8-15 dello Status register;\n- esistono interrupt non mascherabili per emergenze.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0520",
+        "type": "open",
+        "question": "Spiega perche' l'I/O ad interrupt ha minore banda e maggiore latenza rispetto al controllo di programma",
+        "answer": "Punti:\n\n- per ogni trasferimento bisogna attraversare piu' codice;\n- overhead iniziale;\n- passaggio alla routine interrupt;\n- save dello stato;\n- identificazione periferica;\n- gestione;\n- restore;\n- ritorno;\n- quindi il trasferimento richiede piu' tempo.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0521",
+        "type": "open",
+        "question": "Spiega il modello di bus di sistema usato nel corso",
+        "answer": "Punti:\n\n- modello didattico con unico bus;\n- usato sia per memoria sia per periferiche;\n- composto da bus dati, controllo, indirizzi;\n- le architetture reali possono usare gerarchie di bus;\n- nel corso ci si limita al modello semplificato.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0522",
+        "type": "open",
+        "question": "Spiega il Memory Mapped I/O secondo il modello del corso",
+        "answer": "Punti:\n\n- i registri della periferica appaiono in memoria;\n- ogni registro ha una locazione dedicata;\n- lo spazio oltre `0x7FFFFFFC` e' riservato al sistema e usato anche per periferiche;\n- accedere a periferiche diventa simile a leggere/scrivere memoria;\n- non tutte le architetture usano questo schema.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0523",
+        "type": "open",
+        "question": "Spiega come viene selezionata una periferica",
+        "answer": "Punti:\n\n- la CPU pone un indirizzo sul bus indirizzi;\n- ogni periferica ha un circuito di selezione;\n- la selezione si attiva solo se la combinazione di bit corrisponde all'indirizzo della periferica;\n- solo la periferica selezionata partecipa al trasferimento.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0524",
+        "type": "open",
+        "question": "Spiega l'interfaccia di una periferica",
+        "answer": "Punti:\n\n- CPU comunica con la periferica tramite registri;\n- due registri principali: stato e dati;\n- registro stato: dice se periferica pronta/occupata;\n- registro dati: contiene il dato da leggere o scrivere;\n- insieme costituiscono l'interfaccia della periferica.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0525",
+        "type": "open",
+        "question": "Spiega l'esempio della stampante",
+        "answer": "Punti:\n\n- stampante pronta se ha finito di stampare il dato precedente;\n- quando pronta scrive 1 nel registro di stato;\n- CPU legge registro di stato;\n- se trova 1, scrive prossimo carattere nel registro dati;\n- dopo la scrittura, stato diventa 0;\n- CPU deve attendere che torni a 1.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0526",
+        "type": "open",
+        "question": "Spiega le periferiche in PCSPIM",
+        "answer": "Punti:\n\n- PCSPIM simula tastiera e console;\n- tastiera = Receiver;\n- console = Transmitter;\n- entrambe usano registri memory-mapped;\n- servono quattro registri: Receiver Control, Receiver Data, Transmitter Control, Transmitter Data;\n- Receiver e Transmitter sono indipendenti;\n- un tasto premuto non appare automaticamente su console;\n- serve eco esplicito.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0527",
+        "type": "open",
+        "question": "Spiega Receiver Control e Receiver Data",
+        "answer": "Punti:\n\n- Receiver Control usa bit 0 e 1;\n- bit 0 Ready;\n- bit 1 Interrupt Enable;\n- Ready = 1 se e' stato ricevuto un carattere;\n- Ready e' a sola lettura;\n- Receiver Data usa i primi 8 bit;\n- contiene codice ASCII del tasto premuto;\n- codice valido solo se Ready = 1;\n- dopo lettura di Receiver Data, Ready torna a 0.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0528",
+        "type": "open",
+        "question": "Spiega Transmitter Control e Transmitter Data",
+        "answer": "Punti:\n\n- Transmitter Control usa bit 0 e 1;\n- bit 0 Ready;\n- bit 1 Interrupt Enable;\n- Ready = 1 se puo' inviare un nuovo carattere;\n- Ready = 0 se sta ancora scrivendo il carattere precedente;\n- Transmitter Data usa i primi 8 bit;\n- contiene codice ASCII del carattere da stampare;\n- se si scrive quando Ready = 0, il carattere va perso.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0529",
+        "type": "open",
+        "question": "Spiega il controllo di programma",
+        "answer": "Punti:\n\n- tecnica piu' semplice;\n- CPU controlla stato periferica;\n- se periferica non pronta, CPU continua a controllare;\n- se periferica pronta, CPU trasferisce il dato;\n- ciclo `READY?`;\n- busy wait;\n- latenza minima;\n- CPU sprecata durante l'attesa.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0530",
+        "type": "open",
+        "question": "Spiega i trasferimenti multipli con controllo di programma",
+        "answer": "Punti:\n\n- spesso bisogna trasferire piu' di un byte;\n- si usano due cicli: ciclo interno per attendere ready, ciclo esterno per trasferire tutti i dati;\n- bisogna decrementare contatore;\n- bisogna incrementare puntatore;\n- bisogna testare fine trasferimento;\n- il busy wait puo' rendere il metodo inefficiente.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0531",
+        "type": "open",
+        "question": "Spiega perche' alcune periferiche sono critiche",
+        "answer": "Punti:\n\n- periferiche diverse hanno urgenze diverse;\n- una stampante e' lenta e spesso non critica;\n- un disco puo' generare dati che devono essere letti prima che vengano persi/sovrascritti;\n- il controllo di programma non sempre basta;\n- servono interrupt o DMA.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0532",
+        "type": "open",
+        "question": "Spiega cosa si intende per Input/Output nella lezione 2025-2026",
+        "answer": "Punti:\n\n- insieme di architetture e dispositivi;\n- trasferimento di informazioni da e verso l'elaboratore;\n- dispositivi eterogenei per velocita, latenza, sincronizzazione e modalita di interazione;\n- necessita di tecniche diverse di gestione.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0533",
+        "type": "open",
+        "question": "Spiega il bus di sistema nella lezione 2025-2026",
+        "answer": "Punti:\n\n- nel corso si usa un bus comune;\n- collega CPU, memoria e periferiche;\n- contiene dati, indirizzi e segnali di controllo;\n- bus dati: dati e istruzioni;\n- bus controllo: operazioni e sincronizzazione;\n- bus indirizzi: indirizzi memoria/periferica;\n- vantaggi: flessibilita, semplicita, basso costo;\n- svantaggio: gestione complessa del canale condiviso.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0534",
+        "type": "open",
+        "question": "Spiega le periferiche e le interfacce nella lezione 2025-2026",
+        "answer": "Punti:\n\n- periferiche = dispositivi per I/O;\n- collegate tramite bus e/o interfacce;\n- interfacce standardizzate;\n- componente hardware: controllore;\n- componente software: driver;\n- interfaccia con registri dati/buffer e registri di stato.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0535",
+        "type": "open",
+        "question": "Spiega le periferiche mappate in memoria nella lezione 2025-2026",
+        "answer": "Punti:\n\n- parte della memoria riservata al sistema e' usata per periferiche;\n- ogni periferica ha spazio dedicato e identificatore/indirizzo unico;\n- registri dell'interfaccia mappati in memoria;\n- non accessibili direttamente da programmi utente;\n- utenti passano dal sistema operativo;\n- per la CPU accesso simile a memoria, per esempio `lw`/`sw`;\n- non tutte le architetture usano questa soluzione.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0536",
+        "type": "open",
+        "question": "Spiega i passi semplificati dell'I/O",
+        "answer": "Punti:\n\n- CPU interroga stato della periferica;\n- periferica restituisce stato;\n- se pronta, CPU richiede trasferimento;\n- CPU invia o riceve dati.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0537",
+        "type": "open",
+        "question": "Spiega Programmed I/O nella lezione 2025-2026",
+        "answer": "Punti:\n\n- periferica passiva;\n- CPU controlla e trasferisce;\n- CPU predispone controllore periferica;\n- CPU interroga registro stato;\n- attende ready bit;\n- vantaggio: risposta veloce al ready bit;\n- svantaggio: CPU bloccata in busy waiting.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0538",
+        "type": "open",
+        "question": "Spiega Interrupt Driven I/O nella lezione 2025-2026",
+        "answer": "Punti:\n\n- interrupt = evento asincrono;\n- periferica segnala attenzione sul bus controllo;\n- attiva interrupt request;\n- CPU se ne accorge, per esempio in fetch;\n- CPU invia interrupt acknowledge;\n- CPU salva contesto;\n- esegue procedura di risposta;\n- riprende programma interrotto;\n- vantaggio: no busy waiting;\n- svantaggio: CPU gestisce ancora trasferimento.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0539",
+        "type": "open",
+        "question": "Spiega DMA nella lezione 2025-2026",
+        "answer": "Punti:\n\n- Direct Memory Access;\n- usato per trasferire velocemente grandi quantita di dati;\n- periferica autonoma nell'accesso alla memoria;\n- CPU non interviene nel trasferimento;\n- servono due registri aggiuntivi:\n- indirizzo memoria;\n- quantita dati;\n- anche questi registri sono memory-mapped;\n- a fine trasferimento periferica invia interrupt.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      },
+      {
+        "id": "io-fc-0540",
+        "type": "open",
+        "question": "Confronta le prestazioni delle tre tecniche I/O nella lezione 2025-2026",
+        "answer": "Punti:\n\n- definire banda passante;\n- definire latenza;\n- Programmed I/O: banda alta, latenza minima, busy waiting;\n- Interrupt I/O: banda minore, latenza maggiore, piu' operazioni da eseguire;\n- DMA: banda massima, latenza minima, CPU non esegue istruzioni per il trasferimento.",
+        "tags": [
+          "io",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/io_open_questions.md"
+      }
+    ]
+  }
+}

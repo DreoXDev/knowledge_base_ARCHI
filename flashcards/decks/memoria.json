@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-memoria",
+    "name": "Architettura - Memoria",
+    "description": "Flashcard ARCHI generate dalla KB per Memoria.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "memoria"
+    ],
+    "cards": [
+      {
+        "id": "memoria-fc-0354",
+        "type": "closed",
+        "question": "Una RAM da `4096 Kbit` con parola da `4 byte` ha altezza:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`2^12`"
+          },
+          {
+            "id": "b",
+            "text": "`2^15`"
+          },
+          {
+            "id": "c",
+            "text": "`2^17`"
+          },
+          {
+            "id": "d",
+            "text": "`2^22`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `2^17`.",
+        "tags": [
+          "memoria",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/memoria_filtri.md"
+      },
+      {
+        "id": "memoria-fc-0355",
+        "type": "closed",
+        "question": "Se una memoria ha `2^17` parole, servono indirizzi di:",
+        "options": [
+          {
+            "id": "a",
+            "text": "8 bit"
+          },
+          {
+            "id": "b",
+            "text": "16 bit"
+          },
+          {
+            "id": "c",
+            "text": "17 bit"
+          },
+          {
+            "id": "d",
+            "text": "32 bit"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 17 bit.",
+        "tags": [
+          "memoria",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/memoria_filtri.md"
+      },
+      {
+        "id": "memoria-fc-0356",
+        "type": "closed",
+        "question": "Una memoria con indirizzi di parola da 30 bit e parole da 64 bit ha capacita:",
+        "options": [
+          {
+            "id": "a",
+            "text": "1024 MB"
+          },
+          {
+            "id": "b",
+            "text": "4096 MB"
+          },
+          {
+            "id": "c",
+            "text": "8192 MB"
+          },
+          {
+            "id": "d",
+            "text": "`2^30 MB`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 8192 MB.",
+        "tags": [
+          "memoria",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/memoria_filtri.md"
+      },
+      {
+        "id": "memoria-fc-0357",
+        "type": "closed",
+        "question": "Il tempo d'accesso SRAM, secondo l'esercitazione, dipende da posizione, dimensione o tipo di dato?",
+        "options": [
+          {
+            "id": "a",
+            "text": "solo posizione"
+          },
+          {
+            "id": "b",
+            "text": "solo dimensione"
+          },
+          {
+            "id": "c",
+            "text": "solo tipo di dato"
+          },
+          {
+            "id": "d",
+            "text": "nessuna delle tre"
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": "Risposta corretta: nessuna delle tre.",
+        "tags": [
+          "memoria",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/memoria_filtri.md"
+      },
+      {
+        "id": "memoria-fc-0358",
+        "type": "closed",
+        "question": "Le DRAM richiedono refresh periodico?",
+        "options": [
+          {
+            "id": "a",
+            "text": "si"
+          },
+          {
+            "id": "b",
+            "text": "no"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: si.",
+        "tags": [
+          "memoria",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/memoria_filtri.md"
+      },
+      {
+        "id": "memoria-fc-0359",
+        "type": "closed",
+        "question": "Le DRAM sono generalmente piu' lente delle SRAM?",
+        "options": [
+          {
+            "id": "a",
+            "text": "si, circa 5-10 volte"
+          },
+          {
+            "id": "b",
+            "text": "no, sono piu' veloci"
+          },
+          {
+            "id": "c",
+            "text": "hanno la stessa velocita"
+          },
+          {
+            "id": "d",
+            "text": "dipende dal tipo di dato"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: si, circa 5-10 volte.",
+        "tags": [
+          "memoria",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/memoria_filtri.md"
+      },
+      {
+        "id": "memoria-fc-0544",
+        "type": "open",
+        "question": "Come si calcola l'altezza di una RAM e il numero di bit di indirizzo?",
+        "answer": "Punti:\n\n- convertire capacita totale in bit;\n- convertire dimensione parola in bit;\n- numero parole = capacita / dimensione parola;\n- se numero parole = `2^n`, servono `n` bit di indirizzo;\n- esempio `4096 Kbit`, parola `4 byte` -> `2^17` parole -> `17 bit`.",
+        "tags": [
+          "memoria",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/memoria_open_questions.md"
+      },
+      {
+        "id": "memoria-fc-0545",
+        "type": "open",
+        "question": "Spiega SRAM e DRAM",
+        "answer": "Punti:\n\n- SRAM: piu' veloce, piu' piccola, volatile, no refresh;\n- DRAM: piu' grande, piu' lenta, volatile, refresh periodico;\n- refresh ritarda accessi circa 1%-2%;\n- DRAM 5-10 volte piu' lente delle SRAM secondo materiale.",
+        "tags": [
+          "memoria",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/memoria_open_questions.md"
+      }
+    ]
+  }
+}

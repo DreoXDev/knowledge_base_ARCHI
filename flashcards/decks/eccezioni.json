@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-eccezioni",
+    "name": "Architettura - Eccezioni",
+    "description": "Flashcard ARCHI generate dalla KB per Eccezioni.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "eccezioni"
+    ],
+    "cards": [
+      {
+        "id": "eccezioni-fc-0565",
+        "type": "open",
+        "question": "Quali operazioni hardware avvengono quando si attiva un gestore di eccezioni MIPS?",
+        "answer": "Salva l indirizzo in EPC, scrive il codice in Cause, imposta PC all handler 0x80000180, trasferisce controllo al gestore. Il software salva/ripristina registri e ritorna con eret.",
+        "tags": [
+          "eccezioni",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "eccezioni-fc-0599",
+        "type": "open",
+        "question": "Cosa contiene Cause[6:2]?",
+        "answer": "Il codice dell eccezione.",
+        "tags": [
+          "eccezioni",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "eccezioni-fc-0600",
+        "type": "open",
+        "question": "A cosa serve EPC?",
+        "answer": "Memorizza l indirizzo dell istruzione coinvolta/interrotta, usato per riprendere o avanzare dopo la gestione.",
+        "tags": [
+          "eccezioni",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      }
+    ]
+  }
+}

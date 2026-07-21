@@ -354,3 +354,50 @@ Differenza tra macchina combinatoria e sequenziale.
 
 Combinatoria: uscita dipende solo dagli ingressi correnti. Sequenziale: uscita/stato futuro dipende da ingressi e stato precedente, quindi ha memoria.
 
+## FC-0578 - isa_mips - chiusa
+
+Provenienza: `mega_asset_reale`. Stato: `confirmed`.
+
+Fonte: `raw_assets/Mega/1 - Esami/[20-21] Foto Esami/ARCHI-Q-2021_1.jpeg`.
+
+Riferimenti: [[06_exam_training/mega_question_bank/mega_image_transcriptions]], [[05_method_cards/isa/encode_decode_r_type]].
+
+### Fronte
+
+Codifica in binario `sub $s0,$s4,$s1`.
+
+### Retro
+
+R-type: `op=000000`, `rs=$s4=10100`, `rt=$s1=10001`, `rd=$s0=10000`, `shamt=00000`, `funct=sub=100010`. Risultato: `0000 0010 1001 0001 1000 0000 0010 0010`.
+
+## FC-0579 - isa_mips - chiusa
+
+Provenienza: `mega_asset_reale`. Stato: `confirmed_with_visual_uncertainty`.
+
+Fonte: `raw_assets/Mega/1 - Esami/[20-21] Foto Esami/ARCHI-Q-2021_2.jpeg`.
+
+Riferimenti: [[06_exam_training/mega_question_bank/mega_image_transcriptions]], [[05_method_cards/isa/encode_decode_i_type]].
+
+### Fronte
+
+Decodifica `0011 0101 1010 1111 0000 0000 0001 1011`.
+
+### Retro
+
+`001101` e' `ori`; `rs=01101=$t5`; `rt=01111=$t7`; immediato `0x001B=27`. Risultato: `ori $t7,$t5,27`.
+
+## FC-0580 - isa_mips - chiusa
+
+Provenienza: `mega_asset_reale`. Stato: `confirmed`.
+
+Fonte: `raw_assets/Mega/1 - Esami/[20-21] Foto Esami/ARCHI-Q-2021_3.jpeg`.
+
+Riferimenti: [[06_exam_training/mega_question_bank/mega_image_transcriptions]], [[05_method_cards/isa/encode_decode_i_type]], [[03_notes/isa/04_load_store]].
+
+### Fronte
+
+Decodifica `0xACC90018`.
+
+### Retro
+
+`0xACC90018` = `sw $t1,24($a2)`: opcode `101011=sw`, `rs=$a2`, `rt=$t1`, immediato `24`. Se nelle opzioni compare solo `sw $t0,24($a2)`, la risposta corretta e' `nessuna delle altre risposte e' corretta`.

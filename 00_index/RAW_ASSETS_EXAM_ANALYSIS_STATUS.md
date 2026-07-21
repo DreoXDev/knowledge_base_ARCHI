@@ -9,7 +9,7 @@ Fonte: inventario locale di `raw_assets/` e materiali derivati nella KB. Scopo: 
 | `raw_assets/Lezioni Corso/` | analisi ufficiale sostanzialmente chiusa | note, esercizi, method card, ingestion report, piano studio |
 | `raw_assets/Mega/2 - Raccolta domande/*.pdf` | estrazione PDF avviata e question bank creato | [[06_exam_training/mega_question_bank/mega_questions_pdf_extracted]], [[06_exam_training/mega_question_bank/mega_frequency_map_pdf]] |
 | `raw_assets/Mega/1 - Esami/*.pdf` | estrazione PDF avviata | incluso nel question bank Mega |
-| `raw_assets/Mega/1 - Esami/**/*.jpg/jpeg` | inventariato, da trascrivere immagine per immagine | [[06_exam_training/mega_question_bank/mega_asset_inventory]], [[06_exam_training/mega_question_bank/mega_image_transcriptions]] |
+| `raw_assets/Mega/1 - Esami/**/*.jpg/jpeg` | inventariato con hash, da trascrivere immagine per immagine | [[06_exam_training/mega_question_bank/mega_asset_inventory_detailed]], [[06_exam_training/mega_question_bank/mega_image_transcriptions]] |
 | `raw_assets/Bibbia di Archi.pdf` | non ancora trasformato in banca domande completa | alcune note storiche esistenti, ma manca ingestion sistematica |
 
 ## Output flashcard
@@ -41,6 +41,12 @@ Un asset e' completo solo quando:
 2. Risolvere le domande estratte dai PDF Mega non ancora confermate.
 3. Estrarre e deduplicare `Bibbia di Archi.pdf`.
 4. Aggiungere al deck `mega_real_confirmed` le domande Mega appena risolte.
+
+## Aggiornamento operativo 2026-07-15
+
+- Inventario dettagliato: [[06_exam_training/mega_question_bank/mega_asset_inventory_detailed]].
+- Mappa domanda-evidenze PDF: [[06_exam_training/mega_question_bank/mega_question_evidence_map]].
+- Coverage Mega confermata: 107 asset, 9 PDF, 98 immagini, 6 duplicati esatti SHA256.
 
 ## Regola di studio
 

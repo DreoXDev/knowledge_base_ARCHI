@@ -121,6 +121,8 @@
 
 - [[06_exam_training/mega_question_bank/MEGA_ANALYSIS_STATUS|Mega - stato analisi domande note]]
 - [[06_exam_training/mega_question_bank/mega_asset_inventory|Mega - inventario asset]]
+- [[06_exam_training/mega_question_bank/mega_asset_inventory_detailed|Mega - inventario dettagliato asset]]
+- [[06_exam_training/mega_question_bank/mega_question_evidence_map|Mega - mappa domanda-evidenze]]
 - [[06_exam_training/mega_question_bank/mega_frequency_map_pdf|Mega - frequenze domande PDF]]
 - [[06_exam_training/mega_question_bank/mega_high_frequency_solutions|Mega - soluzioni domande frequenti]]
 - [[06_exam_training/mega_question_bank/mega_image_transcriptions|Mega - trascrizioni immagini]]

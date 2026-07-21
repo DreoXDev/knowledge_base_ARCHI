@@ -1,0 +1,1026 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-sequenziali",
+    "name": "Architettura - Reti sequenziali",
+    "description": "Flashcard ARCHI generate dalla KB per Reti sequenziali.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "sequenziali"
+    ],
+    "cards": [
+      {
+        "id": "sequenziali-fc-0360",
+        "type": "closed",
+        "question": "Un circuito combinatorio calcola funzioni che dipendono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "solo dagli input correnti"
+          },
+          {
+            "id": "b",
+            "text": "dallo stato precedente"
+          },
+          {
+            "id": "c",
+            "text": "dal contenuto dei latch"
+          },
+          {
+            "id": "d",
+            "text": "solo dal clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: solo dagli input correnti.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0361",
+        "type": "closed",
+        "question": "In un S-R latch con NOR, cosa succede con `S=0, R=0`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "mantiene il valore precedente"
+          },
+          {
+            "id": "b",
+            "text": "forza `Q=1`"
+          },
+          {
+            "id": "c",
+            "text": "forza `Q=0`"
+          },
+          {
+            "id": "d",
+            "text": "produce sempre configurazione proibita"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: mantiene il valore precedente.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0362",
+        "type": "closed",
+        "question": "In un S-R latch con NOR, cosa succede con `S=0, R=1`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "set"
+          },
+          {
+            "id": "b",
+            "text": "reset"
+          },
+          {
+            "id": "c",
+            "text": "hold"
+          },
+          {
+            "id": "d",
+            "text": "configurazione proibita"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: reset.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0363",
+        "type": "closed",
+        "question": "In un S-R latch con NOR, cosa succede con `S=1, R=0`?",
+        "options": [
+          {
+            "id": "a",
+            "text": "set"
+          },
+          {
+            "id": "b",
+            "text": "reset"
+          },
+          {
+            "id": "c",
+            "text": "hold"
+          },
+          {
+            "id": "d",
+            "text": "configurazione proibita"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: set.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0364",
+        "type": "closed",
+        "question": "In un S-R latch con NOR, la configurazione `S=1, R=1` produce:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`Q=1, Q'=0`"
+          },
+          {
+            "id": "b",
+            "text": "`Q=0, Q'=1`"
+          },
+          {
+            "id": "c",
+            "text": "`Q=0, Q'=0`"
+          },
+          {
+            "id": "d",
+            "text": "mantiene sempre `Old_Q`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `Q=0, Q'=0`.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0365",
+        "type": "closed",
+        "question": "Perche' `S=1, R=1` e' una configurazione non valida in un S-R latch con NOR?",
+        "options": [
+          {
+            "id": "a",
+            "text": "perche' produce `Q=1, Q'=1`"
+          },
+          {
+            "id": "b",
+            "text": "perche' produce `Q=0, Q'=0`, violando la complementarieta"
+          },
+          {
+            "id": "c",
+            "text": "perche' mantiene il valore precedente"
+          },
+          {
+            "id": "d",
+            "text": "perche' equivale a reset valido"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: perche' produce `Q=0, Q'=0`, violando la complementarieta.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0366",
+        "type": "closed",
+        "question": "Nel caso `S=0, R=1, Old_Q=1`, il risultato finale e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`Q=1, Q'=0`"
+          },
+          {
+            "id": "b",
+            "text": "`Q=0, Q'=1`"
+          },
+          {
+            "id": "c",
+            "text": "`Q=0, Q'=0`"
+          },
+          {
+            "id": "d",
+            "text": "indefinito"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `Q=0, Q'=1`.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0367",
+        "type": "closed",
+        "question": "Nel caso `S=1, R=0, Old_Q=0`, il risultato finale e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`Q=1, Q'=0`"
+          },
+          {
+            "id": "b",
+            "text": "`Q=0, Q'=1`"
+          },
+          {
+            "id": "c",
+            "text": "`Q=0, Q'=0`"
+          },
+          {
+            "id": "d",
+            "text": "mantiene sempre `Old_Q=0`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `Q=1, Q'=0`.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0368",
+        "type": "closed",
+        "question": "Un circuito sequenziale calcola funzioni che dipendono anche da:",
+        "options": [
+          {
+            "id": "a",
+            "text": "solo ingressi correnti"
+          },
+          {
+            "id": "b",
+            "text": "uno stato memorizzato"
+          },
+          {
+            "id": "c",
+            "text": "solo porte AND"
+          },
+          {
+            "id": "d",
+            "text": "solo segnali di reset"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: uno stato memorizzato.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0369",
+        "type": "closed",
+        "question": "Quale tra questi e' un esempio di circuito sequenziale asincrono?",
+        "options": [
+          {
+            "id": "a",
+            "text": "SR latch"
+          },
+          {
+            "id": "b",
+            "text": "D flip-flop"
+          },
+          {
+            "id": "c",
+            "text": "ALU"
+          },
+          {
+            "id": "d",
+            "text": "decoder"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: SR latch.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0370",
+        "type": "closed",
+        "question": "Quale tra questi e' un esempio di circuito sequenziale sincrono?",
+        "options": [
+          {
+            "id": "a",
+            "text": "SR latch puro"
+          },
+          {
+            "id": "b",
+            "text": "Flip-flop"
+          },
+          {
+            "id": "c",
+            "text": "porta OR"
+          },
+          {
+            "id": "d",
+            "text": "decoder"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: Flip-flop.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0371",
+        "type": "closed",
+        "question": "La frequenza del clock e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`T`"
+          },
+          {
+            "id": "b",
+            "text": "`1/T`"
+          },
+          {
+            "id": "c",
+            "text": "`T^2`"
+          },
+          {
+            "id": "d",
+            "text": "indipendente dal periodo"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `1/T`.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0372",
+        "type": "closed",
+        "question": "Il clock e' tipicamente rappresentato come:",
+        "options": [
+          {
+            "id": "a",
+            "text": "una tensione costante"
+          },
+          {
+            "id": "b",
+            "text": "un'onda quadra periodica"
+          },
+          {
+            "id": "c",
+            "text": "una porta NOR"
+          },
+          {
+            "id": "d",
+            "text": "un indirizzo di memoria"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: un'onda quadra periodica.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0373",
+        "type": "closed",
+        "question": "Un SR latch con porte NOR e' composto da:",
+        "options": [
+          {
+            "id": "a",
+            "text": "due porte AND indipendenti"
+          },
+          {
+            "id": "b",
+            "text": "due porte NOR concatenate"
+          },
+          {
+            "id": "c",
+            "text": "un solo mux"
+          },
+          {
+            "id": "d",
+            "text": "una ALU a 1 bit"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: due porte NOR concatenate.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0374",
+        "type": "closed",
+        "question": "Nel SR latch, `S` significa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "Set"
+          },
+          {
+            "id": "b",
+            "text": "Store"
+          },
+          {
+            "id": "c",
+            "text": "Shift"
+          },
+          {
+            "id": "d",
+            "text": "Select"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Set.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0375",
+        "type": "closed",
+        "question": "Nel SR latch, `R` significa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "Reset"
+          },
+          {
+            "id": "b",
+            "text": "Read"
+          },
+          {
+            "id": "c",
+            "text": "Register"
+          },
+          {
+            "id": "d",
+            "text": "Ripple"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Reset.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0376",
+        "type": "closed",
+        "question": "Nel SR latch, la combinazione `S=0, R=0`:",
+        "options": [
+          {
+            "id": "a",
+            "text": "mantiene il valore precedente"
+          },
+          {
+            "id": "b",
+            "text": "forza Q=1"
+          },
+          {
+            "id": "c",
+            "text": "forza Q=0"
+          },
+          {
+            "id": "d",
+            "text": "e' sempre instabile"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: mantiene il valore precedente.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0377",
+        "type": "closed",
+        "question": "Nel SR latch, la combinazione `S=1, R=0`:",
+        "options": [
+          {
+            "id": "a",
+            "text": "forza Q=1"
+          },
+          {
+            "id": "b",
+            "text": "forza Q=0"
+          },
+          {
+            "id": "c",
+            "text": "mantiene il valore precedente"
+          },
+          {
+            "id": "d",
+            "text": "produce Q=Q'=1"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: forza Q=1.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0378",
+        "type": "closed",
+        "question": "Nel SR latch, la combinazione `S=0, R=1`:",
+        "options": [
+          {
+            "id": "a",
+            "text": "forza Q=1"
+          },
+          {
+            "id": "b",
+            "text": "forza Q=0"
+          },
+          {
+            "id": "c",
+            "text": "mantiene il valore precedente"
+          },
+          {
+            "id": "d",
+            "text": "e' il caso di set"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: forza Q=0.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0379",
+        "type": "closed",
+        "question": "Nel SR latch con NOR, la combinazione `S=1, R=1`:",
+        "options": [
+          {
+            "id": "a",
+            "text": "mantiene il valore precedente"
+          },
+          {
+            "id": "b",
+            "text": "e' sempre corretta"
+          },
+          {
+            "id": "c",
+            "text": "viola la complementarieta' tra Q e Q'"
+          },
+          {
+            "id": "d",
+            "text": "equivale a clock deasserted"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: viola la complementarieta' tra Q e Q'.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0380",
+        "type": "closed",
+        "question": "Nel D latch, quando il clock e' deasserted:",
+        "options": [
+          {
+            "id": "a",
+            "text": "viene mantenuto il valore precedente"
+          },
+          {
+            "id": "b",
+            "text": "Q segue sempre D"
+          },
+          {
+            "id": "c",
+            "text": "S e R sono entrambi 1"
+          },
+          {
+            "id": "d",
+            "text": "il circuito diventa combinatorio puro"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: viene mantenuto il valore precedente.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0381",
+        "type": "closed",
+        "question": "Nel D latch, quando il clock e' asserted:",
+        "options": [
+          {
+            "id": "a",
+            "text": "viene memorizzato un valore in funzione di D"
+          },
+          {
+            "id": "b",
+            "text": "il valore D viene ignorato"
+          },
+          {
+            "id": "c",
+            "text": "il latch e' sempre instabile"
+          },
+          {
+            "id": "d",
+            "text": "il clock non ha effetto"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: viene memorizzato un valore in funzione di D.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0382",
+        "type": "closed",
+        "question": "Un D flip-flop e' realizzato ponendo in serie:",
+        "options": [
+          {
+            "id": "a",
+            "text": "due D latch, master e slave"
+          },
+          {
+            "id": "b",
+            "text": "due ALU"
+          },
+          {
+            "id": "c",
+            "text": "due decoder"
+          },
+          {
+            "id": "d",
+            "text": "due porte XOR"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: due D latch, master e slave.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0383",
+        "type": "closed",
+        "question": "Un flip-flop e' tipicamente:",
+        "options": [
+          {
+            "id": "a",
+            "text": "level-sensitive"
+          },
+          {
+            "id": "b",
+            "text": "edge-triggered"
+          },
+          {
+            "id": "c",
+            "text": "senza stato"
+          },
+          {
+            "id": "d",
+            "text": "sempre asincrono"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: edge-triggered.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0384",
+        "type": "closed",
+        "question": "Un registro a 32 bit puo' essere costruito con:",
+        "options": [
+          {
+            "id": "a",
+            "text": "32 D flip-flop"
+          },
+          {
+            "id": "b",
+            "text": "1 solo latch"
+          },
+          {
+            "id": "c",
+            "text": "32 ALU"
+          },
+          {
+            "id": "d",
+            "text": "1 decoder"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: 32 D flip-flop.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0385",
+        "type": "closed",
+        "question": "Nel register file, il decoder serve principalmente a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "selezionare il registro da scrivere"
+          },
+          {
+            "id": "b",
+            "text": "sommare due registri"
+          },
+          {
+            "id": "c",
+            "text": "invertire il clock"
+          },
+          {
+            "id": "d",
+            "text": "generare il valore della ALU"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: selezionare il registro da scrivere.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0386",
+        "type": "closed",
+        "question": "Nel datapath, il segnale `Write` determina:",
+        "options": [
+          {
+            "id": "a",
+            "text": "se al fronte di clock il valore D deve essere memorizzato"
+          },
+          {
+            "id": "b",
+            "text": "quale operazione fa la ALU"
+          },
+          {
+            "id": "c",
+            "text": "la frequenza del clock"
+          },
+          {
+            "id": "d",
+            "text": "il valore di Q'"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: se al fronte di clock il valore D deve essere memorizzato.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/sequenziali_filtri.md"
+      },
+      {
+        "id": "sequenziali-fc-0546",
+        "type": "open",
+        "question": "Spiega la differenza tra circuiti combinatori e sequenziali",
+        "answer": "Punti:\n\n- combinatori: dipendono solo dagli input;\n- sequenziali: dipendono anche dallo stato;\n- lo stato e' informazione memorizzata;\n- circuiti sequenziali = elementi di memoria + rete combinatoria;\n- esempi: latch, flip-flop, register file.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/sequenziali_open_questions.md"
+      },
+      {
+        "id": "sequenziali-fc-0547",
+        "type": "open",
+        "question": "Spiega cos'e' il clock",
+        "answer": "Punti:\n\n- segnale periodico a onda quadra;\n- periodo `T`;\n- frequenza `F = 1/T`;\n- rising edge e falling edge;\n- sincronizza scrittura e aggiornamento dello stato;\n- il periodo deve permettere stabilita' degli output.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/sequenziali_open_questions.md"
+      },
+      {
+        "id": "sequenziali-fc-0548",
+        "type": "open",
+        "question": "Spiega l'SR latch",
+        "answer": "Punti:\n\n- circuito asincrono;\n- composto da due NOR concatenate;\n- memorizza un bit;\n- `S = Set`, `R = Reset`;\n- `S=R=0` mantiene;\n- `S=1,R=0` set;\n- `S=0,R=1` reset;\n- `S=R=1` configurazione proibita/instabile.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/sequenziali_open_questions.md"
+      },
+      {
+        "id": "sequenziali-fc-0549",
+        "type": "open",
+        "question": "Spiega perche serve il clock nei circuiti sequenziali",
+        "answer": "Punti:\n\n- gli ingressi del latch possono provenire da circuiti combinatori;\n- gli output combinatori si stabilizzano dopo un certo ritardo;\n- bisogna evitare di memorizzare valori intermedi;\n- il clock abilita la scrittura solo in momenti controllati;\n- il circuito diventa sincrono.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/sequenziali_open_questions.md"
+      },
+      {
+        "id": "sequenziali-fc-0550",
+        "type": "open",
+        "question": "Spiega D latch e D flip-flop",
+        "answer": "Punti:\n\n- D latch elimina la combinazione proibita dell'SR latch;\n- quando clock deasserted mantiene;\n- quando clock asserted memorizza/segue D;\n- D flip-flop = due D latch in serie, master e slave;\n- flip-flop edge-triggered;\n- nel PDF: falling triggered.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/sequenziali_open_questions.md"
+      },
+      {
+        "id": "sequenziali-fc-0551",
+        "type": "open",
+        "question": "Spiega setup time e hold time",
+        "answer": "Punti:\n\n- setup time: dato stabile prima del fronte attivo;\n- hold time: dato stabile dopo il fronte attivo;\n- il periodo di clock deve essere sufficiente;\n- se non rispettati, possibile memorizzazione errata/instabile.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/sequenziali_open_questions.md"
+      },
+      {
+        "id": "sequenziali-fc-0552",
+        "type": "open",
+        "question": "Spiega cos'e' un register file",
+        "answer": "Punti:\n\n- memoria veloce dentro la CPU;\n- contiene registri temporanei;\n- ogni bit e' memorizzato in un D flip-flop;\n- mux per leggere;\n- decoder per scrivere;\n- segnali di controllo e clock per gestire scrittura;\n- collegamento con datapath e ALU.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/sequenziali_open_questions.md"
+      },
+      {
+        "id": "sequenziali-fc-0553",
+        "type": "open",
+        "question": "Spiega il funzionamento dell'S-R latch con NOR",
+        "answer": "Punti:\n\n- e' composto da due porte NOR concatenate;\n- ha input `S` e `R`;\n- ha uscite `Q` e `Q'`;\n- `S=0,R=0` mantiene il valore precedente;\n- `S=0,R=1` resetta, quindi `Q=0`;\n- `S=1,R=0` setta, quindi `Q=1`;\n- `S=1,R=1` e' proibito perche' produce `Q=0,Q'=0`.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/sequenziali_open_questions.md"
+      },
+      {
+        "id": "sequenziali-fc-0554",
+        "type": "open",
+        "question": "Perche `S=1,R=1` e' proibito?",
+        "answer": "Punti:\n\n- in un latch NOR entrambe le NOR ricevono almeno un ingresso a 1;\n- quindi entrambe producono 0;\n- si ottiene `Q=0` e `Q'=0`;\n- questo viola la condizione `Q'=NOT(Q)`;\n- percio' e' una configurazione non valida.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/sequenziali_open_questions.md"
+      },
+      {
+        "id": "sequenziali-fc-0555",
+        "type": "open",
+        "question": "Cosa significa che un S-R latch e' stabile?",
+        "answer": "Punti:\n\n- il circuito ha retroazione;\n- le uscite vengono reinserite come ingressi;\n- uno stato e' stabile se, reinserendo le uscite, si ottengono gli stessi valori;\n- esempi validi stabili: reset `Q=0,Q'=1`, set `Q=1,Q'=0`, hold;\n- `S=1,R=1` puo' produrre un valore stabile ma non valido perche' non complementare.",
+        "tags": [
+          "sequenziali",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/sequenziali_open_questions.md"
+      }
+    ]
+  }
+}

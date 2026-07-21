@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-isa-mips",
+    "name": "Architettura - ISA MIPS",
+    "description": "Flashcard ARCHI generate dalla KB per ISA MIPS.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "isa-mips"
+    ],
+    "cards": [
+      {
+        "id": "isa-mips-fc-0566",
+        "type": "open",
+        "question": "Relazione tra formato R, registri MIPS e numero di registri accessibili.",
+        "answer": "Nel formato R ogni campo registro ha 5 bit, quindi indirizza 2^5=32 registri general purpose.",
+        "tags": [
+          "isa-mips",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "isa-mips-fc-0567",
+        "type": "open",
+        "question": "Relazione tra formato J e finestra di salto MIPS.",
+        "answer": "J ha campo address di 26 bit; si shiftano 2 bit a sinistra e si concatenano i 4 bit alti del PC, raggiungendo una regione da 2^28 byte = 256 MiB.",
+        "tags": [
+          "isa-mips",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "isa-mips-fc-0568",
+        "type": "open",
+        "question": "A una pseudoistruzione MIPS32 corrisponde cosa?",
+        "answer": "Una o piu istruzioni macchina native generate dall assemblatore; non e implementata direttamente dall hardware.",
+        "tags": [
+          "isa-mips",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "isa-mips-fc-0584",
+        "type": "open",
+        "question": "Formato R-type MIPS: campi e dimensioni.",
+        "answer": "op 6, rs 5, rt 5, rd 5, shamt 5, funct 6.",
+        "tags": [
+          "isa-mips",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "isa-mips-fc-0585",
+        "type": "open",
+        "question": "Formato I-type MIPS: campi e dimensioni.",
+        "answer": "op 6, rs 5, rt 5, immediate 16.",
+        "tags": [
+          "isa-mips",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "isa-mips-fc-0586",
+        "type": "open",
+        "question": "Formato J-type MIPS: campi e dimensioni.",
+        "answer": "op 6, address 26.",
+        "tags": [
+          "isa-mips",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "isa-mips-fc-0587",
+        "type": "open",
+        "question": "Formula target branch MIPS.",
+        "answer": "target = PC + 4 + (sign_extend(immediate) << 2).",
+        "tags": [
+          "isa-mips",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "isa-mips-fc-0588",
+        "type": "open",
+        "question": "Perche offset lw/sw e in byte?",
+        "answer": "MIPS e byte-addressable: gli indirizzi identificano byte, anche quando si carica una word.",
+        "tags": [
+          "isa-mips",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      }
+    ]
+  }
+}

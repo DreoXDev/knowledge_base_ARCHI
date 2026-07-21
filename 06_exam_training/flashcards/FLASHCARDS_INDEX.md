@@ -5,7 +5,7 @@ Fonte: KB locale + Mega question bank. Le carte sono separate per provenienza e 
 ## Deck
 
 - [[06_exam_training/flashcards/codex_gap_coverage|codex_gap_coverage]]: 28 carte.
-- [[06_exam_training/flashcards/mega_real_confirmed|mega_real_confirmed]]: 22 carte.
+- [[06_exam_training/flashcards/mega_real_confirmed|mega_real_confirmed]]: 25 carte.
 - [[06_exam_training/flashcards/official_closed|official_closed]]: 386 carte.
 - [[06_exam_training/flashcards/official_open|official_open]]: 169 carte.
 

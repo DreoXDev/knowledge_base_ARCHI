@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-assembly-catena",
+    "name": "Architettura - Assembly e catena programmativa",
+    "description": "Flashcard ARCHI generate dalla KB per Assembly e catena programmativa.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "assembly-catena"
+    ],
+    "cards": [
+      {
+        "id": "assembly-catena-fc-0569",
+        "type": "open",
+        "question": "Cosa fa il linker nella catena programmativa?",
+        "answer": "Prende object file e librerie, risolve riferimenti esterni, riloca indirizzi, produce eseguibile senza unresolved references.",
+        "tags": [
+          "assembly-catena",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "assembly-catena-fc-0570",
+        "type": "open",
+        "question": "Cosa fa l assemblatore nella catena programmativa?",
+        "answer": "Traduce assembly in object file, costruisce symbol table, codifica istruzioni, registra relocation info e unresolved references.",
+        "tags": [
+          "assembly-catena",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "assembly-catena-fc-0571",
+        "type": "open",
+        "question": "In MIPS/SPIM cosa identifica un etichetta?",
+        "answer": "Una locazione di memoria, gestita dall assemblatore tramite symbol table.",
+        "tags": [
+          "assembly-catena",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "assembly-catena-fc-0589",
+        "type": "open",
+        "question": "Differenza tra .ascii e .asciiz.",
+        "answer": ".ascii memorizza i caratteri senza terminatore; .asciiz aggiunge byte zero finale.",
+        "tags": [
+          "assembly-catena",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "assembly-catena-fc-0590",
+        "type": "open",
+        "question": "Perche le procedure non foglia salvano $ra?",
+        "answer": "Ogni jal sovrascrive $ra; se la procedura chiama un altra procedura deve preservare il proprio indirizzo di ritorno.",
+        "tags": [
+          "assembly-catena",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "assembly-catena-fc-0591",
+        "type": "open",
+        "question": "Differenza caller-saved e callee-saved.",
+        "answer": "Caller-saved: il chiamante salva registri temporanei che vuole conservare. Callee-saved: la procedura chiamata salva/ripristina registri saved che usa.",
+        "tags": [
+          "assembly-catena",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      }
+    ]
+  }
+}

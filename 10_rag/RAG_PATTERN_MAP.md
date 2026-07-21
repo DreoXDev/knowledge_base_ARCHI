@@ -2622,3 +2622,24 @@ Aprire:
 
 1. [[03_notes/io/07_prestazioni_io]]
 2. [[05_method_cards/io/io_performance]]
+
+## Pattern: foto Mega codifica/decodifica MIPS
+
+Trigger:
+
+- "convertire istruzione dal formato mnemonico al formato binario"
+- "convertire istruzione dal formato binario al formato mnemonico"
+- "convertire istruzione dal formato esadecimale"
+- "ARCHI-Q-2021"
+- "domande note MIPS"
+- "0xACC90018"
+- "sub $s0,$s4,$s1"
+- "0011 0101 1010 1111"
+
+Aprire:
+
+1. [[06_exam_training/mega_question_bank/mega_image_transcriptions]]
+2. [[06_exam_training/flashcards/mega_real_confirmed]]
+3. [[05_method_cards/isa/encode_decode_i_type]]
+4. [[05_method_cards/isa/encode_decode_r_type]]
+5. [[03_notes/isa/04_load_store]]

@@ -1,0 +1,2700 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-datapath",
+    "name": "Architettura - Datapath",
+    "description": "Flashcard ARCHI generate dalla KB per Datapath.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "datapath"
+    ],
+    "cards": [
+      {
+        "id": "datapath-fc-0138",
+        "type": "closed",
+        "question": "Il Program Counter contiene:",
+        "options": [
+          {
+            "id": "a",
+            "text": "l'indirizzo dell'istruzione corrente"
+          },
+          {
+            "id": "b",
+            "text": "il risultato della ALU"
+          },
+          {
+            "id": "c",
+            "text": "il dato letto dalla memoria"
+          },
+          {
+            "id": "d",
+            "text": "il codice operativo dell'istruzione"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: l'indirizzo dell'istruzione corrente.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0139",
+        "type": "closed",
+        "question": "Nel datapath multi-ciclo, rispetto al single-cycle, il ciclo di clock e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "sempre piu' lungo"
+          },
+          {
+            "id": "b",
+            "text": "piu' corto"
+          },
+          {
+            "id": "c",
+            "text": "assente"
+          },
+          {
+            "id": "d",
+            "text": "uguale al tempo dell'istruzione piu' lunga"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: piu' corto.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0140",
+        "type": "closed",
+        "question": "Nel multi-ciclo, istruzioni diverse possono richiedere:",
+        "options": [
+          {
+            "id": "a",
+            "text": "sempre 1 ciclo"
+          },
+          {
+            "id": "b",
+            "text": "numeri diversi di cicli"
+          },
+          {
+            "id": "c",
+            "text": "solo 2 cicli"
+          },
+          {
+            "id": "d",
+            "text": "nessun ciclo di clock"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: numeri diversi di cicli.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0141",
+        "type": "closed",
+        "question": "Nel datapath multi-ciclo, i registri aggiuntivi servono a:",
+        "options": [
+          {
+            "id": "a",
+            "text": "memorizzare risultati intermedi tra cicli"
+          },
+          {
+            "id": "b",
+            "text": "sostituire completamente il register file"
+          },
+          {
+            "id": "c",
+            "text": "eliminare il PC"
+          },
+          {
+            "id": "d",
+            "text": "evitare il clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: memorizzare risultati intermedi tra cicli.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0142",
+        "type": "closed",
+        "question": "`IR` significa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "Instruction Register"
+          },
+          {
+            "id": "b",
+            "text": "Immediate Register"
+          },
+          {
+            "id": "c",
+            "text": "Internal Result"
+          },
+          {
+            "id": "d",
+            "text": "Instruction Reset"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Instruction Register.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0143",
+        "type": "closed",
+        "question": "`MDR` significa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "Main Datapath Register"
+          },
+          {
+            "id": "b",
+            "text": "Memory Data Register"
+          },
+          {
+            "id": "c",
+            "text": "MIPS Decode Register"
+          },
+          {
+            "id": "d",
+            "text": "Memory Destination Register"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: Memory Data Register.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0144",
+        "type": "closed",
+        "question": "Nel multi-ciclo, il registro `ALUOut` contiene:",
+        "options": [
+          {
+            "id": "a",
+            "text": "sempre l'istruzione corrente"
+          },
+          {
+            "id": "b",
+            "text": "l'output della ALU"
+          },
+          {
+            "id": "c",
+            "text": "sempre il dato letto dalla memoria"
+          },
+          {
+            "id": "d",
+            "text": "solo il valore del funct code"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: l'output della ALU.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0145",
+        "type": "closed",
+        "question": "Nel passo di fetch multi-ciclo si eseguono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`IR <- M[PC]` e `PC <- PC + 4`"
+          },
+          {
+            "id": "b",
+            "text": "`Reg[rd] <- ALUOut`"
+          },
+          {
+            "id": "c",
+            "text": "`M[ALUOut] <- B`"
+          },
+          {
+            "id": "d",
+            "text": "`PC <- IR[15:0]`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `IR <- M[PC]` e `PC <- PC + 4`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0146",
+        "type": "closed",
+        "question": "Nel passo di decode/register fetch si esegue anche:",
+        "options": [
+          {
+            "id": "a",
+            "text": "scrittura in memoria"
+          },
+          {
+            "id": "b",
+            "text": "calcolo anticipato del branch target in `ALUOut`"
+          },
+          {
+            "id": "c",
+            "text": "scrittura del risultato R-Type"
+          },
+          {
+            "id": "d",
+            "text": "completamento del load"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: calcolo anticipato del branch target in `ALUOut`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0147",
+        "type": "closed",
+        "question": "Nel multi-ciclo, una istruzione `lw` richiede:",
+        "options": [
+          {
+            "id": "a",
+            "text": "3 passi"
+          },
+          {
+            "id": "b",
+            "text": "4 passi"
+          },
+          {
+            "id": "c",
+            "text": "5 passi"
+          },
+          {
+            "id": "d",
+            "text": "1 passo"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: 5 passi.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0148",
+        "type": "closed",
+        "question": "Nel multi-ciclo, una istruzione R-Type richiede:",
+        "options": [
+          {
+            "id": "a",
+            "text": "3 passi"
+          },
+          {
+            "id": "b",
+            "text": "4 passi"
+          },
+          {
+            "id": "c",
+            "text": "5 passi"
+          },
+          {
+            "id": "d",
+            "text": "1 passo"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 4 passi.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0149",
+        "type": "closed",
+        "question": "Nel multi-ciclo, `beq` completa l'esecuzione in:",
+        "options": [
+          {
+            "id": "a",
+            "text": "3 passi"
+          },
+          {
+            "id": "b",
+            "text": "4 passi"
+          },
+          {
+            "id": "c",
+            "text": "5 passi"
+          },
+          {
+            "id": "d",
+            "text": "6 passi"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: 3 passi.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0150",
+        "type": "closed",
+        "question": "Nel passo 3 di una R-Type si esegue:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`ALUOut <- A op B`"
+          },
+          {
+            "id": "b",
+            "text": "`MDR <- M[ALUOut]`"
+          },
+          {
+            "id": "c",
+            "text": "`PC <- jump target`"
+          },
+          {
+            "id": "d",
+            "text": "`IR <- M[PC]`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `ALUOut <- A op B`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0151",
+        "type": "closed",
+        "question": "Nel passo 4 di una R-Type si esegue:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`IR <- M[PC]`"
+          },
+          {
+            "id": "b",
+            "text": "`Reg[IR[15:11]] <- ALUOut`"
+          },
+          {
+            "id": "c",
+            "text": "`M[ALUOut] <- B`"
+          },
+          {
+            "id": "d",
+            "text": "`PC <- ALUOut` sempre"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `Reg[IR[15:11]] <- ALUOut`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0152",
+        "type": "closed",
+        "question": "Nel passo 5 di `lw` si esegue:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`M[ALUOut] <- B`"
+          },
+          {
+            "id": "b",
+            "text": "`Reg[IR[20:16]] <- MDR`"
+          },
+          {
+            "id": "c",
+            "text": "`ALUOut <- A op B`"
+          },
+          {
+            "id": "d",
+            "text": "`IR <- M[PC]`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `Reg[IR[20:16]] <- MDR`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0153",
+        "type": "closed",
+        "question": "Nel multi-ciclo, `IorD=0` significa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "la memoria usa il PC come indirizzo"
+          },
+          {
+            "id": "b",
+            "text": "la memoria usa ALUOut come indirizzo"
+          },
+          {
+            "id": "c",
+            "text": "il PC viene scritto condizionatamente"
+          },
+          {
+            "id": "d",
+            "text": "si scrive il register file"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: la memoria usa il PC come indirizzo.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0154",
+        "type": "closed",
+        "question": "Nel multi-ciclo, `IorD=1` significa:",
+        "options": [
+          {
+            "id": "a",
+            "text": "la memoria usa il PC come indirizzo"
+          },
+          {
+            "id": "b",
+            "text": "la memoria usa ALUOut come indirizzo"
+          },
+          {
+            "id": "c",
+            "text": "l'ALU usa il registro B"
+          },
+          {
+            "id": "d",
+            "text": "il register file scrive in rd"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: la memoria usa ALUOut come indirizzo.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0155",
+        "type": "closed",
+        "question": "Nel multi-ciclo, `ALUSrcA=0` seleziona come primo operando ALU:",
+        "options": [
+          {
+            "id": "a",
+            "text": "PC"
+          },
+          {
+            "id": "b",
+            "text": "A"
+          },
+          {
+            "id": "c",
+            "text": "B"
+          },
+          {
+            "id": "d",
+            "text": "MDR"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: PC.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0156",
+        "type": "closed",
+        "question": "Nel multi-ciclo, `ALUSrcA=1` seleziona come primo operando ALU:",
+        "options": [
+          {
+            "id": "a",
+            "text": "PC"
+          },
+          {
+            "id": "b",
+            "text": "A"
+          },
+          {
+            "id": "c",
+            "text": "costante 4"
+          },
+          {
+            "id": "d",
+            "text": "ALUOut"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: A.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0157",
+        "type": "closed",
+        "question": "Nel multi-ciclo, `ALUSrcB=01` seleziona:",
+        "options": [
+          {
+            "id": "a",
+            "text": "B"
+          },
+          {
+            "id": "b",
+            "text": "costante 4"
+          },
+          {
+            "id": "c",
+            "text": "immediato esteso"
+          },
+          {
+            "id": "d",
+            "text": "immediato esteso shiftato"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: costante 4.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0158",
+        "type": "closed",
+        "question": "Nel multi-ciclo, `PCSource=10` seleziona:",
+        "options": [
+          {
+            "id": "a",
+            "text": "ALU output"
+          },
+          {
+            "id": "b",
+            "text": "ALUOut branch target"
+          },
+          {
+            "id": "c",
+            "text": "jump target"
+          },
+          {
+            "id": "d",
+            "text": "MDR"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: jump target.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0159",
+        "type": "closed",
+        "question": "Nel multi-ciclo, `PCWriteCond` scrive il PC:",
+        "options": [
+          {
+            "id": "a",
+            "text": "sempre"
+          },
+          {
+            "id": "b",
+            "text": "solo se anche `Zero` e' attivo"
+          },
+          {
+            "id": "c",
+            "text": "solo per `lw`"
+          },
+          {
+            "id": "d",
+            "text": "solo se `RegWrite=1`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: solo se anche `Zero` e' attivo.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0160",
+        "type": "closed",
+        "question": "La control unit multi-ciclo puo' essere rappresentata come:",
+        "options": [
+          {
+            "id": "a",
+            "text": "un circuito puramente combinatorio senza stato"
+          },
+          {
+            "id": "b",
+            "text": "una FSM"
+          },
+          {
+            "id": "c",
+            "text": "una ALU"
+          },
+          {
+            "id": "d",
+            "text": "una data memory"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: una FSM.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0161",
+        "type": "closed",
+        "question": "Nel circuito sequenziale per il controllo, lo state register memorizza:",
+        "options": [
+          {
+            "id": "a",
+            "text": "lo stato corrente"
+          },
+          {
+            "id": "b",
+            "text": "il dato letto dalla memoria"
+          },
+          {
+            "id": "c",
+            "text": "il campo immediate"
+          },
+          {
+            "id": "d",
+            "text": "il risultato della ALU"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: lo stato corrente.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0162",
+        "type": "closed",
+        "question": "Quale tra queste istruzioni e' aritmetico-logica nel subset considerato?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`add`"
+          },
+          {
+            "id": "b",
+            "text": "`lw`"
+          },
+          {
+            "id": "c",
+            "text": "`sw`"
+          },
+          {
+            "id": "d",
+            "text": "`beq`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: `add`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0163",
+        "type": "closed",
+        "question": "Quale tra queste istruzioni e' memory-reference?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`add`"
+          },
+          {
+            "id": "b",
+            "text": "`lw`"
+          },
+          {
+            "id": "c",
+            "text": "`beq`"
+          },
+          {
+            "id": "d",
+            "text": "`j`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `lw`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0164",
+        "type": "closed",
+        "question": "Quale tra queste istruzioni e' control-flow?",
+        "options": [
+          {
+            "id": "a",
+            "text": "`sub`"
+          },
+          {
+            "id": "b",
+            "text": "`or`"
+          },
+          {
+            "id": "c",
+            "text": "`lw`"
+          },
+          {
+            "id": "d",
+            "text": "`beq`"
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": "Risposta corretta: `beq`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0165",
+        "type": "closed",
+        "question": "Per realizzare un datapath, il primo passo e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "stabilire il set di istruzioni da implementare"
+          },
+          {
+            "id": "b",
+            "text": "scegliere casualmente i mux"
+          },
+          {
+            "id": "c",
+            "text": "scrivere direttamente il codice assembly"
+          },
+          {
+            "id": "d",
+            "text": "eliminare la control unit"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: stabilire il set di istruzioni da implementare.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0166",
+        "type": "closed",
+        "question": "Durante il fetch, l'indirizzo dell'istruzione da leggere si trova in:",
+        "options": [
+          {
+            "id": "a",
+            "text": "PC"
+          },
+          {
+            "id": "b",
+            "text": "ALUOut"
+          },
+          {
+            "id": "c",
+            "text": "MDR"
+          },
+          {
+            "id": "d",
+            "text": "RegWrite"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: PC.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0167",
+        "type": "closed",
+        "question": "Durante il fetch, dopo la lettura dell'istruzione, il PC viene:",
+        "options": [
+          {
+            "id": "a",
+            "text": "decrementato di 4"
+          },
+          {
+            "id": "b",
+            "text": "incrementato di 4"
+          },
+          {
+            "id": "c",
+            "text": "azzerato"
+          },
+          {
+            "id": "d",
+            "text": "copiato nel register file"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: incrementato di 4.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0168",
+        "type": "closed",
+        "question": "Nel decode, il processore identifica il tipo di istruzione usando:",
+        "options": [
+          {
+            "id": "a",
+            "text": "opcode"
+          },
+          {
+            "id": "b",
+            "text": "solo il PC"
+          },
+          {
+            "id": "c",
+            "text": "solo MemWrite"
+          },
+          {
+            "id": "d",
+            "text": "solo il dato letto dalla memoria"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: opcode.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0169",
+        "type": "closed",
+        "question": "Se necessario, per identificare l'operazione specifica il processore usa anche:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`PCSrc`"
+          },
+          {
+            "id": "b",
+            "text": "funct code"
+          },
+          {
+            "id": "c",
+            "text": "`MemtoReg`"
+          },
+          {
+            "id": "d",
+            "text": "`Write data`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: funct code.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0170",
+        "type": "closed",
+        "question": "Per implementare il fetch servono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "instruction memory, PC e adder"
+          },
+          {
+            "id": "b",
+            "text": "solo data memory"
+          },
+          {
+            "id": "c",
+            "text": "solo register file"
+          },
+          {
+            "id": "d",
+            "text": "solo multiplexer"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: instruction memory, PC e adder.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0171",
+        "type": "closed",
+        "question": "Per `lw` e `sw`, oltre a register file e ALU servono:",
+        "options": [
+          {
+            "id": "a",
+            "text": "solo il PC"
+          },
+          {
+            "id": "b",
+            "text": "data memory e sign-extension unit"
+          },
+          {
+            "id": "c",
+            "text": "solo shift left 2"
+          },
+          {
+            "id": "d",
+            "text": "solo jump address"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: data memory e sign-extension unit.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0172",
+        "type": "closed",
+        "question": "Per `beq`, il datapath usa la ALU per:",
+        "options": [
+          {
+            "id": "a",
+            "text": "scrivere sempre in memoria"
+          },
+          {
+            "id": "b",
+            "text": "valutare la condizione del branch"
+          },
+          {
+            "id": "c",
+            "text": "incrementare sempre il registro destinazione"
+          },
+          {
+            "id": "d",
+            "text": "scegliere il campo funct"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: valutare la condizione del branch.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0173",
+        "type": "closed",
+        "question": "Nel single-cycle, ogni istruzione viene eseguita:",
+        "options": [
+          {
+            "id": "a",
+            "text": "in un ciclo di clock"
+          },
+          {
+            "id": "b",
+            "text": "in un numero variabile di cicli"
+          },
+          {
+            "id": "c",
+            "text": "sempre in due cicli"
+          },
+          {
+            "id": "d",
+            "text": "senza clock"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: in un ciclo di clock.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0174",
+        "type": "closed",
+        "question": "Lo svantaggio principale del single-cycle indicato nella lezione e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "impossibilita di eseguire `lw`"
+          },
+          {
+            "id": "b",
+            "text": "spreco di tempo"
+          },
+          {
+            "id": "c",
+            "text": "assenza di ALU"
+          },
+          {
+            "id": "d",
+            "text": "impossibilita di usare il PC"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: spreco di tempo.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0175",
+        "type": "closed",
+        "question": "Nel multi-ciclo, istruzioni di tipo diverso:",
+        "options": [
+          {
+            "id": "a",
+            "text": "devono durare sempre un ciclo"
+          },
+          {
+            "id": "b",
+            "text": "possono essere eseguite in un numero diverso di cicli"
+          },
+          {
+            "id": "c",
+            "text": "non usano il clock"
+          },
+          {
+            "id": "d",
+            "text": "non usano il datapath"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: possono essere eseguite in un numero diverso di cicli.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0176",
+        "type": "closed",
+        "question": "In MIPS, l'indirizzo sequenziale dell'istruzione successiva e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`PC + 1`"
+          },
+          {
+            "id": "b",
+            "text": "`PC + 2`"
+          },
+          {
+            "id": "c",
+            "text": "`PC + 4`"
+          },
+          {
+            "id": "d",
+            "text": "`PC << 2`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `PC + 4`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0177",
+        "type": "closed",
+        "question": "Il register file MIPS ha numeri di registro larghi:",
+        "options": [
+          {
+            "id": "a",
+            "text": "4 bit"
+          },
+          {
+            "id": "b",
+            "text": "5 bit"
+          },
+          {
+            "id": "c",
+            "text": "16 bit"
+          },
+          {
+            "id": "d",
+            "text": "32 bit"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 5 bit.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0178",
+        "type": "closed",
+        "question": "Perche' i numeri di registro sono larghi 5 bit?",
+        "options": [
+          {
+            "id": "a",
+            "text": "perche' le istruzioni sono lunghe 5 byte"
+          },
+          {
+            "id": "b",
+            "text": "perche' ci sono 32 registri, cioe' `2^5`"
+          },
+          {
+            "id": "c",
+            "text": "perche' il PC e' di 5 bit"
+          },
+          {
+            "id": "d",
+            "text": "perche' ogni registro contiene 5 parole"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: perche' ci sono 32 registri, cioe' `2^5`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0179",
+        "type": "closed",
+        "question": "Nel datapath single-cycle, una istruzione viene eseguita:",
+        "options": [
+          {
+            "id": "a",
+            "text": "in un solo ciclo di clock"
+          },
+          {
+            "id": "b",
+            "text": "sempre in cinque cicli"
+          },
+          {
+            "id": "c",
+            "text": "solo in mezzo ciclo"
+          },
+          {
+            "id": "d",
+            "text": "con una FSM di piu' stati"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: in un solo ciclo di clock.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0180",
+        "type": "closed",
+        "question": "Perche' il datapath single-cycle usa instruction memory e data memory separate?",
+        "options": [
+          {
+            "id": "a",
+            "text": "perche' istruzioni e dati hanno sempre formato diverso"
+          },
+          {
+            "id": "b",
+            "text": "perche' e' sempre meno costoso"
+          },
+          {
+            "id": "c",
+            "text": "perche' in un ciclo puo' servire accedere sia all'istruzione sia ai dati"
+          },
+          {
+            "id": "d",
+            "text": "perche' il register file non puo' essere letto"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: perche' in un ciclo puo' servire accedere sia all'istruzione sia ai dati.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0181",
+        "type": "closed",
+        "question": "Per una istruzione R-format, `RegDst` vale:",
+        "options": [
+          {
+            "id": "a",
+            "text": "0"
+          },
+          {
+            "id": "b",
+            "text": "1"
+          },
+          {
+            "id": "c",
+            "text": "X sempre"
+          },
+          {
+            "id": "d",
+            "text": "uguale a `Zero`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 1.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0182",
+        "type": "closed",
+        "question": "Per una `lw`, `MemtoReg` deve selezionare:",
+        "options": [
+          {
+            "id": "a",
+            "text": "ALU result"
+          },
+          {
+            "id": "b",
+            "text": "dato letto da data memory"
+          },
+          {
+            "id": "c",
+            "text": "branch target"
+          },
+          {
+            "id": "d",
+            "text": "PC+4"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: dato letto da data memory.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0183",
+        "type": "closed",
+        "question": "Per una `sw`, `RegWrite` vale:",
+        "options": [
+          {
+            "id": "a",
+            "text": "0"
+          },
+          {
+            "id": "b",
+            "text": "1"
+          },
+          {
+            "id": "c",
+            "text": "X"
+          },
+          {
+            "id": "d",
+            "text": "uguale a `MemRead`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: 0.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0184",
+        "type": "closed",
+        "question": "Per una `beq`, il segnale `Branch` vale:",
+        "options": [
+          {
+            "id": "a",
+            "text": "0"
+          },
+          {
+            "id": "b",
+            "text": "1"
+          },
+          {
+            "id": "c",
+            "text": "X"
+          },
+          {
+            "id": "d",
+            "text": "sempre uguale a `RegWrite`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: 1.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0185",
+        "type": "closed",
+        "question": "Il segnale `PCSrc` per `beq` viene ottenuto da:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`RegWrite AND MemRead`"
+          },
+          {
+            "id": "b",
+            "text": "`Branch AND Zero`"
+          },
+          {
+            "id": "c",
+            "text": "`ALUSrc OR MemtoReg`"
+          },
+          {
+            "id": "d",
+            "text": "solo dal campo `funct`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `Branch AND Zero`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0186",
+        "type": "closed",
+        "question": "Il branch target address in MIPS si calcola come:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`PC + offset`"
+          },
+          {
+            "id": "b",
+            "text": "`PC + 4 + offset`"
+          },
+          {
+            "id": "c",
+            "text": "`PC + 4 + (sign_extend(offset) << 2)`"
+          },
+          {
+            "id": "d",
+            "text": "`PC << 2`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `PC + 4 + (sign_extend(offset) << 2)`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0187",
+        "type": "closed",
+        "question": "Per confrontare i registri in `beq`, la ALU esegue tipicamente:",
+        "options": [
+          {
+            "id": "a",
+            "text": "addizione"
+          },
+          {
+            "id": "b",
+            "text": "sottrazione"
+          },
+          {
+            "id": "c",
+            "text": "OR"
+          },
+          {
+            "id": "d",
+            "text": "shift left 2"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: sottrazione.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0188",
+        "type": "closed",
+        "question": "Il segnale `Zero` della ALU e' usato in `beq` per capire se:",
+        "options": [
+          {
+            "id": "a",
+            "text": "i due registri sono uguali"
+          },
+          {
+            "id": "b",
+            "text": "il PC e' nullo"
+          },
+          {
+            "id": "c",
+            "text": "la memoria e' vuota"
+          },
+          {
+            "id": "d",
+            "text": "il registro destinazione e' `rd`"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: i due registri sono uguali.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0189",
+        "type": "closed",
+        "question": "Nel datapath multicycle, `IR` indica:",
+        "options": [
+          {
+            "id": "a",
+            "text": "Instruction Register"
+          },
+          {
+            "id": "b",
+            "text": "Immediate Register"
+          },
+          {
+            "id": "c",
+            "text": "Internal RAM"
+          },
+          {
+            "id": "d",
+            "text": "Instruction Reset"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: Instruction Register.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0190",
+        "type": "closed",
+        "question": "Nel datapath multicycle, `MDR` conserva:",
+        "options": [
+          {
+            "id": "a",
+            "text": "il valore del PC"
+          },
+          {
+            "id": "b",
+            "text": "il dato letto dalla memoria"
+          },
+          {
+            "id": "c",
+            "text": "il codice ALUOp"
+          },
+          {
+            "id": "d",
+            "text": "il branch target sempre"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: il dato letto dalla memoria.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0191",
+        "type": "closed",
+        "question": "Nel multicycle, la control unit e' spesso rappresentata come:",
+        "options": [
+          {
+            "id": "a",
+            "text": "una sola porta AND"
+          },
+          {
+            "id": "b",
+            "text": "una FSM"
+          },
+          {
+            "id": "c",
+            "text": "una memoria dati"
+          },
+          {
+            "id": "d",
+            "text": "un registro MIPS"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: una FSM.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0192",
+        "type": "closed",
+        "question": "Una eccezione e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "un evento sincrono generato all'interno del processore"
+          },
+          {
+            "id": "b",
+            "text": "un evento asincrono generato sempre da I/O"
+          },
+          {
+            "id": "c",
+            "text": "una normale istruzione di salto"
+          },
+          {
+            "id": "d",
+            "text": "un registro del coprocessore 0"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: un evento sincrono generato all'interno del processore.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0193",
+        "type": "closed",
+        "question": "Una interruzione e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "un evento sempre causato da overflow"
+          },
+          {
+            "id": "b",
+            "text": "un evento asincrono esterno al processore"
+          },
+          {
+            "id": "c",
+            "text": "una istruzione non valida"
+          },
+          {
+            "id": "d",
+            "text": "il contenuto del registro `EPC`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: un evento asincrono esterno al processore.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0194",
+        "type": "closed",
+        "question": "Nel modello MIPS della lezione, la causa dell'eccezione viene salvata in:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`EPC`"
+          },
+          {
+            "id": "b",
+            "text": "`Cause`"
+          },
+          {
+            "id": "c",
+            "text": "`MDR`"
+          },
+          {
+            "id": "d",
+            "text": "`ALUOut`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `Cause`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0196",
+        "type": "closed",
+        "question": "L'indirizzo fisso dell'handler MIPS mostrato nella lezione e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0x00400000`"
+          },
+          {
+            "id": "b",
+            "text": "`0x10010000`"
+          },
+          {
+            "id": "c",
+            "text": "`0x80000180`"
+          },
+          {
+            "id": "d",
+            "text": "`0x00000030`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `0x80000180`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0197",
+        "type": "closed",
+        "question": "Nel datapath con eccezioni, `PCSource=11` seleziona:",
+        "options": [
+          {
+            "id": "a",
+            "text": "il branch target in `ALUOut`"
+          },
+          {
+            "id": "b",
+            "text": "il jump target"
+          },
+          {
+            "id": "c",
+            "text": "l'output diretto della ALU"
+          },
+          {
+            "id": "d",
+            "text": "l'indirizzo fisso dell'handler"
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": "Risposta corretta: l'indirizzo fisso dell'handler.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0198",
+        "type": "closed",
+        "question": "Il registro CP0 numero 14 e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`Cause`"
+          },
+          {
+            "id": "b",
+            "text": "`Status`"
+          },
+          {
+            "id": "c",
+            "text": "`EPC`"
+          },
+          {
+            "id": "d",
+            "text": "`BadVAddr`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `EPC`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0199",
+        "type": "closed",
+        "question": "Il registro CP0 numero 13 e':",
+        "options": [
+          {
+            "id": "a",
+            "text": "`EPC`"
+          },
+          {
+            "id": "b",
+            "text": "`BadVAddr`"
+          },
+          {
+            "id": "c",
+            "text": "`Cause`"
+          },
+          {
+            "id": "d",
+            "text": "`MDR`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `Cause`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0200",
+        "type": "closed",
+        "question": "Il codice `AdEL` indica:",
+        "options": [
+          {
+            "id": "a",
+            "text": "address error in load o instruction fetch"
+          },
+          {
+            "id": "b",
+            "text": "arithmetic overflow"
+          },
+          {
+            "id": "c",
+            "text": "syscall"
+          },
+          {
+            "id": "d",
+            "text": "breakpoint"
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": "Risposta corretta: address error in load o instruction fetch.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0201",
+        "type": "closed",
+        "question": "Il codice `Ov` indica:",
+        "options": [
+          {
+            "id": "a",
+            "text": "address error in store"
+          },
+          {
+            "id": "b",
+            "text": "arithmetic overflow"
+          },
+          {
+            "id": "c",
+            "text": "reserved instruction"
+          },
+          {
+            "id": "d",
+            "text": "hardware interrupt"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: arithmetic overflow.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0202",
+        "type": "closed",
+        "question": "Nell'esempio di overflow della lezione, dopo l'eccezione il `PC` vale:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0x00400030`"
+          },
+          {
+            "id": "b",
+            "text": "`0x80000180`"
+          },
+          {
+            "id": "c",
+            "text": "`0x10010003`"
+          },
+          {
+            "id": "d",
+            "text": "`0x00000000`"
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": "Risposta corretta: `0x80000180`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0203",
+        "type": "closed",
+        "question": "Nell'esercizio con `lw $t2, 3($t0)` e `$t0 = 0x10010000`, `BadVAddr` vale:",
+        "options": [
+          {
+            "id": "a",
+            "text": "`0x10010000`"
+          },
+          {
+            "id": "b",
+            "text": "`0x10010004`"
+          },
+          {
+            "id": "c",
+            "text": "`0x10010003`"
+          },
+          {
+            "id": "d",
+            "text": "`0x0040002c`"
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": "Risposta corretta: `0x10010003`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-closed"
+        ],
+        "source": "06_exam_training/closed_questions/datapath_filtri.md"
+      },
+      {
+        "id": "datapath-fc-0456",
+        "type": "open",
+        "question": "Spiega la differenza tra datapath e control unit",
+        "answer": "Punti:\n\n- datapath contiene e manipola dati;\n- control unit genera segnali;\n- mux selezionano sorgenti;\n- segnali abilitano scritture;\n- ALU control sceglie operazione ALU;\n- tutto dipende dal tipo di istruzione.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0457",
+        "type": "open",
+        "question": "Spiega i passi comuni dell'esecuzione di un'istruzione MIPS",
+        "answer": "Punti:\n\n- PC manda indirizzo a instruction memory;\n- instruction memory restituisce istruzione;\n- PC viene incrementato a PC+4;\n- register file legge uno o due registri;\n- dopo questi passi il flusso dipende dalla classe dell'istruzione.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0458",
+        "type": "open",
+        "question": "Spiega il datapath per una istruzione R-type",
+        "answer": "Punti:\n\n- legge due registri;\n- ALU esegue operazione;\n- risultato scritto in `rd`;\n- `RegDst=1`;\n- `ALUSrc=0`;\n- `MemtoReg=0`;\n- `RegWrite=1`;\n- `ALUOp=10`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0459",
+        "type": "open",
+        "question": "Spiega il datapath per `lw`",
+        "answer": "Punti:\n\n- legge registro base;\n- sign-extend offset;\n- ALU calcola indirizzo;\n- data memory legge;\n- dato letto scritto in `rt`;\n- `RegDst=0`;\n- `ALUSrc=1`;\n- `MemtoReg=1`;\n- `RegWrite=1`;\n- `MemRead=1`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0460",
+        "type": "open",
+        "question": "Spiega il datapath per `sw`",
+        "answer": "Punti:\n\n- legge registro base e registro dati;\n- sign-extend offset;\n- ALU calcola indirizzo;\n- data memory scrive;\n- non scrive nel register file;\n- `ALUSrc=1`;\n- `MemWrite=1`;\n- `RegWrite=0`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0461",
+        "type": "open",
+        "question": "Spiega il datapath per `beq`",
+        "answer": "Punti:\n\n- legge due registri;\n- ALU sottrae;\n- se risultato zero, `Zero=1`;\n- branch target = `PC+4+(sign_extend(offset)<<2)`;\n- PCSrc = `Branch AND Zero`;\n- se branch non presa, PC = `PC+4`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0462",
+        "type": "open",
+        "question": "Spiega perche serve `shift left 2` nel branch",
+        "answer": "Punti:\n\n- offset branch espresso in parole;\n- istruzioni MIPS lunghe 4 byte;\n- shift left 2 equivale a moltiplicare per 4;\n- si ottiene offset in byte;\n- target = `PC+4+(offset<<2)`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0463",
+        "type": "open",
+        "question": "Spiega la tabella dei segnali di controllo single-cycle",
+        "answer": "Punti:\n\n- R-format scrive `rd`, usa ALU e non memoria;\n- `lw` usa ALU per indirizzo, legge memoria, scrive `rt`;\n- `sw` usa ALU per indirizzo, scrive memoria, non scrive registro;\n- `beq` confronta con ALU, non scrive registri/memoria, usa Branch.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0464",
+        "type": "open",
+        "question": "Spiega single-cycle vs multicycle",
+        "answer": "Punti:\n\n- single-cycle: una istruzione per ciclo, ciclo lungo, controllo semplice;\n- multicycle: istruzione in piu' cicli, ciclo piu' corto, risorse riusate;\n- multicycle richiede registri intermedi;\n- multicycle control come FSM;\n- CPI single-cycle = 1, multicycle variabile.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0465",
+        "type": "open",
+        "question": "Spiega i registri intermedi nel multicycle datapath",
+        "answer": "Punti:\n\n- `IR`: conserva istruzione;\n- `MDR`: conserva dato letto da memoria;\n- `A` e `B`: conservano valori letti dal register file;\n- `ALUOut`: conserva risultato ALU;\n- servono perche' i dati devono vivere tra cicli diversi.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0466",
+        "type": "open",
+        "question": "Spiega come viene scritto il PC nel multicycle",
+        "answer": "Punti:\n\n- `PCWrite` scrive PC incondizionatamente;\n- `PCWriteCond` abilita scrittura condizionata per branch;\n- `Zero` indica confronto vero;\n- controllo finale: `PCWrite OR (PCWriteCond AND Zero)`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0467",
+        "type": "open",
+        "question": "Come si realizza un datapath?",
+        "answer": "Punti:\n\n- stabilire set di istruzioni;\n- identificare componenti;\n- stabilire metodologia di clocking;\n- assemblare datapath;\n- identificare segnali di controllo;\n- analizzare implementazione di ogni istruzione;\n- determinare setting dei segnali;\n- assemblare logica di controllo.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0468",
+        "type": "open",
+        "question": "Spiega fetch, decode, execute",
+        "answer": "Punti:\n\n- fetch legge istruzione da memoria;\n- l'indirizzo e' nel PC;\n- istruzione salvata nell'Instruction Register;\n- PC incrementato di 4;\n- decode legge campi istruzione;\n- opcode identifica tipo istruzione;\n- funct code usato se necessario;\n- execute esegue i passi specifici dell'istruzione.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0469",
+        "type": "open",
+        "question": "Spiega cosa serve per implementare il fetch",
+        "answer": "Punti:\n\n- instruction memory;\n- PC;\n- adder;\n- PC contiene indirizzo istruzione;\n- instruction memory restituisce istruzione;\n- adder calcola `PC+4`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0470",
+        "type": "open",
+        "question": "Spiega execute per R-Type secondo la Lezione 4",
+        "answer": "Punti:\n\n- usa register file e ALU;\n- legge due registri;\n- ALU esegue operazione;\n- risultato scritto nel register file;\n- segnali importanti: `RegWrite`, `ALU operation`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0471",
+        "type": "open",
+        "question": "Spiega execute per load/store secondo la Lezione 4",
+        "answer": "Punti:\n\n- usa data memory;\n- usa sign extend da 16 a 32 bit;\n- ALU calcola indirizzo;\n- `lw` legge da memoria e scrive nel registro;\n- `sw` scrive in memoria;\n- segnali importanti: `MemRead`, `MemWrite`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0472",
+        "type": "open",
+        "question": "Spiega execute per beq secondo la Lezione 4",
+        "answer": "Punti:\n\n- legge due registri;\n- ALU valuta condizione;\n- segnale `Zero` indica uguaglianza;\n- sign extend dell'offset;\n- shift left 2;\n- adder calcola branch target;\n- control logic decide se usare branch target o `PC+4`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0473",
+        "type": "open",
+        "question": "Perche servono i multiplexer nel datapath?",
+        "answer": "Punti:\n\n- per integrare componenti condivisi;\n- la stessa ALU serve per R-Type, load/store e branch;\n- mux seleziona input ALU da registro o immediato;\n- mux seleziona write-back da ALU o memoria;\n- mux seleziona PC successivo tra `PC+4` e branch target.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0474",
+        "type": "open",
+        "question": "Confronta single-cycle e multi-cycle secondo la Lezione 4",
+        "answer": "Punti:\n\n- single-cycle: un ciclo per istruzione, ciclo lungo quanto istruzione piu' lunga, spreco di tempo;\n- multi-cycle: ciclo piu' corto, ogni istruzione usa piu' cicli, istruzioni diverse possono avere numero diverso di cicli.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0475",
+        "type": "open",
+        "question": "Spiega il datapath multi-ciclo",
+        "answer": "Punti:\n\n- istruzione divisa in piu' passi;\n- ogni passo in un ciclo di clock;\n- ciclo piu' corto rispetto al single-cycle;\n- istruzioni diverse possono usare numeri diversi di cicli;\n- unita funzionali riusate;\n- meno replicazione;\n- registri intermedi per salvare risultati parziali.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0476",
+        "type": "open",
+        "question": "Quali registri aggiuntivi usa il datapath multi-ciclo?",
+        "answer": "Punti:\n\n- `IR`: Instruction Register, istruzione letta;\n- `MDR`: Memory Data Register, dato letto dalla memoria;\n- `A` e `B`: valori letti dal register file;\n- `ALUOut`: output della ALU;\n- servono per conservare valori tra cicli successivi.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0477",
+        "type": "open",
+        "question": "Spiega i primi due passi comuni nel multi-ciclo",
+        "answer": "Punti:\n\n- fetch: `IR <- M[PC]`, `PC <- PC+4`;\n- decode/register fetch: `A <- Reg[IR[25:21]]`, `B <- Reg[IR[20:16]]`;\n- in decode si calcola anche `ALUOut <- PC + (sign-extend(IR[15:0]) << 2)`;\n- il branch target viene precomputato.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0478",
+        "type": "open",
+        "question": "Spiega i passi di una R-Type nel multi-ciclo",
+        "answer": "Punti:\n\n- fetch;\n- decode/register fetch;\n- execute: `ALUOut <- A op B`;\n- completion: `Reg[IR[15:11]] <- ALUOut`;\n- totale 4 passi.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0479",
+        "type": "open",
+        "question": "Spiega i passi di `lw` nel multi-ciclo",
+        "answer": "Punti:\n\n- fetch;\n- decode/register fetch;\n- address computation: `ALUOut <- A + sign-extend(IR[15:0])`;\n- memory access: `MDR <- M[ALUOut]`;\n- write-back: `Reg[IR[20:16]] <- MDR`;\n- totale 5 passi.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0480",
+        "type": "open",
+        "question": "Spiega i passi di `sw` nel multi-ciclo",
+        "answer": "Punti:\n\n- fetch;\n- decode/register fetch;\n- address computation: `ALUOut <- A + sign-extend(IR[15:0])`;\n- memory write: `M[ALUOut] <- B`;\n- totale 4 passi.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0481",
+        "type": "open",
+        "question": "Spiega i passi di `beq` nel multi-ciclo",
+        "answer": "Punti:\n\n- fetch;\n- decode/register fetch con calcolo anticipato branch target in `ALUOut`;\n- branch completion: confronta `A` e `B`;\n- se uguali, `PC <- ALUOut`;\n- segnali: `ALUOp=01`, `PCWriteCond`, `PCSource=01`;\n- totale 3 passi.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0482",
+        "type": "open",
+        "question": "Spiega i passi di `j` nel multi-ciclo",
+        "answer": "Punti:\n\n- fetch;\n- decode;\n- jump completion: `PC <- {PC[31:28], IR[25:0] << 2}`;\n- segnali: `PCWrite`, `PCSource=10`;\n- totale 3 passi.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0483",
+        "type": "open",
+        "question": "Spiega i segnali di controllo a 1 bit del multi-ciclo",
+        "answer": "Punti:\n\n- `RegDst`: rt/rd;\n- `RegWrite`: scrive register file;\n- `ALUSrcA`: PC/A;\n- `MemRead`: legge memoria;\n- `MemWrite`: scrive memoria;\n- `MemtoReg`: ALUOut/MDR;\n- `IorD`: PC/ALUOut come indirizzo memoria;\n- `IRWrite`: scrive IR;\n- `PCWrite`: scrive PC;\n- `PCWriteCond`: scrive PC se Zero attivo.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0484",
+        "type": "open",
+        "question": "Spiega i segnali di controllo a 2 bit del multi-ciclo",
+        "answer": "Punti:\n\n- `ALUOp`: `00` add, `01` subtract, `10` funct;\n- `ALUSrcB`: `00` B, `01` 4, `10` immediato esteso, `11` immediato esteso shiftato;\n- `PCSource`: `00` ALU output, `01` ALUOut branch target, `10` jump target.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0485",
+        "type": "open",
+        "question": "Spiega la FSM di controllo multi-ciclo",
+        "answer": "Punti:\n\n- la control unit e' una FSM;\n- state register memorizza stato corrente;\n- blocco combinatorio/PLA calcola next-state e output;\n- opcode determina il tipo di istruzione;\n- per R-Type serve anche funct code;\n- ogni stato produce segnali di controllo;\n- dopo completamento istruzione si torna a fetch.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0486",
+        "type": "open",
+        "question": "Spiega il controllo a due livelli",
+        "answer": "Punti:\n\n- primo livello: opcode determina classe istruzione;\n- secondo livello: per R-Type il funct code determina operazione ALU;\n- state register mantiene lo stato corrente;\n- PLA/blocco combinatorio calcola next-state e output;\n- output controllano datapath.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0487",
+        "type": "open",
+        "question": "Distingui eccezione e interruzione",
+        "answer": "Punti:\n\n- eccezione: evento sincrono;\n- eccezione: generata dentro il processore;\n- eccezione: legata all'esecuzione di una istruzione;\n- esempi: overflow, istruzione non valida, errore memoria;\n- interruzione: evento asincrono;\n- interruzione: generata fuori dal processore;\n- esempio: fine operazione I/O;\n- interruzione gestita tra due istruzioni consecutive.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0488",
+        "type": "open",
+        "question": "Spiega la gestione generale di una eccezione",
+        "answer": "Punti:\n\n- interrompere il programma corrente;\n- salvare almeno parte dello stato;\n- salvare un indirizzo utile per riprendere o diagnosticare;\n- saltare a un handler del sistema operativo;\n- eseguire l'handler;\n- se possibile ripristinare lo stato e continuare;\n- se non e' possibile, terminare il programma.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0489",
+        "type": "open",
+        "question": "Confronta indirizzo fisso e interruzioni vettorizzate",
+        "answer": "Punti:\n\n- indirizzo fisso: si salta sempre allo stesso handler;\n- la causa viene salvata in un registro dedicato, per esempio `Cause`;\n- l'handler legge `Cause` e decide cosa fare;\n- interruzioni vettorizzate: cause diverse hanno handler diversi;\n- un vettore associa la causa all'indirizzo dell'handler;\n- MIPS nella lezione usa indirizzo fisso con `Cause`.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0490",
+        "type": "open",
+        "question": "Spiega come MIPS gestisce una eccezione",
+        "answer": "Punti:\n\n- individua evento e causa;\n- scrive la causa in `Cause`;\n- salva in `EPC` l'indirizzo dell'istruzione corrente;\n- nel multi-ciclo della lezione: `EPC <- PC - 4`;\n- carica `PC = 0x80000180`;\n- l'handler usa `Cause` ed `EPC`;\n- altri registri non vengono salvati automaticamente dal processore nel modello MIPS.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0491",
+        "type": "open",
+        "question": "Spiega le modifiche al datapath per gestire eccezioni",
+        "answer": "Punti:\n\n- aggiungere registro `EPC`;\n- aggiungere registro `Cause`;\n- aggiungere segnale `EPCWrite`;\n- aggiungere segnale `CauseWrite`;\n- aggiungere selezione `IntCause`;\n- estendere il mux del `PC` con `PCSource=11`;\n- `PCSource=11` seleziona `0x80000180`;\n- aggiungere stati FSM per istruzione non valida e overflow.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0492",
+        "type": "open",
+        "question": "Spiega il ruolo dei registri CP0 nelle eccezioni",
+        "answer": "Punti:\n\n- `BadVAddr` numero 8: indirizzo problematico;\n- `Status` numero 12: stato e maschere;\n- `Cause` numero 13: causa dell'evento;\n- `EPC` numero 14: indirizzo dell'istruzione coinvolta;\n- `mfc0` legge da CP0;\n- `mtc0` scrive su CP0.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0493",
+        "type": "open",
+        "question": "Analizza l'esempio di overflow della lezione",
+        "answer": "Punti:\n\n- `li $t0, 0x7fffffff`;\n- `li $t1, 2`;\n- `add $a0, $t0, $t1` genera overflow;\n- `0x7fffffff` e' il massimo positivo signed a 32 bit;\n- dopo l'eccezione `PC = 0x80000180`;\n- `EPC = 0x00400030`;\n- `Cause = 0x00000030`;\n- `BadVAddr = 0x00000000`;\n- il messaggio \"Exception occurred\" e' prodotto dal simulatore.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0494",
+        "type": "open",
+        "question": "Analizza l'esercizio con accesso memoria non allineato",
+        "answer": "Punti:\n\n- `dato` si trova a `0x10010000`;\n- `lw $t1, 0($t0)` e' allineata;\n- `lw $t2, 3($t0)` calcola `0x10010003`;\n- una `lw` richiede indirizzo multiplo di 4;\n- l'istruzione genera eccezione;\n- `BadVAddr = 0x10010003`;\n- `Cause = AdEL`;\n- se `la` e' contata come singola istruzione, `EPC = 0x0040002c`;\n- in simulatore `la` puo' espandersi e cambiare gli indirizzi effettivi.",
+        "tags": [
+          "datapath",
+          "ufficiale-kb",
+          "official-open"
+        ],
+        "source": "06_exam_training/open_questions/datapath_open_questions.md"
+      },
+      {
+        "id": "datapath-fc-0572",
+        "type": "open",
+        "question": "Quali segnali si scambiano datapath e control unit?",
+        "answer": "La control unit riceve opcode/funct e segnali di stato come Zero/Overflow; invia segnali a mux, ALU, registri e memoria: RegWrite, MemRead, MemWrite, ALUSrc, ALUOp, PCWrite, PCSource, IorD.",
+        "tags": [
+          "datapath",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "datapath-fc-0573",
+        "type": "open",
+        "question": "Perche il register file fornisce due registri in uscita contemporaneamente?",
+        "answer": "Molte istruzioni MIPS usano due operandi sorgente nello stesso ciclo/fase, per esempio R-type e branch; due porte di lettura evitano letture seriali.",
+        "tags": [
+          "datapath",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "datapath-fc-0595",
+        "type": "open",
+        "question": "Segnali principali per lw single-cycle.",
+        "answer": "RegDst=0, ALUSrc=1, MemtoReg=1, RegWrite=1, MemRead=1, MemWrite=0, Branch=0, ALUOp=00.",
+        "tags": [
+          "datapath",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "datapath-fc-0596",
+        "type": "open",
+        "question": "Segnali principali per sw single-cycle.",
+        "answer": "ALUSrc=1, RegWrite=0, MemRead=0, MemWrite=1, Branch=0, ALUOp=00.",
+        "tags": [
+          "datapath",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "datapath-fc-0597",
+        "type": "open",
+        "question": "Segnali principali per R-type single-cycle.",
+        "answer": "RegDst=1, ALUSrc=0, MemtoReg=0, RegWrite=1, MemRead=0, MemWrite=0, Branch=0, ALUOp=10.",
+        "tags": [
+          "datapath",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      },
+      {
+        "id": "datapath-fc-0598",
+        "type": "open",
+        "question": "Perche il datapath multiciclo usa registri intermedi?",
+        "answer": "Per conservare valori tra cicli diversi mentre riusa le stesse unita funzionali in fasi successive.",
+        "tags": [
+          "datapath",
+          "codex-generata-da-kb",
+          "codex-gap-coverage"
+        ],
+        "source": "00_index/INDEX.md"
+      }
+    ]
+  }
+}

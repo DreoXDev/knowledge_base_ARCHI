@@ -1,0 +1,4746 @@
+{
+  "alu-fc-0001": {
+    "source_id": "FC-0001",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/closed_questions/alu_filtri.md"
+  },
+  "alu-fc-0002": {
+    "source_id": "FC-0002",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/closed_questions/alu_filtri.md"
+  },
+  "alu-fc-0003": {
+    "source_id": "FC-0003",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/closed_questions/alu_filtri.md"
+  },
+  "alu-fc-0004": {
+    "source_id": "FC-0004",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/closed_questions/alu_filtri.md"
+  },
+  "alu-fc-0005": {
+    "source_id": "FC-0005",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/closed_questions/alu_filtri.md"
+  },
+  "alu-fc-0006": {
+    "source_id": "FC-0006",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/closed_questions/alu_filtri.md"
+  },
+  "alu-fc-0007": {
+    "source_id": "FC-0007",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/closed_questions/alu_filtri.md"
+  },
+  "alu-fc-0008": {
+    "source_id": "FC-0008",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/closed_questions/alu_filtri.md"
+  },
+  "alu-fc-0009": {
+    "source_id": "FC-0009",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/closed_questions/alu_filtri.md"
+  },
+  "alu-fc-0012": {
+    "source_id": "FC-0012",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/closed_questions/alu_filtri.md"
+  },
+  "alu-fc-0013": {
+    "source_id": "FC-0013",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/closed_questions/alu_filtri.md"
+  },
+  "asm-fc-0014": {
+    "source_id": "FC-0014",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0015": {
+    "source_id": "FC-0015",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0016": {
+    "source_id": "FC-0016",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0017": {
+    "source_id": "FC-0017",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0018": {
+    "source_id": "FC-0018",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0019": {
+    "source_id": "FC-0019",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0020": {
+    "source_id": "FC-0020",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0023": {
+    "source_id": "FC-0023",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0024": {
+    "source_id": "FC-0024",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0025": {
+    "source_id": "FC-0025",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0026": {
+    "source_id": "FC-0026",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0027": {
+    "source_id": "FC-0027",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0028": {
+    "source_id": "FC-0028",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0029": {
+    "source_id": "FC-0029",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0030": {
+    "source_id": "FC-0030",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0031": {
+    "source_id": "FC-0031",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0032": {
+    "source_id": "FC-0032",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0033": {
+    "source_id": "FC-0033",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0034": {
+    "source_id": "FC-0034",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0035": {
+    "source_id": "FC-0035",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0036": {
+    "source_id": "FC-0036",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0037": {
+    "source_id": "FC-0037",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0038": {
+    "source_id": "FC-0038",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0039": {
+    "source_id": "FC-0039",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0040": {
+    "source_id": "FC-0040",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0041": {
+    "source_id": "FC-0041",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0042": {
+    "source_id": "FC-0042",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0043": {
+    "source_id": "FC-0043",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0044": {
+    "source_id": "FC-0044",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0045": {
+    "source_id": "FC-0045",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0046": {
+    "source_id": "FC-0046",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0047": {
+    "source_id": "FC-0047",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0048": {
+    "source_id": "FC-0048",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0049": {
+    "source_id": "FC-0049",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0050": {
+    "source_id": "FC-0050",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0051": {
+    "source_id": "FC-0051",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0052": {
+    "source_id": "FC-0052",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0053": {
+    "source_id": "FC-0053",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0054": {
+    "source_id": "FC-0054",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0055": {
+    "source_id": "FC-0055",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0056": {
+    "source_id": "FC-0056",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0057": {
+    "source_id": "FC-0057",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0058": {
+    "source_id": "FC-0058",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0059": {
+    "source_id": "FC-0059",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0060": {
+    "source_id": "FC-0060",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0061": {
+    "source_id": "FC-0061",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "asm-fc-0062": {
+    "source_id": "FC-0062",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/closed_questions/asm_filtri.md"
+  },
+  "cache-fc-0063": {
+    "source_id": "FC-0063",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0064": {
+    "source_id": "FC-0064",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0066": {
+    "source_id": "FC-0066",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0067": {
+    "source_id": "FC-0067",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0068": {
+    "source_id": "FC-0068",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0069": {
+    "source_id": "FC-0069",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0070": {
+    "source_id": "FC-0070",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0071": {
+    "source_id": "FC-0071",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0072": {
+    "source_id": "FC-0072",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0073": {
+    "source_id": "FC-0073",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0074": {
+    "source_id": "FC-0074",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0075": {
+    "source_id": "FC-0075",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0076": {
+    "source_id": "FC-0076",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0077": {
+    "source_id": "FC-0077",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0078": {
+    "source_id": "FC-0078",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0079": {
+    "source_id": "FC-0079",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0080": {
+    "source_id": "FC-0080",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0081": {
+    "source_id": "FC-0081",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0082": {
+    "source_id": "FC-0082",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0083": {
+    "source_id": "FC-0083",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0084": {
+    "source_id": "FC-0084",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0085": {
+    "source_id": "FC-0085",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0086": {
+    "source_id": "FC-0086",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0087": {
+    "source_id": "FC-0087",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0088": {
+    "source_id": "FC-0088",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0089": {
+    "source_id": "FC-0089",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0090": {
+    "source_id": "FC-0090",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0091": {
+    "source_id": "FC-0091",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0092": {
+    "source_id": "FC-0092",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0093": {
+    "source_id": "FC-0093",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0094": {
+    "source_id": "FC-0094",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0095": {
+    "source_id": "FC-0095",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0096": {
+    "source_id": "FC-0096",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0097": {
+    "source_id": "FC-0097",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0098": {
+    "source_id": "FC-0098",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0099": {
+    "source_id": "FC-0099",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0100": {
+    "source_id": "FC-0100",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0101": {
+    "source_id": "FC-0101",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0102": {
+    "source_id": "FC-0102",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0103": {
+    "source_id": "FC-0103",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0104": {
+    "source_id": "FC-0104",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0105": {
+    "source_id": "FC-0105",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "cache-fc-0106": {
+    "source_id": "FC-0106",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/closed_questions/cache_filtri.md"
+  },
+  "circuiti-fc-0107": {
+    "source_id": "FC-0107",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0108": {
+    "source_id": "FC-0108",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0109": {
+    "source_id": "FC-0109",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0110": {
+    "source_id": "FC-0110",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0111": {
+    "source_id": "FC-0111",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0112": {
+    "source_id": "FC-0112",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0113": {
+    "source_id": "FC-0113",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0114": {
+    "source_id": "FC-0114",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0115": {
+    "source_id": "FC-0115",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0116": {
+    "source_id": "FC-0116",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0117": {
+    "source_id": "FC-0117",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0118": {
+    "source_id": "FC-0118",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0119": {
+    "source_id": "FC-0119",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0120": {
+    "source_id": "FC-0120",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0121": {
+    "source_id": "FC-0121",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0122": {
+    "source_id": "FC-0122",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0123": {
+    "source_id": "FC-0123",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0124": {
+    "source_id": "FC-0124",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0125": {
+    "source_id": "FC-0125",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0126": {
+    "source_id": "FC-0126",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0127": {
+    "source_id": "FC-0127",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0128": {
+    "source_id": "FC-0128",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0129": {
+    "source_id": "FC-0129",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0130": {
+    "source_id": "FC-0130",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0131": {
+    "source_id": "FC-0131",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0132": {
+    "source_id": "FC-0132",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0133": {
+    "source_id": "FC-0133",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0134": {
+    "source_id": "FC-0134",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0135": {
+    "source_id": "FC-0135",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0136": {
+    "source_id": "FC-0136",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "circuiti-fc-0137": {
+    "source_id": "FC-0137",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/closed_questions/circuiti_filtri.md"
+  },
+  "datapath-fc-0138": {
+    "source_id": "FC-0138",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0139": {
+    "source_id": "FC-0139",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0140": {
+    "source_id": "FC-0140",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0141": {
+    "source_id": "FC-0141",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0142": {
+    "source_id": "FC-0142",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0143": {
+    "source_id": "FC-0143",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0144": {
+    "source_id": "FC-0144",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0145": {
+    "source_id": "FC-0145",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0146": {
+    "source_id": "FC-0146",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0147": {
+    "source_id": "FC-0147",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0148": {
+    "source_id": "FC-0148",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0149": {
+    "source_id": "FC-0149",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0150": {
+    "source_id": "FC-0150",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0151": {
+    "source_id": "FC-0151",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0152": {
+    "source_id": "FC-0152",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0153": {
+    "source_id": "FC-0153",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0154": {
+    "source_id": "FC-0154",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0155": {
+    "source_id": "FC-0155",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0156": {
+    "source_id": "FC-0156",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0157": {
+    "source_id": "FC-0157",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0158": {
+    "source_id": "FC-0158",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0159": {
+    "source_id": "FC-0159",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0160": {
+    "source_id": "FC-0160",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0161": {
+    "source_id": "FC-0161",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0162": {
+    "source_id": "FC-0162",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0163": {
+    "source_id": "FC-0163",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0164": {
+    "source_id": "FC-0164",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0165": {
+    "source_id": "FC-0165",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0166": {
+    "source_id": "FC-0166",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0167": {
+    "source_id": "FC-0167",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0168": {
+    "source_id": "FC-0168",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0169": {
+    "source_id": "FC-0169",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0170": {
+    "source_id": "FC-0170",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0171": {
+    "source_id": "FC-0171",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0172": {
+    "source_id": "FC-0172",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0173": {
+    "source_id": "FC-0173",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0174": {
+    "source_id": "FC-0174",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0175": {
+    "source_id": "FC-0175",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0176": {
+    "source_id": "FC-0176",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0177": {
+    "source_id": "FC-0177",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0178": {
+    "source_id": "FC-0178",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0179": {
+    "source_id": "FC-0179",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0180": {
+    "source_id": "FC-0180",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0181": {
+    "source_id": "FC-0181",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0182": {
+    "source_id": "FC-0182",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0183": {
+    "source_id": "FC-0183",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0184": {
+    "source_id": "FC-0184",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0185": {
+    "source_id": "FC-0185",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0186": {
+    "source_id": "FC-0186",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0187": {
+    "source_id": "FC-0187",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0188": {
+    "source_id": "FC-0188",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0189": {
+    "source_id": "FC-0189",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0190": {
+    "source_id": "FC-0190",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0191": {
+    "source_id": "FC-0191",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0192": {
+    "source_id": "FC-0192",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0193": {
+    "source_id": "FC-0193",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0194": {
+    "source_id": "FC-0194",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0196": {
+    "source_id": "FC-0196",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0197": {
+    "source_id": "FC-0197",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0198": {
+    "source_id": "FC-0198",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0199": {
+    "source_id": "FC-0199",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0200": {
+    "source_id": "FC-0200",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0201": {
+    "source_id": "FC-0201",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0202": {
+    "source_id": "FC-0202",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "datapath-fc-0203": {
+    "source_id": "FC-0203",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/closed_questions/datapath_filtri.md"
+  },
+  "io-fc-0204": {
+    "source_id": "FC-0204",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0205": {
+    "source_id": "FC-0205",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0206": {
+    "source_id": "FC-0206",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0207": {
+    "source_id": "FC-0207",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0208": {
+    "source_id": "FC-0208",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0209": {
+    "source_id": "FC-0209",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0210": {
+    "source_id": "FC-0210",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0211": {
+    "source_id": "FC-0211",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0212": {
+    "source_id": "FC-0212",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0213": {
+    "source_id": "FC-0213",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0214": {
+    "source_id": "FC-0214",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0215": {
+    "source_id": "FC-0215",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0216": {
+    "source_id": "FC-0216",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0217": {
+    "source_id": "FC-0217",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0218": {
+    "source_id": "FC-0218",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0219": {
+    "source_id": "FC-0219",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0220": {
+    "source_id": "FC-0220",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0221": {
+    "source_id": "FC-0221",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0222": {
+    "source_id": "FC-0222",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0223": {
+    "source_id": "FC-0223",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0224": {
+    "source_id": "FC-0224",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0225": {
+    "source_id": "FC-0225",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0226": {
+    "source_id": "FC-0226",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0227": {
+    "source_id": "FC-0227",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0228": {
+    "source_id": "FC-0228",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0229": {
+    "source_id": "FC-0229",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0230": {
+    "source_id": "FC-0230",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0231": {
+    "source_id": "FC-0231",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0232": {
+    "source_id": "FC-0232",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0233": {
+    "source_id": "FC-0233",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0234": {
+    "source_id": "FC-0234",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0235": {
+    "source_id": "FC-0235",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0236": {
+    "source_id": "FC-0236",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0237": {
+    "source_id": "FC-0237",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0238": {
+    "source_id": "FC-0238",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0239": {
+    "source_id": "FC-0239",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0240": {
+    "source_id": "FC-0240",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0241": {
+    "source_id": "FC-0241",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0242": {
+    "source_id": "FC-0242",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0243": {
+    "source_id": "FC-0243",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0245": {
+    "source_id": "FC-0245",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0246": {
+    "source_id": "FC-0246",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0247": {
+    "source_id": "FC-0247",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0248": {
+    "source_id": "FC-0248",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0249": {
+    "source_id": "FC-0249",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0250": {
+    "source_id": "FC-0250",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0251": {
+    "source_id": "FC-0251",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0252": {
+    "source_id": "FC-0252",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0253": {
+    "source_id": "FC-0253",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0254": {
+    "source_id": "FC-0254",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0255": {
+    "source_id": "FC-0255",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0256": {
+    "source_id": "FC-0256",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0257": {
+    "source_id": "FC-0257",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0258": {
+    "source_id": "FC-0258",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0259": {
+    "source_id": "FC-0259",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0260": {
+    "source_id": "FC-0260",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0261": {
+    "source_id": "FC-0261",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0262": {
+    "source_id": "FC-0262",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0263": {
+    "source_id": "FC-0263",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0264": {
+    "source_id": "FC-0264",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0265": {
+    "source_id": "FC-0265",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0266": {
+    "source_id": "FC-0266",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0267": {
+    "source_id": "FC-0267",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0268": {
+    "source_id": "FC-0268",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0269": {
+    "source_id": "FC-0269",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0270": {
+    "source_id": "FC-0270",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0271": {
+    "source_id": "FC-0271",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0272": {
+    "source_id": "FC-0272",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0273": {
+    "source_id": "FC-0273",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0274": {
+    "source_id": "FC-0274",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0275": {
+    "source_id": "FC-0275",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0276": {
+    "source_id": "FC-0276",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0277": {
+    "source_id": "FC-0277",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0278": {
+    "source_id": "FC-0278",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0279": {
+    "source_id": "FC-0279",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0280": {
+    "source_id": "FC-0280",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0281": {
+    "source_id": "FC-0281",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0282": {
+    "source_id": "FC-0282",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0283": {
+    "source_id": "FC-0283",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0284": {
+    "source_id": "FC-0284",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0285": {
+    "source_id": "FC-0285",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0286": {
+    "source_id": "FC-0286",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0287": {
+    "source_id": "FC-0287",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0288": {
+    "source_id": "FC-0288",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0289": {
+    "source_id": "FC-0289",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0291": {
+    "source_id": "FC-0291",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0292": {
+    "source_id": "FC-0292",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0293": {
+    "source_id": "FC-0293",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0294": {
+    "source_id": "FC-0294",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0295": {
+    "source_id": "FC-0295",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0296": {
+    "source_id": "FC-0296",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0297": {
+    "source_id": "FC-0297",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0300": {
+    "source_id": "FC-0300",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0301": {
+    "source_id": "FC-0301",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0302": {
+    "source_id": "FC-0302",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0303": {
+    "source_id": "FC-0303",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0304": {
+    "source_id": "FC-0304",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0305": {
+    "source_id": "FC-0305",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0306": {
+    "source_id": "FC-0306",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0307": {
+    "source_id": "FC-0307",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0308": {
+    "source_id": "FC-0308",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0309": {
+    "source_id": "FC-0309",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0310": {
+    "source_id": "FC-0310",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0311": {
+    "source_id": "FC-0311",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0312": {
+    "source_id": "FC-0312",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0313": {
+    "source_id": "FC-0313",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0314": {
+    "source_id": "FC-0314",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0315": {
+    "source_id": "FC-0315",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0318": {
+    "source_id": "FC-0318",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0319": {
+    "source_id": "FC-0319",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0320": {
+    "source_id": "FC-0320",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0321": {
+    "source_id": "FC-0321",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0322": {
+    "source_id": "FC-0322",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0323": {
+    "source_id": "FC-0323",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0324": {
+    "source_id": "FC-0324",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "io-fc-0325": {
+    "source_id": "FC-0325",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/closed_questions/io_filtri.md"
+  },
+  "isa-fc-0326": {
+    "source_id": "FC-0326",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0327": {
+    "source_id": "FC-0327",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0328": {
+    "source_id": "FC-0328",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0329": {
+    "source_id": "FC-0329",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0330": {
+    "source_id": "FC-0330",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0331": {
+    "source_id": "FC-0331",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0332": {
+    "source_id": "FC-0332",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0333": {
+    "source_id": "FC-0333",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0334": {
+    "source_id": "FC-0334",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0335": {
+    "source_id": "FC-0335",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0336": {
+    "source_id": "FC-0336",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0337": {
+    "source_id": "FC-0337",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0338": {
+    "source_id": "FC-0338",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0339": {
+    "source_id": "FC-0339",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0340": {
+    "source_id": "FC-0340",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0341": {
+    "source_id": "FC-0341",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0342": {
+    "source_id": "FC-0342",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0343": {
+    "source_id": "FC-0343",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0344": {
+    "source_id": "FC-0344",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0345": {
+    "source_id": "FC-0345",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0346": {
+    "source_id": "FC-0346",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0347": {
+    "source_id": "FC-0347",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0348": {
+    "source_id": "FC-0348",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0349": {
+    "source_id": "FC-0349",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0350": {
+    "source_id": "FC-0350",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0351": {
+    "source_id": "FC-0351",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0352": {
+    "source_id": "FC-0352",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "isa-fc-0353": {
+    "source_id": "FC-0353",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/closed_questions/isa_filtri.md"
+  },
+  "memoria-fc-0354": {
+    "source_id": "FC-0354",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "memoria",
+    "refs": "06_exam_training/closed_questions/memoria_filtri.md"
+  },
+  "memoria-fc-0355": {
+    "source_id": "FC-0355",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "memoria",
+    "refs": "06_exam_training/closed_questions/memoria_filtri.md"
+  },
+  "memoria-fc-0356": {
+    "source_id": "FC-0356",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "memoria",
+    "refs": "06_exam_training/closed_questions/memoria_filtri.md"
+  },
+  "memoria-fc-0357": {
+    "source_id": "FC-0357",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "memoria",
+    "refs": "06_exam_training/closed_questions/memoria_filtri.md"
+  },
+  "memoria-fc-0358": {
+    "source_id": "FC-0358",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "memoria",
+    "refs": "06_exam_training/closed_questions/memoria_filtri.md"
+  },
+  "memoria-fc-0359": {
+    "source_id": "FC-0359",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "memoria",
+    "refs": "06_exam_training/closed_questions/memoria_filtri.md"
+  },
+  "sequenziali-fc-0360": {
+    "source_id": "FC-0360",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0361": {
+    "source_id": "FC-0361",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0362": {
+    "source_id": "FC-0362",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0363": {
+    "source_id": "FC-0363",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0364": {
+    "source_id": "FC-0364",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0365": {
+    "source_id": "FC-0365",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0366": {
+    "source_id": "FC-0366",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0367": {
+    "source_id": "FC-0367",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0368": {
+    "source_id": "FC-0368",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0369": {
+    "source_id": "FC-0369",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0370": {
+    "source_id": "FC-0370",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0371": {
+    "source_id": "FC-0371",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0372": {
+    "source_id": "FC-0372",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0373": {
+    "source_id": "FC-0373",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0374": {
+    "source_id": "FC-0374",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0375": {
+    "source_id": "FC-0375",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0376": {
+    "source_id": "FC-0376",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0377": {
+    "source_id": "FC-0377",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0378": {
+    "source_id": "FC-0378",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0379": {
+    "source_id": "FC-0379",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0380": {
+    "source_id": "FC-0380",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0381": {
+    "source_id": "FC-0381",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0382": {
+    "source_id": "FC-0382",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0383": {
+    "source_id": "FC-0383",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0384": {
+    "source_id": "FC-0384",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0385": {
+    "source_id": "FC-0385",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "sequenziali-fc-0386": {
+    "source_id": "FC-0386",
+    "source_deck": "official_closed",
+    "source_type": "chiusa",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/closed_questions/sequenziali_filtri.md"
+  },
+  "alu-fc-0387": {
+    "source_id": "FC-0387",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/open_questions/alu_open_questions.md"
+  },
+  "alu-fc-0388": {
+    "source_id": "FC-0388",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/open_questions/alu_open_questions.md"
+  },
+  "alu-fc-0389": {
+    "source_id": "FC-0389",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/open_questions/alu_open_questions.md"
+  },
+  "alu-fc-0390": {
+    "source_id": "FC-0390",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/open_questions/alu_open_questions.md"
+  },
+  "alu-fc-0391": {
+    "source_id": "FC-0391",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/open_questions/alu_open_questions.md"
+  },
+  "alu-fc-0392": {
+    "source_id": "FC-0392",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/open_questions/alu_open_questions.md"
+  },
+  "alu-fc-0393": {
+    "source_id": "FC-0393",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/open_questions/alu_open_questions.md"
+  },
+  "alu-fc-0394": {
+    "source_id": "FC-0394",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "alu",
+    "refs": "06_exam_training/open_questions/alu_open_questions.md"
+  },
+  "asm-fc-0395": {
+    "source_id": "FC-0395",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0396": {
+    "source_id": "FC-0396",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0397": {
+    "source_id": "FC-0397",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0398": {
+    "source_id": "FC-0398",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0399": {
+    "source_id": "FC-0399",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0400": {
+    "source_id": "FC-0400",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0401": {
+    "source_id": "FC-0401",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0402": {
+    "source_id": "FC-0402",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0403": {
+    "source_id": "FC-0403",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0404": {
+    "source_id": "FC-0404",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0405": {
+    "source_id": "FC-0405",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0406": {
+    "source_id": "FC-0406",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0407": {
+    "source_id": "FC-0407",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0408": {
+    "source_id": "FC-0408",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0409": {
+    "source_id": "FC-0409",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0410": {
+    "source_id": "FC-0410",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0411": {
+    "source_id": "FC-0411",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0412": {
+    "source_id": "FC-0412",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0413": {
+    "source_id": "FC-0413",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0414": {
+    "source_id": "FC-0414",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0415": {
+    "source_id": "FC-0415",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0416": {
+    "source_id": "FC-0416",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0417": {
+    "source_id": "FC-0417",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "asm-fc-0418": {
+    "source_id": "FC-0418",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "asm",
+    "refs": "06_exam_training/open_questions/asm_open_questions.md"
+  },
+  "cache-fc-0419": {
+    "source_id": "FC-0419",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0420": {
+    "source_id": "FC-0420",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0421": {
+    "source_id": "FC-0421",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0422": {
+    "source_id": "FC-0422",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0423": {
+    "source_id": "FC-0423",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0424": {
+    "source_id": "FC-0424",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0425": {
+    "source_id": "FC-0425",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0426": {
+    "source_id": "FC-0426",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0427": {
+    "source_id": "FC-0427",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0428": {
+    "source_id": "FC-0428",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0429": {
+    "source_id": "FC-0429",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0430": {
+    "source_id": "FC-0430",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0431": {
+    "source_id": "FC-0431",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0432": {
+    "source_id": "FC-0432",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0433": {
+    "source_id": "FC-0433",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0434": {
+    "source_id": "FC-0434",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "cache-fc-0435": {
+    "source_id": "FC-0435",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "cache",
+    "refs": "06_exam_training/open_questions/cache_open_questions.md"
+  },
+  "circuiti-fc-0436": {
+    "source_id": "FC-0436",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0437": {
+    "source_id": "FC-0437",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0438": {
+    "source_id": "FC-0438",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0439": {
+    "source_id": "FC-0439",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0440": {
+    "source_id": "FC-0440",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0441": {
+    "source_id": "FC-0441",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0442": {
+    "source_id": "FC-0442",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0443": {
+    "source_id": "FC-0443",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0444": {
+    "source_id": "FC-0444",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0445": {
+    "source_id": "FC-0445",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0446": {
+    "source_id": "FC-0446",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0447": {
+    "source_id": "FC-0447",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0448": {
+    "source_id": "FC-0448",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0449": {
+    "source_id": "FC-0449",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0450": {
+    "source_id": "FC-0450",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0451": {
+    "source_id": "FC-0451",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0452": {
+    "source_id": "FC-0452",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0453": {
+    "source_id": "FC-0453",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0454": {
+    "source_id": "FC-0454",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "circuiti-fc-0455": {
+    "source_id": "FC-0455",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "circuiti",
+    "refs": "06_exam_training/open_questions/circuiti_open_questions.md"
+  },
+  "datapath-fc-0456": {
+    "source_id": "FC-0456",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0457": {
+    "source_id": "FC-0457",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0458": {
+    "source_id": "FC-0458",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0459": {
+    "source_id": "FC-0459",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0460": {
+    "source_id": "FC-0460",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0461": {
+    "source_id": "FC-0461",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0462": {
+    "source_id": "FC-0462",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0463": {
+    "source_id": "FC-0463",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0464": {
+    "source_id": "FC-0464",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0465": {
+    "source_id": "FC-0465",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0466": {
+    "source_id": "FC-0466",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0467": {
+    "source_id": "FC-0467",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0468": {
+    "source_id": "FC-0468",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0469": {
+    "source_id": "FC-0469",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0470": {
+    "source_id": "FC-0470",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0471": {
+    "source_id": "FC-0471",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0472": {
+    "source_id": "FC-0472",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0473": {
+    "source_id": "FC-0473",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0474": {
+    "source_id": "FC-0474",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0475": {
+    "source_id": "FC-0475",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0476": {
+    "source_id": "FC-0476",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0477": {
+    "source_id": "FC-0477",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0478": {
+    "source_id": "FC-0478",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0479": {
+    "source_id": "FC-0479",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0480": {
+    "source_id": "FC-0480",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0481": {
+    "source_id": "FC-0481",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0482": {
+    "source_id": "FC-0482",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0483": {
+    "source_id": "FC-0483",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0484": {
+    "source_id": "FC-0484",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0485": {
+    "source_id": "FC-0485",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0486": {
+    "source_id": "FC-0486",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0487": {
+    "source_id": "FC-0487",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0488": {
+    "source_id": "FC-0488",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0489": {
+    "source_id": "FC-0489",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0490": {
+    "source_id": "FC-0490",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0491": {
+    "source_id": "FC-0491",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0492": {
+    "source_id": "FC-0492",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0493": {
+    "source_id": "FC-0493",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "datapath-fc-0494": {
+    "source_id": "FC-0494",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "datapath",
+    "refs": "06_exam_training/open_questions/datapath_open_questions.md"
+  },
+  "io-fc-0495": {
+    "source_id": "FC-0495",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0496": {
+    "source_id": "FC-0496",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0497": {
+    "source_id": "FC-0497",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0498": {
+    "source_id": "FC-0498",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0499": {
+    "source_id": "FC-0499",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0500": {
+    "source_id": "FC-0500",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0501": {
+    "source_id": "FC-0501",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0502": {
+    "source_id": "FC-0502",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0503": {
+    "source_id": "FC-0503",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0504": {
+    "source_id": "FC-0504",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0505": {
+    "source_id": "FC-0505",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0506": {
+    "source_id": "FC-0506",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0507": {
+    "source_id": "FC-0507",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0508": {
+    "source_id": "FC-0508",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0509": {
+    "source_id": "FC-0509",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0510": {
+    "source_id": "FC-0510",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0511": {
+    "source_id": "FC-0511",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0512": {
+    "source_id": "FC-0512",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0513": {
+    "source_id": "FC-0513",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0514": {
+    "source_id": "FC-0514",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0515": {
+    "source_id": "FC-0515",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0516": {
+    "source_id": "FC-0516",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0517": {
+    "source_id": "FC-0517",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0518": {
+    "source_id": "FC-0518",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0519": {
+    "source_id": "FC-0519",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0520": {
+    "source_id": "FC-0520",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0521": {
+    "source_id": "FC-0521",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0522": {
+    "source_id": "FC-0522",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0523": {
+    "source_id": "FC-0523",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0524": {
+    "source_id": "FC-0524",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0525": {
+    "source_id": "FC-0525",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0526": {
+    "source_id": "FC-0526",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0527": {
+    "source_id": "FC-0527",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0528": {
+    "source_id": "FC-0528",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0529": {
+    "source_id": "FC-0529",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0530": {
+    "source_id": "FC-0530",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0531": {
+    "source_id": "FC-0531",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0532": {
+    "source_id": "FC-0532",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0533": {
+    "source_id": "FC-0533",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0534": {
+    "source_id": "FC-0534",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0535": {
+    "source_id": "FC-0535",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0536": {
+    "source_id": "FC-0536",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0537": {
+    "source_id": "FC-0537",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0538": {
+    "source_id": "FC-0538",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0539": {
+    "source_id": "FC-0539",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "io-fc-0540": {
+    "source_id": "FC-0540",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "io",
+    "refs": "06_exam_training/open_questions/io_open_questions.md"
+  },
+  "isa-fc-0541": {
+    "source_id": "FC-0541",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/open_questions/isa_open_questions.md"
+  },
+  "isa-fc-0542": {
+    "source_id": "FC-0542",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/open_questions/isa_open_questions.md"
+  },
+  "isa-fc-0543": {
+    "source_id": "FC-0543",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "isa",
+    "refs": "06_exam_training/open_questions/isa_open_questions.md"
+  },
+  "memoria-fc-0544": {
+    "source_id": "FC-0544",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "memoria",
+    "refs": "06_exam_training/open_questions/memoria_open_questions.md"
+  },
+  "memoria-fc-0545": {
+    "source_id": "FC-0545",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "memoria",
+    "refs": "06_exam_training/open_questions/memoria_open_questions.md"
+  },
+  "sequenziali-fc-0546": {
+    "source_id": "FC-0546",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/open_questions/sequenziali_open_questions.md"
+  },
+  "sequenziali-fc-0547": {
+    "source_id": "FC-0547",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/open_questions/sequenziali_open_questions.md"
+  },
+  "sequenziali-fc-0548": {
+    "source_id": "FC-0548",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/open_questions/sequenziali_open_questions.md"
+  },
+  "sequenziali-fc-0549": {
+    "source_id": "FC-0549",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/open_questions/sequenziali_open_questions.md"
+  },
+  "sequenziali-fc-0550": {
+    "source_id": "FC-0550",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/open_questions/sequenziali_open_questions.md"
+  },
+  "sequenziali-fc-0551": {
+    "source_id": "FC-0551",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/open_questions/sequenziali_open_questions.md"
+  },
+  "sequenziali-fc-0552": {
+    "source_id": "FC-0552",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/open_questions/sequenziali_open_questions.md"
+  },
+  "sequenziali-fc-0553": {
+    "source_id": "FC-0553",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/open_questions/sequenziali_open_questions.md"
+  },
+  "sequenziali-fc-0554": {
+    "source_id": "FC-0554",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/open_questions/sequenziali_open_questions.md"
+  },
+  "sequenziali-fc-0555": {
+    "source_id": "FC-0555",
+    "source_deck": "official_open",
+    "source_type": "aperta",
+    "provenance": "ufficiale_kb",
+    "category": "sequenziali",
+    "refs": "06_exam_training/open_questions/sequenziali_open_questions.md"
+  },
+  "cache-memoria-fc-0556": {
+    "source_id": "FC-0556",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "cache_memoria",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "cache-memoria-fc-0557": {
+    "source_id": "FC-0557",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "cache_memoria",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "cache-memoria-fc-0558": {
+    "source_id": "FC-0558",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "cache_memoria",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "pipelining-fc-0559": {
+    "source_id": "FC-0559",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "pipelining",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "pipelining-fc-0560": {
+    "source_id": "FC-0560",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "pipelining",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "pipelining-fc-0561": {
+    "source_id": "FC-0561",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "pipelining",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "io-dma-interrupt-fc-0562": {
+    "source_id": "FC-0562",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "io_dma_interrupt",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "io-dma-interrupt-fc-0563": {
+    "source_id": "FC-0563",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "io_dma_interrupt",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "io-dma-interrupt-fc-0564": {
+    "source_id": "FC-0564",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "io_dma_interrupt",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "eccezioni-fc-0565": {
+    "source_id": "FC-0565",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "eccezioni",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "isa-mips-fc-0566": {
+    "source_id": "FC-0566",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "isa_mips",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "isa-mips-fc-0567": {
+    "source_id": "FC-0567",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "isa_mips",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "isa-mips-fc-0568": {
+    "source_id": "FC-0568",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "isa_mips",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "assembly-catena-fc-0569": {
+    "source_id": "FC-0569",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "assembly_catena",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "assembly-catena-fc-0570": {
+    "source_id": "FC-0570",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "assembly_catena",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "assembly-catena-fc-0571": {
+    "source_id": "FC-0571",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "assembly_catena",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "datapath-fc-0572": {
+    "source_id": "FC-0572",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "datapath",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "datapath-fc-0573": {
+    "source_id": "FC-0573",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "datapath",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "numeri-codifica-fc-0574": {
+    "source_id": "FC-0574",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "numeri_codifica",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "numeri-codifica-fc-0575": {
+    "source_id": "FC-0575",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "numeri_codifica",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "circuiti-fc-0576": {
+    "source_id": "FC-0576",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "circuiti",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "circuiti-fc-0577": {
+    "source_id": "FC-0577",
+    "source_deck": "mega_real_confirmed",
+    "source_type": "aperta",
+    "provenance": "mega_asset_reale",
+    "category": "circuiti",
+    "refs": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md;06_exam_training/mega_question_bank/mega_high_frequency_solutions.md"
+  },
+  "numeri-codifica-fc-0578": {
+    "source_id": "FC-0578",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "numeri_codifica",
+    "refs": "00_index/INDEX.md"
+  },
+  "numeri-codifica-fc-0579": {
+    "source_id": "FC-0579",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "numeri_codifica",
+    "refs": "00_index/INDEX.md"
+  },
+  "numeri-codifica-fc-0580": {
+    "source_id": "FC-0580",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "numeri_codifica",
+    "refs": "00_index/INDEX.md"
+  },
+  "numeri-codifica-fc-0581": {
+    "source_id": "FC-0581",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "numeri_codifica",
+    "refs": "00_index/INDEX.md"
+  },
+  "numeri-codifica-fc-0582": {
+    "source_id": "FC-0582",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "numeri_codifica",
+    "refs": "00_index/INDEX.md"
+  },
+  "numeri-codifica-fc-0583": {
+    "source_id": "FC-0583",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "numeri_codifica",
+    "refs": "00_index/INDEX.md"
+  },
+  "isa-mips-fc-0584": {
+    "source_id": "FC-0584",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "isa_mips",
+    "refs": "00_index/INDEX.md"
+  },
+  "isa-mips-fc-0585": {
+    "source_id": "FC-0585",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "isa_mips",
+    "refs": "00_index/INDEX.md"
+  },
+  "isa-mips-fc-0586": {
+    "source_id": "FC-0586",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "isa_mips",
+    "refs": "00_index/INDEX.md"
+  },
+  "isa-mips-fc-0587": {
+    "source_id": "FC-0587",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "isa_mips",
+    "refs": "00_index/INDEX.md"
+  },
+  "isa-mips-fc-0588": {
+    "source_id": "FC-0588",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "isa_mips",
+    "refs": "00_index/INDEX.md"
+  },
+  "assembly-catena-fc-0589": {
+    "source_id": "FC-0589",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "assembly_catena",
+    "refs": "00_index/INDEX.md"
+  },
+  "assembly-catena-fc-0590": {
+    "source_id": "FC-0590",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "assembly_catena",
+    "refs": "00_index/INDEX.md"
+  },
+  "assembly-catena-fc-0591": {
+    "source_id": "FC-0591",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "assembly_catena",
+    "refs": "00_index/INDEX.md"
+  },
+  "circuiti-fc-0592": {
+    "source_id": "FC-0592",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "circuiti",
+    "refs": "00_index/INDEX.md"
+  },
+  "circuiti-fc-0593": {
+    "source_id": "FC-0593",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "circuiti",
+    "refs": "00_index/INDEX.md"
+  },
+  "circuiti-fc-0594": {
+    "source_id": "FC-0594",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "circuiti",
+    "refs": "00_index/INDEX.md"
+  },
+  "datapath-fc-0595": {
+    "source_id": "FC-0595",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "datapath",
+    "refs": "00_index/INDEX.md"
+  },
+  "datapath-fc-0596": {
+    "source_id": "FC-0596",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "datapath",
+    "refs": "00_index/INDEX.md"
+  },
+  "datapath-fc-0597": {
+    "source_id": "FC-0597",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "datapath",
+    "refs": "00_index/INDEX.md"
+  },
+  "datapath-fc-0598": {
+    "source_id": "FC-0598",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "datapath",
+    "refs": "00_index/INDEX.md"
+  },
+  "eccezioni-fc-0599": {
+    "source_id": "FC-0599",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "eccezioni",
+    "refs": "00_index/INDEX.md"
+  },
+  "eccezioni-fc-0600": {
+    "source_id": "FC-0600",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "eccezioni",
+    "refs": "00_index/INDEX.md"
+  },
+  "io-dma-interrupt-fc-0601": {
+    "source_id": "FC-0601",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "io_dma_interrupt",
+    "refs": "00_index/INDEX.md"
+  },
+  "io-dma-interrupt-fc-0602": {
+    "source_id": "FC-0602",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "io_dma_interrupt",
+    "refs": "00_index/INDEX.md"
+  },
+  "cache-memoria-fc-0603": {
+    "source_id": "FC-0603",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "cache_memoria",
+    "refs": "00_index/INDEX.md"
+  },
+  "cache-memoria-fc-0604": {
+    "source_id": "FC-0604",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "cache_memoria",
+    "refs": "00_index/INDEX.md"
+  },
+  "cache-memoria-fc-0605": {
+    "source_id": "FC-0605",
+    "source_deck": "codex_gap_coverage",
+    "source_type": "mista",
+    "provenance": "codex_generata_da_kb",
+    "category": "cache_memoria",
+    "refs": "00_index/INDEX.md"
+  }
+}

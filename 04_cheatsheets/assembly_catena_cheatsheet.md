@@ -4,20 +4,20 @@ Fonte: Lezioni ASM, Esercitazione 3 ASM, Esercitazione 4 Catena programmativa, d
 
 ## Registri MIPS da sapere a memoria
 
-| Nome | Numero | Uso |
-|---|---:|---|
-| `$zero` / `$0` | 0 | costante zero |
-| `$at` / `$1` | 1 | riservato assemblatore, pseudoistruzioni |
-| `$v0-$v1` | 2-3 | valori di ritorno, codice syscall in `$v0` |
-| `$a0-$a3` | 4-7 | primi 4 argomenti |
-| `$t0-$t7` | 8-15 | temporanei caller-saved |
-| `$s0-$s7` | 16-23 | saved callee-saved |
-| `$t8-$t9` | 24-25 | temporanei |
-| `$k0-$k1` | 26-27 | kernel |
-| `$gp` | 28 | global pointer |
-| `$sp` | 29 | stack pointer |
-| `$fp` | 30 | frame pointer |
-| `$ra` | 31 | return address |
+| Nome           | Numero | Uso                                        |
+| -------------- | -----: | ------------------------------------------ |
+| `$zero` / `$0` |      0 | costante zero                              |
+| `$at` / `$1`   |      1 | riservato assemblatore, pseudoistruzioni   |
+| `$v0-$v1`      |    2-3 | valori di ritorno, codice syscall in `$v0` |
+| `$a0-$a3`      |    4-7 | primi 4 argomenti                          |
+| `$t0-$t7`      |   8-15 | temporanei caller-saved                    |
+| `$s0-$s7`      |  16-23 | saved callee-saved                         |
+| `$t8-$t9`      |  24-25 | temporanei                                 |
+| `$k0-$k1`      |  26-27 | kernel                                     |
+| `$gp`          |     28 | global pointer                             |
+| `$sp`          |     29 | stack pointer                              |
+| `$fp`          |     30 | frame pointer                              |
+| `$ra`          |     31 | return address                             |
 
 Tip: se una domanda chiede `jr $31`, significa `jr $ra`.
 
@@ -205,12 +205,12 @@ jr   $ra
 
 ## Syscall minime
 
-| Servizio | `$v0` | Argomento | Risultato |
-|---|---:|---|---|
-| print_int | 1 | `$a0` valore | - |
-| print_string | 4 | `$a0` indirizzo stringa | - |
-| read_int | 5 | - | `$v0` |
-| exit | 10 | - | - |
+| Servizio     | `$v0` | Argomento               | Risultato |
+| ------------ | ----: | ----------------------- | --------- |
+| print_int    |     1 | `$a0` valore            | -         |
+| print_string |     4 | `$a0` indirizzo stringa | -         |
+| read_int     |     5 | -                       | `$v0`     |
+| exit         |    10 | -                       | -         |
 
 ## Catena programmativa
 

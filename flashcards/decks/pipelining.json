@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "id": "archi-pipelining",
+    "name": "Architettura - Pipelining",
+    "description": "Flashcard ARCHI generate dalla KB per Pipelining.",
+    "subject": "Architettura degli Elaboratori",
+    "tags": [
+      "architettura",
+      "pipelining"
+    ],
+    "cards": [
+      {
+        "id": "pipelining-fc-0559",
+        "type": "open",
+        "question": "Il pipelining diminuisce il tempo di completamento di una singola istruzione?",
+        "answer": "No: aumenta il throughput sovrapponendo fasi di istruzioni diverse, ma una singola istruzione deve attraversare tutte le fasi e puo subire stall.",
+        "tags": [
+          "pipelining",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "pipelining-fc-0560",
+        "type": "open",
+        "question": "Una lunga sequenza senza salti condizionati migliora o peggiora una CPU pipeline?",
+        "answer": "Migliora il rendimento: riduce control hazard e flush, consente alla pipeline di restare piena e completare piu istruzioni per unita di tempo.",
+        "tags": [
+          "pipelining",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      },
+      {
+        "id": "pipelining-fc-0561",
+        "type": "open",
+        "question": "Cos e un data hazard? Fai un esempio e una soluzione.",
+        "answer": "Dipendenza da un risultato non ancora disponibile. Esempio: add $t0,$t1,$t2; sub $t3,$t0,$t4. Soluzioni: forwarding, stall, hazard detection, riordinamento del compilatore.",
+        "tags": [
+          "pipelining",
+          "mega-asset-reale",
+          "mega-real-confirmed"
+        ],
+        "source": "06_exam_training/mega_question_bank/mega_frequency_map_pdf.md"
+      }
+    ]
+  }
+}

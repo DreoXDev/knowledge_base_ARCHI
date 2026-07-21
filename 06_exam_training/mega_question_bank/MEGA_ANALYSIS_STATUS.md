@@ -24,10 +24,20 @@ Trasformare la cartella Mega in una banca domande d'esame:
 ## File prodotti
 
 - [[06_exam_training/mega_question_bank/mega_asset_inventory|Inventario asset Mega]]
+- [[06_exam_training/mega_question_bank/mega_asset_inventory_detailed|Inventario dettagliato asset Mega]]
 - [[06_exam_training/mega_question_bank/mega_questions_pdf_extracted|Domande estratte dai PDF Mega]]
+- [[06_exam_training/mega_question_bank/mega_question_evidence_map|Mappa domanda-evidenze Mega]]
 - [[06_exam_training/mega_question_bank/mega_frequency_map_pdf|Frequenze domande PDF Mega]]
 - [[06_exam_training/mega_question_bank/mega_high_frequency_solutions|Soluzioni domande frequenti Mega]]
 - [[06_exam_training/mega_question_bank/mega_image_transcriptions|Trascrizioni immagini Mega]]
+
+## Aggiornamento 2026-07-15
+
+- Inventario dettagliato creato con hash SHA256, pagine PDF e dimensioni immagini.
+- Asset totali confermati: 107.
+- Duplicati esatti SHA256 individuati: 6.
+- Mappa evidenze PDF creata: 464 domande candidate raggruppate in 408 gruppi canonici iniziali.
+- Priorita' PDF: 8 gruppi high, 36 medium, 364 low.
 
 ## Limite attuale
 
